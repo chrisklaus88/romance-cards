@@ -8,6 +8,12 @@ const LANG_NAME = { es: 'Spanish', it: 'Italian', fr: 'French', pt: 'Portuguese'
 const FLAG = { es: '\u{1F1EA}\u{1F1F8}', it: '\u{1F1EE}\u{1F1F9}', fr: '\u{1F1EB}\u{1F1F7}', pt: '\u{1F1E7}\u{1F1F7}' };
 const TTS_CODE = { es: 'es-ES', it: 'it-IT', fr: 'fr-FR', pt: 'pt-BR', en: 'en-US' };
 const CATS = ['phrases', 'nouns', 'verbs', 'adjectives', 'numbers', 'days_months', 'conjugation'];
+const TOPICS = ['family', 'food', 'fruit', 'vegetables', 'drinks', 'work', 'clothing', 'colors', 'weather', 'animals', 'body', 'home', 'travel'];
+const TOPIC_NAME = {
+  family: 'Family', food: 'Food & meals', fruit: 'Fruit', vegetables: 'Vegetables', drinks: 'Drinks',
+  work: 'Jobs & work', clothing: 'Clothing', colors: 'Colors', weather: 'Weather & seasons', animals: 'Animals',
+  body: 'Body & health', home: 'House & home', travel: 'City & travel'
+};
 const CAT_NAME = {
   phrases: 'Phrases', nouns: 'Nouns', verbs: 'Verbs', adjectives: 'Adjectives',
   numbers: 'Numbers', days_months: 'Days & months', conjugation: 'Conjugation (be / have / go)'
@@ -122,11 +128,13 @@ const DEFAULT_SETTINGS = {
   speakAnswer: false,
   practice: { lang: 'it', mode: 'mc', len: 20 },
   guideLang: 'it',
+  set: { topic: 'all', type: 'all' },
   notif: { on: false, everyHours: 2, startHour: 8, endHour: 21, replace: true },
   pendingSync: false
 };
 const settings = Object.assign({}, DEFAULT_SETTINGS, load('rc.settings', {}));
 settings.practice = Object.assign({}, DEFAULT_SETTINGS.practice, settings.practice);
+settings.set = Object.assign({}, DEFAULT_SETTINGS.set, settings.set);
 settings.notif = Object.assign({}, DEFAULT_SETTINGS.notif, settings.notif);
 settings.langs = LANGS.filter(l => (settings.langs || []).includes(l));
 if (!settings.langs.length) settings.langs = LANGS.slice();
@@ -151,6 +159,40 @@ function record(id, lang, ok) {
 let WORDS = [];
 let BY_ID = {};
 const pool = () => WORDS.filter(w => settings.cats.includes(w.cat));
+/* The practice set chosen in Practice / Review: a topic and/or a word type.
+   With neither chosen, the category checkboxes in Settings apply. */
+function matchesSet(w, topic, type) {
+  const typeOk = type !== 'all' ? w.cat === type : (topic !== 'all' || settings.cats.includes(w.cat));
+  return typeOk && (topic === 'all' || (w.topics || []).includes(topic));
+}
+const setPool = () => WORDS.filter(w => matchesSet(w, settings.set.topic, settings.set.type));
+function setLabel() {
+  const s = settings.set, parts = [];
+  if (s.topic !== 'all') parts.push(TOPIC_NAME[s.topic]);
+  if (s.type !== 'all') parts.push(CAT_NAME[s.type]);
+  return parts.join(' · ');
+}
+/** Fills the topic + word-type <select>s (with word counts) and wires them to settings.set. */
+function renderSetPickers(topicSel, typeSel, onChange) {
+  const s = settings.set;
+  const fill = (sel, items, current, count) => {
+    sel.textContent = '';
+    for (const [val, label] of items) {
+      const n = count(val);
+      const o = el('option', '', label + ' (' + n + ')');
+      o.value = val;
+      if (!n && val !== current) o.disabled = true;
+      sel.append(o);
+    }
+    sel.value = current;
+  };
+  fill(topicSel, [['all', 'All topics']].concat(TOPICS.map(t => [t, TOPIC_NAME[t]])), s.topic,
+       t => WORDS.filter(w => matchesSet(w, t, s.type)).length);
+  fill(typeSel, [['all', 'All types']].concat(CATS.map(c => [c, CAT_NAME[c]])), s.type,
+       c => WORDS.filter(w => matchesSet(w, s.topic, c)).length);
+  topicSel.onchange = () => { s.topic = topicSel.value; saveSettings(); onChange(); };
+  typeSel.onchange = () => { s.type = typeSel.value; saveSettings(); onChange(); };
+}
 
 /* ---------------- speech ---------------- */
 let voices = [];
@@ -227,10 +269,12 @@ function renderHome() {
 /* ---------------- review ---------------- */
 const rv = { deck: [], i: 0, revealed: false };
 function startReview(id) {
-  let deck = shuffle(pool());
+  renderSetPickers($('rv-topic'), $('rv-type'), () => startReview(null));
+  let deck = shuffle(setPool());
   if (id && BY_ID[id]) {
     deck = [BY_ID[id]].concat(deck.filter(w => w.id !== id));
   }
+  if (id && BY_ID[id] && !deck.length) deck = [BY_ID[id]];
   rv.deck = deck; rv.i = 0;
   renderCard(!!(id && BY_ID[id]));
   show('review');
@@ -239,7 +283,7 @@ function renderCard(revealed) {
   const w = rv.deck[rv.i];
   rv.revealed = revealed;
   $('rv-counter').textContent = rv.deck.length ? (rv.i + 1) + ' / ' + rv.deck.length : '';
-  $('rv-prompt').textContent = w ? w.en : 'No cards — check your categories in Settings.';
+  $('rv-prompt').textContent = w ? w.en : 'No cards in this set — pick another topic or word type.';
   const ans = $('rv-answers'); ans.textContent = '';
   const note = $('rv-note');
   $('rv-hint').classList.toggle('hidden', revealed || !w);
@@ -294,6 +338,10 @@ function renderSetup() {
   segButtons($('ps-lang'), settings.langs.map(l => [l, FLAG[l] + ' ' + l.toUpperCase()]), pr.lang, v => { pr.lang = v; saveSettings(); renderSetup(); });
   segButtons($('ps-mode'), [['mc', 'Multiple choice'], ['type', 'Typing']], pr.mode, v => { pr.mode = v; saveSettings(); renderSetup(); });
   segButtons($('ps-len'), [[10, '10'], [20, '20'], [50, '50']], pr.len, v => { pr.len = v; saveSettings(); renderSetup(); });
+  renderSetPickers($('ps-topic'), $('ps-type'), renderSetup);
+  const n = setPool().length;
+  $('ps-count').textContent = n ? n + ' words in this set' : 'No words in this set — pick another topic or word type.';
+  $('ps-start').disabled = !n;
   // colour the language buttons
   [...$('ps-lang').children].forEach((b, i) => { if (b.classList.contains('on')) { b.style.background = `var(--${settings.langs[i]})`; b.style.borderColor = `var(--${settings.langs[i]})`; } });
 }
@@ -316,7 +364,7 @@ function weightedPick(candidates, lang, exclude) {
 }
 
 function startQuiz(opts) {
-  const p = pool();
+  const p = setPool();
   if (!opts.fixed && !p.length) { go('settings'); return; }
   Object.assign(quiz, {
     lang: opts.lang, mode: opts.mode, len: opts.fixed ? opts.fixed.length : opts.len,
@@ -336,7 +384,7 @@ function startQuiz(opts) {
 
 function pickNext() {
   if (quiz.fixed) return quiz.fixed[quiz.i];
-  const p = pool();
+  const p = setPool();
   // avoid repeats within the session when possible; never the same item twice in a row
   let exclude = new Set(quiz.used);
   if (p.length - exclude.size <= 0) exclude = new Set();
@@ -372,7 +420,10 @@ function renderOptions(w) {
       seen.add(t.toLowerCase()); distract.push(t);
     }
   };
-  tryAdd(WORDS.filter(x => x.cat === w.cat));
+  // prefer distractors of the same type from the same topic, then the same type
+  const shared = (x) => (x.topics || []).some(t => (w.topics || []).includes(t));
+  tryAdd(WORDS.filter(x => x.cat === w.cat && shared(x)));
+  if (distract.length < 3) tryAdd(WORDS.filter(x => x.cat === w.cat));
   if (distract.length < 3) tryAdd(WORDS);
   const opts = shuffle([correct].concat(distract));
   const box = $('qz-mc'); box.textContent = '';
@@ -494,7 +545,7 @@ $('qz-input').addEventListener('beforeinput', (e) => { if (quiz.answered && e.in
 function showResults() {
   $('qz-progress').style.width = '100%';
   $('rs-score').textContent = quiz.score + ' / ' + quiz.len;
-  $('rs-sub').textContent = LANG_NAME[quiz.lang] + ' · ' + (quiz.mode === 'mc' ? 'Multiple choice' : 'Typing');
+  $('rs-sub').textContent = [LANG_NAME[quiz.lang], quiz.mode === 'mc' ? 'Multiple choice' : 'Typing', quiz.fixed ? 'Missed items' : setLabel()].filter(Boolean).join(' · ');
   const ul = $('rs-missed'); ul.textContent = '';
   const uniq = [...new Map(quiz.missed.map(w => [w.id, w])).values()];
   quiz.missedUniq = uniq;

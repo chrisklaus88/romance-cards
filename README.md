@@ -39,6 +39,7 @@ Edit `app/words.json`. Each entry:
 
 - `id` must be unique (used in `#review/<id>` links from notifications).
 - `cat` is one of `phrases, nouns, verbs, adjectives, numbers, days_months, conjugation`.
+- `topics` (optional) lists subject topics: `family, food, fruit, vegetables, drinks, work, clothing, colors, weather, animals, body, home, travel`. A word can be in several. To add a new topic, also add it to `TOPICS` / `TOPIC_NAME` in `app/app.js`.
 - The first item of each language array is the displayed answer; the rest are accepted alternates.
 - Nouns include the definite article; typing mode accepts the noun with or without it, and flags a wrong article.
 - `note` segments are separated by ` · `. A segment starting with a language prefix (`it:`, `es/pt:`, `pt-PT:`) is only shown when that language is in use.
