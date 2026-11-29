@@ -4,6 +4,8 @@
 /* ---------------- constants ---------------- */
 const LANGS = ['es', 'it', 'fr', 'pt'];
 const LANG_NAME = { es: 'Spanish', it: 'Italian', fr: 'French', pt: 'Portuguese' };
+// Portuguese content is Brazilian, hence the Brazilian flag
+const FLAG = { es: '\u{1F1EA}\u{1F1F8}', it: '\u{1F1EE}\u{1F1F9}', fr: '\u{1F1EB}\u{1F1F7}', pt: '\u{1F1E7}\u{1F1F7}' };
 const TTS_CODE = { es: 'es-ES', it: 'it-IT', fr: 'fr-FR', pt: 'pt-BR', en: 'en-US' };
 const CATS = ['phrases', 'nouns', 'verbs', 'adjectives', 'numbers', 'days_months', 'conjugation'];
 const CAT_NAME = {
@@ -119,6 +121,7 @@ const DEFAULT_SETTINGS = {
   cats: CATS.slice(),
   speakAnswer: false,
   practice: { lang: 'it', mode: 'mc', len: 20 },
+  guideLang: 'it',
   notif: { on: false, everyHours: 2, startHour: 8, endHour: 21, replace: true },
   pendingSync: false
 };
@@ -179,7 +182,7 @@ function speakBtn(text, lang) {
   b.addEventListener('click', (e) => { e.stopPropagation(); speak(text, lang); });
   return b;
 }
-const tag = (lang) => el('span', 'tag ' + lang, lang.toUpperCase());
+const tag = (lang) => { const s = el('span', 'lang-label'); s.append(el('span', 'flag', FLAG[lang]), el('span', 'tag ' + lang, lang.toUpperCase())); return s; };
 
 /* ---------------- router ---------------- */
 let current = null;
@@ -199,6 +202,7 @@ function route() {
     case 'quiz': if (quiz.items) show('quiz'); else go('practice'); break;
     case 'results': if (quiz.items) show('results'); else go('home'); break;
     case 'settings': renderSettings(); show('settings'); break;
+    case 'guide': renderGuide(); show('guide'); break;
     default: renderHome(); show('home');
   }
 }
@@ -287,7 +291,7 @@ function segButtons(container, options, value, onPick) {
 function renderSetup() {
   const pr = settings.practice;
   if (!settings.langs.includes(pr.lang)) pr.lang = settings.langs[0];
-  segButtons($('ps-lang'), settings.langs.map(l => [l, l.toUpperCase()]), pr.lang, v => { pr.lang = v; saveSettings(); renderSetup(); });
+  segButtons($('ps-lang'), settings.langs.map(l => [l, FLAG[l] + ' ' + l.toUpperCase()]), pr.lang, v => { pr.lang = v; saveSettings(); renderSetup(); });
   segButtons($('ps-mode'), [['mc', 'Multiple choice'], ['type', 'Typing']], pr.mode, v => { pr.mode = v; saveSettings(); renderSetup(); });
   segButtons($('ps-len'), [[10, '10'], [20, '20'], [50, '50']], pr.len, v => { pr.len = v; saveSettings(); renderSetup(); });
   // colour the language buttons
@@ -319,8 +323,8 @@ function startQuiz(opts) {
     fixed: opts.fixed ? shuffle(opts.fixed) : null,
     items: [], used: new Set(), lastId: null, i: -1, score: 0, missed: [], answered: false
   });
-  $('qz-tag').className = 'tag ' + quiz.lang;
-  $('qz-tag').textContent = quiz.lang.toUpperCase();
+  $('qz-tag').textContent = '';
+  $('qz-tag').append(tag(quiz.lang));
   $('qz-mc').classList.toggle('hidden', quiz.mode !== 'mc');
   $('qz-type').classList.toggle('hidden', quiz.mode !== 'type');
   if (quiz.mode === 'type') buildAccentRow(quiz.lang);
@@ -503,6 +507,46 @@ function showResults() {
 }
 $('rs-missed-btn').addEventListener('click', () => startQuiz({ lang: quiz.lang, mode: quiz.mode, fixed: quiz.missedUniq }));
 $('rs-again').addEventListener('click', () => go('practice'));
+
+/* ---------------- pronunciation guide ---------------- */
+function renderGuide() {
+  const data = window.RC_PRON || {};
+  if (!settings.langs.includes(settings.guideLang)) settings.guideLang = settings.langs[0];
+  const lang = settings.guideLang;
+  segButtons($('gd-lang'), settings.langs.map(l => [l, FLAG[l] + ' ' + l.toUpperCase()]), lang, v => {
+    settings.guideLang = v; saveSettings(); renderGuide(); window.scrollTo(0, 0);
+  });
+  [...$('gd-lang').children].forEach((b, i) => { if (b.classList.contains('on')) { b.style.background = `var(--${settings.langs[i]})`; b.style.borderColor = `var(--${settings.langs[i]})`; } });
+  const d = data[lang];
+  const body = $('gd-body'); body.textContent = '';
+  if (!d) return;
+  body.append(el('p', 'pr-intro', d.intro));
+  const example = (word) => {
+    const c = el('div', 'pr-ex');
+    c.append(el('span', '', word), speakBtn(word, lang));
+    return c;
+  };
+  const table = (title, rows, isAlphabet) => {
+    body.append(el('div', 'section-title', title));
+    const box = el('div', 'pr-table');
+    for (const r of rows) {
+      const row = el('div', 'pr-row');
+      const key = el('div', 'pr-key');
+      key.append(el('div', 'pr-letter', r[0]));
+      if (isAlphabet) key.append(el('div', 'pr-name', r[1]));
+      const sound = el('div', 'pr-sound', isAlphabet ? r[2] : r[1]);
+      row.append(key, sound, example(isAlphabet ? r[3] : r[2]));
+      box.append(row);
+    }
+    body.append(box);
+  };
+  table('Alphabet', d.alphabet, true);
+  for (const g of d.groups) table(g.title, g.rows, false);
+  body.append(el('div', 'section-title', 'Stress & accents'));
+  const ul = el('ul', 'pr-tips');
+  for (const t of d.tips) ul.append(el('li', '', t));
+  body.append(ul);
+}
 
 /* ---------------- settings ---------------- */
 function checkRow(label, checked, onChange, extra) {

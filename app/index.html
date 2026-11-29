@@ -25,6 +25,7 @@
     <div class="home-stats" id="home-stats"></div>
     <button class="big-btn" data-go="review">Review<small>Flip through cards</small></button>
     <button class="big-btn secondary" data-go="practice">Practice<small>Multiple choice or typing</small></button>
+    <button class="big-btn secondary" data-go="guide">Pronunciation<small>Alphabet, letter sounds and endings</small></button>
     <div class="notice" id="home-notice"></div>
   </section>
 
@@ -54,7 +55,7 @@
 
   <!-- QUIZ -->
   <section class="screen" id="s-quiz">
-    <div class="bar"><button class="icon-btn" data-go="home">Home</button><span class="spacer"></span><span class="tag" id="qz-tag"></span><span class="counter" id="qz-counter"></span></div>
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><span class="spacer"></span><span id="qz-tag"></span><span class="counter" id="qz-counter"></span></div>
     <div class="progress"><div id="qz-progress"></div></div>
     <div class="quiz-prompt" id="qz-prompt"></div>
     <div id="qz-mc" class="options"></div>
@@ -77,6 +78,13 @@
     <ul class="missed" id="rs-missed"></ul>
     <button class="big-btn" id="rs-missed-btn">Practice missed items</button>
     <button class="big-btn secondary" id="rs-again">New session</button>
+  </section>
+
+  <!-- PRONUNCIATION GUIDE -->
+  <section class="screen" id="s-guide">
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><h2>Pronunciation</h2><span style="min-width:60px"></span></div>
+    <div class="seg" id="gd-lang"></div>
+    <div id="gd-body"></div>
   </section>
 
   <!-- SETTINGS -->
@@ -120,6 +128,7 @@
 
 </div>
 <script src="config.js"></script>
+<script src="pronunciation.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

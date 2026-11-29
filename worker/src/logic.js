@@ -1,6 +1,8 @@
 // Pure helpers (no I/O) so they can be unit-tested with `node --test`.
 
 export const LANGS = ['es', 'it', 'fr', 'pt'];
+// Portuguese content is Brazilian, hence the Brazilian flag
+export const FLAG = { es: '\u{1F1EA}\u{1F1F8}', it: '\u{1F1EE}\u{1F1F9}', fr: '\u{1F1EB}\u{1F1F7}', pt: '\u{1F1E7}\u{1F1F7}' };
 export const CATS = ['phrases', 'nouns', 'verbs', 'adjectives', 'numbers', 'days_months', 'conjugation'];
 
 /** Local hour (0–23) in an IANA time zone. Falls back to UTC for an unknown zone. */
@@ -91,7 +93,7 @@ export function nextWord(entry, words) {
 
 /** Notification payload for a word. */
 export function buildMessage(word, settings) {
-  const body = settings.langs.map((l) => `${l.toUpperCase()} ${word[l][0]}`).join(' · ');
+  const body = settings.langs.map((l) => `${FLAG[l]} ${word[l][0]}`).join(' · ');
   return { title: word.en, body, id: word.id, replace: settings.replace };
 }
 

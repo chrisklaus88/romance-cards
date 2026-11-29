@@ -8,6 +8,7 @@ Rapid-fire vocabulary flashcards for **Spanish, Italian, French and Portuguese**
 ```
 app/        the PWA (static files, deployed to GitHub Pages)
   words.json   single source of truth for vocabulary (also bundled into the Worker)
+  pronunciation.js  data for the Pronunciation guide (alphabet, combinations, endings, tips)
   config.js    Worker URL + VAPID *public* key
   sw.js        offline cache + push handling
 worker/     Cloudflare Worker (subscriptions in KV, hourly cron, Web Push)

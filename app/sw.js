@@ -8,6 +8,7 @@ const FILES = [
   'app.js',
   'config.js',
   'words.json',
+  'pronunciation.js',
   'manifest.json',
   'icons/icon-192.png',
   'icons/icon-512.png',

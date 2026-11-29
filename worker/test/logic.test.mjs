@@ -49,5 +49,5 @@ test('message body', () => {
   const w = words.find((x) => x.id === 'thank_you');
   const m = buildMessage(w, sanitizeSettings({ langs: ['es', 'it', 'fr', 'pt'] }));
   assert.equal(m.title, 'thank you');
-  assert.equal(m.body, 'ES gracias · IT grazie · FR merci · PT obrigado');
+  assert.equal(m.body, '🇪🇸 gracias · 🇮🇹 grazie · 🇫🇷 merci · 🇧🇷 obrigado');
 });
