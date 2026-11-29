@@ -1,0 +1,14 @@
+{
+  "name": "romance-cards-push",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/",
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy",
+    "vapid-keys": "node scripts/vapid-keys.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
+  }
+}

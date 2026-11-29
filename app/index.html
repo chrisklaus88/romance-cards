@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Romance Cards</title>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Romance Cards">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- HOME -->
+  <section class="screen" id="s-home">
+    <div class="bar"><span class="spacer"></span><button class="icon-btn gear" data-go="settings" aria-label="Settings">⚙︎</button></div>
+    <div class="home-title">Romance Cards</div>
+    <div class="home-stats" id="home-stats"></div>
+    <button class="big-btn" data-go="review">Review<small>Flip through cards</small></button>
+    <button class="big-btn secondary" data-go="practice">Practice<small>Multiple choice or typing</small></button>
+    <div class="notice" id="home-notice"></div>
+  </section>
+
+  <!-- REVIEW -->
+  <section class="screen" id="s-review">
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><span class="spacer"></span><span class="counter" id="rv-counter"></span></div>
+    <div class="card" id="rv-card">
+      <div class="prompt" id="rv-prompt"></div>
+      <div class="hint" id="rv-hint">Tap to reveal</div>
+      <div class="answers" id="rv-answers"></div>
+      <div class="note hidden" id="rv-note"></div>
+    </div>
+    <div class="nav-row">
+      <button id="rv-back">Back</button>
+      <button id="rv-next" class="primary">Next</button>
+    </div>
+  </section>
+
+  <!-- PRACTICE SETUP -->
+  <section class="screen" id="s-practice">
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><h2>Practice</h2><span style="min-width:60px"></span></div>
+    <div class="field"><div class="field-label">Language</div><div class="seg" id="ps-lang"></div></div>
+    <div class="field"><div class="field-label">Mode</div><div class="seg" id="ps-mode"></div></div>
+    <div class="field"><div class="field-label">Length</div><div class="seg" id="ps-len"></div></div>
+    <button class="big-btn" id="ps-start">Start</button>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="screen" id="s-quiz">
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><span class="spacer"></span><span class="tag" id="qz-tag"></span><span class="counter" id="qz-counter"></span></div>
+    <div class="progress"><div id="qz-progress"></div></div>
+    <div class="quiz-prompt" id="qz-prompt"></div>
+    <div id="qz-mc" class="options"></div>
+    <div id="qz-type" class="hidden">
+      <div class="accent-row" id="qz-accents"></div>
+      <form id="qz-form" autocomplete="off">
+        <input class="type-input" id="qz-input" type="text" autocorrect="off" autocapitalize="off" autocomplete="off" spellcheck="false" enterkeyhint="go">
+        <button class="check-btn" id="qz-check" type="submit">Check</button>
+      </form>
+    </div>
+    <div class="feedback" id="qz-feedback"></div>
+    <div class="tap-hint" id="qz-hint"></div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="screen" id="s-results">
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><span class="spacer"></span></div>
+    <div class="score" id="rs-score"></div>
+    <div class="score-sub" id="rs-sub"></div>
+    <ul class="missed" id="rs-missed"></ul>
+    <button class="big-btn" id="rs-missed-btn">Practice missed items</button>
+    <button class="big-btn secondary" id="rs-again">New session</button>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="screen" id="s-settings">
+    <div class="bar"><button class="icon-btn" data-go="home">Home</button><h2>Settings</h2><span style="min-width:60px"></span></div>
+
+    <div class="section-title">Languages</div>
+    <div class="section" id="st-langs"></div>
+
+    <div class="section-title">Categories</div>
+    <div class="section" id="st-cats"></div>
+
+    <div class="section-title">Practice</div>
+    <div class="section">
+      <div class="row"><span class="lbl">Speak answer on reveal (multiple choice)</span><label class="switch"><input type="checkbox" id="st-speak"><span></span></label></div>
+    </div>
+
+    <div class="section-title">Notifications</div>
+    <div class="section" id="st-notif">
+      <div class="info hidden" id="nt-info"></div>
+      <div id="nt-controls" class="hidden">
+        <div class="row"><span class="lbl">Word notifications</span><label class="switch"><input type="checkbox" id="nt-on"><span></span></label></div>
+        <div id="nt-detail">
+          <div class="row"><span class="lbl">Frequency</span>
+            <select id="nt-every"><option value="1">Every hour</option><option value="2">Every 2 hours</option><option value="3">Every 3 hours</option><option value="4">Every 4 hours</option></select></div>
+          <div class="row"><span class="lbl">From</span><select id="nt-start"></select></div>
+          <div class="row"><span class="lbl">Until</span><select id="nt-end"></select></div>
+          <div class="row"><span class="lbl">Replace previous notification</span><label class="switch"><input type="checkbox" id="nt-replace"><span></span></label></div>
+          <div class="btn-row"><button class="btn" id="nt-test">Send test notification</button></div>
+        </div>
+        <div class="btn-row"><span class="status" id="nt-status"></span></div>
+      </div>
+    </div>
+
+    <div class="section-title">Progress</div>
+    <div class="section">
+      <div class="btn-row" id="st-reset-row"><button class="btn danger" id="st-reset">Reset progress</button></div>
+      <div class="btn-row hidden" id="st-reset-confirm"><span class="lbl" style="flex:1">Erase all progress?</span><button class="btn danger" id="st-reset-yes">Erase</button><button class="btn" id="st-reset-no">Cancel</button></div>
+    </div>
+  </section>
+
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
