@@ -7,7 +7,7 @@ crons = ["0 * * * *"]   # hourly at minute 0 (UTC); per-subscription due logic h
 
 [[kv_namespaces]]
 binding = "SUBS"
-id = "REPLACE_WITH_KV_ID"
+id = "b3d95deabdaf4318bb53a30f5ee7b01b"
 
 [vars]
 # Comma-separated origins allowed to call the API (GitHub Pages + local testing)

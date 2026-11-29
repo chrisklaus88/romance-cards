@@ -3,7 +3,7 @@
 Rapid-fire vocabulary flashcards for **Spanish, Italian, French and Portuguese** (English prompts), as an offline-capable PWA, plus a Cloudflare Worker that sends a word as a push notification every few hours.
 
 - **App:** https://chrisklaus88.github.io/romance-cards/
-- **Notification Worker:** https://romance-cards-push.chrisklaus88.workers.dev
+- **Notification Worker:** https://romance-cards-push.romance-cards-push.workers.dev
 
 ```
 app/        the PWA (static files, deployed to GitHub Pages)
