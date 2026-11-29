@@ -27,7 +27,7 @@ jobs:
       - name: Bump service worker cache version
         run: sed -i "s/^const CACHE_VERSION = .*/const CACHE_VERSION = 'rc-${GITHUB_SHA::8}';/" app/sw.js && grep CACHE_VERSION app/sw.js | head -1
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: app
       - id: deployment
