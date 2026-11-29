@@ -156,6 +156,8 @@ if ('speechSynthesis' in window) { refreshVoices(); speechSynthesis.onvoiceschan
 function speak(text, lang) {
   try {
     if (!('speechSynthesis' in window)) return;
+    const synth = window.speechSynthesis;
+    if (!voices.length) refreshVoices(); // iOS often fills the list late
     const code = TTS_CODE[lang];
     const u = new SpeechSynthesisUtterance(text);
     u.lang = code;
@@ -163,8 +165,11 @@ function speak(text, lang) {
               voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang));
     if (v) u.voice = v;
     u.rate = 0.95;
-    speechSynthesis.cancel();
-    speechSynthesis.speak(u);
+    u.volume = 1;
+    // iOS Safari can silently drop an utterance queued right after cancel(), so only cancel when needed
+    if (synth.speaking || synth.pending) synth.cancel();
+    if (synth.paused) synth.resume();
+    synth.speak(u);
   } catch (e) { /* fail silently */ }
 }
 function speakBtn(text, lang) {
