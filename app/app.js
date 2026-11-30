@@ -794,8 +794,9 @@ bindNotifField('nt-replace', 'replace', t => t.checked);
 $('nt-test').addEventListener('click', async () => {
   notifStatus('Sending…');
   try {
-    const sub = await getSub(false);
-    if (!sub) throw new Error('Not subscribed');
+    if (Notification.permission !== 'granted') throw new Error('Notifications are blocked for this app. Allow them in iPhone Settings → Notifications → Romance Cards, or turn the switch above off and on again.');
+    const sub = await getSub(true);
+    if (!sub) throw new Error('Could not create a subscription. Turn the switch above off and on again.');
     if (settings.pendingSync) await syncNow();
     const r = await api('/test', { endpoint: sub.endpoint });
     if (r.status === 404) { await api('/subscribe', { subscription: sub.toJSON(), settings: settingsPayload() }); const r2 = await api('/test', { endpoint: sub.endpoint }); if (!r2.ok) throw new Error('Server error ' + r2.status); }
