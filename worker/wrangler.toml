@@ -16,3 +16,7 @@ VAPID_PUBLIC_KEY = "BIhVVpNlgGhkw6MIrcsBW3okwb77dh-nCENflhj5E1CVHjnuIAOkm80hRpPM
 # Secrets (set with `npx wrangler secret put <NAME>`, never committed):
 #   VAPID_PRIVATE_KEY  – base64url P-256 private scalar
 #   VAPID_SUBJECT      – mailto: contact address for the push services
+
+# Keep Worker logs (cron results, removed subscriptions) so delivery problems can be diagnosed later
+[observability]
+enabled = true

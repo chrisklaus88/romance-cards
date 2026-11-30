@@ -719,8 +719,15 @@ async function getSub(create) {
 
 async function syncNow() {
   if (!settings.notif.on || !pushSupported() || !CFG.WORKER_URL) return;
+  if (Notification.permission !== 'granted') {
+    // permission was revoked in iOS Settings (or the app was reinstalled): nothing can be delivered
+    const msg = 'Notifications are blocked for this app. Allow them in iPhone Settings → Notifications → Romance Cards.';
+    if (current === 'settings') notifStatus(msg); else homeNotice(msg);
+    return;
+  }
   try {
-    const sub = await getSub(Notification.permission === 'granted');
+    // re-creates the subscription if the browser dropped it
+    const sub = await getSub(true);
     if (!sub) throw new Error('no subscription');
     const body = { subscription: sub.toJSON(), settings: settingsPayload() };
     let r = await api('/settings', body);
@@ -813,7 +820,9 @@ fetch('words.json').then(r => r.json()).then(data => {
   WORDS = data;
   BY_ID = Object.fromEntries(WORDS.map(w => [w.id, w]));
   route();
-  if (settings.notif.on && settings.pendingSync) setTimeout(syncNow, 1500);
+  // Re-register on every launch: the server drops a subscription when the push service reports it
+  // expired, and /settings → 404 → /subscribe puts it back (with the current endpoint).
+  if (settings.notif.on) setTimeout(syncNow, 1500);
 }).catch(() => { $('home-notice').textContent = 'Could not load words.json'; show('home'); });
 
 })();
