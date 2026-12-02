@@ -141,11 +141,12 @@ button { cursor: pointer; touch-action: manipulation; }
 .seg button.on { border-color: var(--accent); background: var(--accent); color: var(--accent-text); }
 
 /* practice set pickers */
-.set-row { display: flex; gap: 8px; margin-bottom: 10px; }
+.set-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
 .set-row select {
   flex: 1; min-width: 0; height: 44px; padding: 0 10px; border-radius: 12px; border: 2px solid var(--border);
   background: var(--bg); color: var(--text); font-size: 16px; font-weight: 600;
 }
+.set-row select.level { flex-basis: 100%; }
 .set-count { font-size: 14px; color: var(--muted); margin-top: -2px; }
 .big-btn:disabled { opacity: 0.4; }
 

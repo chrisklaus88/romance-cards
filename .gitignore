@@ -5,3 +5,5 @@ node_modules/
 .DS_Store
 romance-flashcards-handoff.md
 .claude/
+tools/vocab/cache/
+tools/vocab/batches/*.candidates.json

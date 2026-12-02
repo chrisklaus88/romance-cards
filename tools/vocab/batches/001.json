@@ -1,0 +1,4676 @@
+[
+ {
+  "id": "can",
+  "cat": "nouns",
+  "en": "the can (drink)",
+  "es": [
+   "la lata"
+  ],
+  "it": [
+   "la lattina"
+  ],
+  "fr": [
+   "la canette"
+  ],
+  "pt": [
+   "a lata",
+   "a latinha"
+  ],
+  "note": "food can: la lata / la scatoletta / la boîte de conserve / a lata",
+  "topics": [
+   "drinks"
+  ]
+ },
+ {
+  "id": "to_like",
+  "cat": "verbs",
+  "en": "to like",
+  "es": [
+   "gustar"
+  ],
+  "it": [
+   "piacere"
+  ],
+  "fr": [
+   "aimer",
+   "aimer bien"
+  ],
+  "pt": [
+   "gostar"
+  ],
+  "note": "es/it: the thing liked is the subject (me gusta el café, mi piace il caffè) · pt: gostar de (gosto de café)",
+  "rank": 43
+ },
+ {
+  "id": "right",
+  "cat": "adjectives",
+  "en": "right (not left)",
+  "es": [
+   "derecho"
+  ],
+  "it": [
+   "destro"
+  ],
+  "fr": [
+   "droit"
+  ],
+  "pt": [
+   "direito"
+  ],
+  "note": "on the right: a la derecha / a destra / à droite / à direita",
+  "rank": 49
+ },
+ {
+  "id": "right_correct",
+  "cat": "adjectives",
+  "en": "right (correct)",
+  "es": [
+   "correcto"
+  ],
+  "it": [
+   "giusto",
+   "corretto"
+  ],
+  "fr": [
+   "juste",
+   "correct",
+   "bon"
+  ],
+  "pt": [
+   "certo",
+   "correto"
+  ],
+  "note": "to be right (person): tener razón / avere ragione / avoir raison / ter razão",
+  "rank": 49
+ },
+ {
+  "id": "to_let",
+  "cat": "verbs",
+  "en": "to let (allow)",
+  "es": [
+   "dejar",
+   "permitir"
+  ],
+  "it": [
+   "lasciare",
+   "permettere"
+  ],
+  "fr": [
+   "laisser",
+   "permettre"
+  ],
+  "pt": [
+   "deixar",
+   "permitir"
+  ],
+  "rank": 75
+ },
+ {
+  "id": "time",
+  "cat": "nouns",
+  "en": "the time",
+  "es": [
+   "el tiempo"
+  ],
+  "it": [
+   "il tempo"
+  ],
+  "fr": [
+   "le temps"
+  ],
+  "pt": [
+   "o tempo"
+  ],
+  "note": "time of day: la hora / l'ora / l'heure / a hora · one time (occasion): la vez / la volta / la fois / a vez",
+  "rank": 80
+ },
+ {
+  "id": "back",
+  "cat": "nouns",
+  "en": "the back (body)",
+  "es": [
+   "la espalda"
+  ],
+  "it": [
+   "la schiena"
+  ],
+  "fr": [
+   "le dos"
+  ],
+  "pt": [
+   "as costas"
+  ],
+  "note": "pt: costas is always plural",
+  "topics": [
+   "body"
+  ],
+  "rank": 83
+ },
+ {
+  "id": "to_look",
+  "cat": "verbs",
+  "en": "to look (at)",
+  "es": [
+   "mirar"
+  ],
+  "it": [
+   "guardare"
+  ],
+  "fr": [
+   "regarder"
+  ],
+  "pt": [
+   "olhar"
+  ],
+  "note": "to look (seem): parecer / sembrare / avoir l'air / parecer",
+  "rank": 84
+ },
+ {
+  "id": "to_take",
+  "cat": "verbs",
+  "en": "to take",
+  "es": [
+   "tomar",
+   "coger",
+   "agarrar"
+  ],
+  "it": [
+   "prendere"
+  ],
+  "fr": [
+   "prendre"
+  ],
+  "pt": [
+   "pegar",
+   "tomar"
+  ],
+  "note": "es: coger is everyday in Spain but vulgar in much of Latin America",
+  "rank": 90
+ },
+ {
+  "id": "to_tell",
+  "cat": "verbs",
+  "en": "to tell (a story)",
+  "es": [
+   "contar"
+  ],
+  "it": [
+   "raccontare"
+  ],
+  "fr": [
+   "raconter"
+  ],
+  "pt": [
+   "contar"
+  ],
+  "note": "tell someone something: decir / dire / dire / dizer",
+  "rank": 97
+ },
+ {
+  "id": "way",
+  "cat": "nouns",
+  "en": "the way (manner)",
+  "es": [
+   "la manera",
+   "la forma",
+   "el modo"
+  ],
+  "it": [
+   "il modo",
+   "la maniera"
+  ],
+  "fr": [
+   "la façon",
+   "la manière"
+  ],
+  "pt": [
+   "o jeito",
+   "a maneira",
+   "o modo",
+   "a forma"
+  ],
+  "rank": 112
+ },
+ {
+  "id": "way_path",
+  "cat": "nouns",
+  "en": "the way (path)",
+  "es": [
+   "el camino"
+  ],
+  "it": [
+   "la strada",
+   "la via"
+  ],
+  "fr": [
+   "le chemin"
+  ],
+  "pt": [
+   "o caminho"
+  ],
+  "topics": [
+   "travel"
+  ],
+  "rank": 112
+ },
+ {
+  "id": "only",
+  "cat": "adjectives",
+  "en": "only (sole)",
+  "es": [
+   "único"
+  ],
+  "it": [
+   "unico",
+   "solo"
+  ],
+  "fr": [
+   "seul",
+   "unique"
+  ],
+  "pt": [
+   "único"
+  ],
+  "note": "the only one: el único / l'unico / le seul / o único",
+  "rank": 117
+ },
+ {
+  "id": "people",
+  "cat": "nouns",
+  "en": "the people",
+  "es": [
+   "la gente"
+  ],
+  "it": [
+   "la gente"
+  ],
+  "fr": [
+   "les gens"
+  ],
+  "pt": [
+   "as pessoas",
+   "a gente"
+  ],
+  "note": "es/it: gente is singular (la gente es…) · fr: gens is plural · pt: a gente also means \"we\" in everyday speech",
+  "rank": 118
+ },
+ {
+  "id": "to_mean",
+  "cat": "verbs",
+  "en": "to mean (signify)",
+  "es": [
+   "significar",
+   "querer decir"
+  ],
+  "it": [
+   "significare",
+   "voler dire"
+  ],
+  "fr": [
+   "vouloir dire",
+   "signifier"
+  ],
+  "pt": [
+   "significar",
+   "querer dizer"
+  ],
+  "rank": 125
+ },
+ {
+  "id": "mean",
+  "cat": "adjectives",
+  "en": "mean (unkind)",
+  "es": [
+   "malo",
+   "cruel"
+  ],
+  "it": [
+   "cattivo"
+  ],
+  "fr": [
+   "méchant"
+  ],
+  "pt": [
+   "mau",
+   "malvado",
+   "maldoso"
+  ],
+  "rank": 125
+ },
+ {
+  "id": "to_thank",
+  "cat": "verbs",
+  "en": "to thank",
+  "es": [
+   "agradecer"
+  ],
+  "it": [
+   "ringraziare"
+  ],
+  "fr": [
+   "remercier"
+  ],
+  "pt": [
+   "agradecer"
+  ],
+  "rank": 131
+ },
+ {
+  "id": "sure",
+  "cat": "adjectives",
+  "en": "sure",
+  "es": [
+   "seguro"
+  ],
+  "it": [
+   "sicuro",
+   "certo"
+  ],
+  "fr": [
+   "sûr",
+   "certain"
+  ],
+  "pt": [
+   "certo",
+   "seguro"
+  ],
+  "note": "pt: I'm sure = tenho certeza",
+  "rank": 137
+ },
+ {
+  "id": "thing",
+  "cat": "nouns",
+  "en": "the thing",
+  "es": [
+   "la cosa"
+  ],
+  "it": [
+   "la cosa"
+  ],
+  "fr": [
+   "la chose"
+  ],
+  "pt": [
+   "a coisa"
+  ],
+  "rank": 138
+ },
+ {
+  "id": "to_help",
+  "cat": "verbs",
+  "en": "to help",
+  "es": [
+   "ayudar"
+  ],
+  "it": [
+   "aiutare"
+  ],
+  "fr": [
+   "aider"
+  ],
+  "pt": [
+   "ajudar"
+  ],
+  "rank": 140
+ },
+ {
+  "id": "life",
+  "cat": "nouns",
+  "en": "the life",
+  "es": [
+   "la vida"
+  ],
+  "it": [
+   "la vita"
+  ],
+  "fr": [
+   "la vie"
+  ],
+  "pt": [
+   "a vida"
+  ],
+  "rank": 146
+ },
+ {
+  "id": "to_have_to",
+  "cat": "verbs",
+  "en": "to have to (must)",
+  "es": [
+   "tener que",
+   "deber"
+  ],
+  "it": [
+   "dovere"
+  ],
+  "fr": [
+   "devoir"
+  ],
+  "pt": [
+   "ter que",
+   "dever",
+   "ter de"
+  ],
+  "rank": 156
+ },
+ {
+  "id": "other",
+  "cat": "adjectives",
+  "en": "other",
+  "es": [
+   "otro"
+  ],
+  "it": [
+   "altro"
+  ],
+  "fr": [
+   "autre"
+  ],
+  "pt": [
+   "outro"
+  ],
+  "note": "es/pt: no article for \"another\" (otro libro, outro livro)",
+  "rank": 158
+ },
+ {
+  "id": "to_wait",
+  "cat": "verbs",
+  "en": "to wait",
+  "es": [
+   "esperar"
+  ],
+  "it": [
+   "aspettare",
+   "attendere"
+  ],
+  "fr": [
+   "attendre"
+  ],
+  "pt": [
+   "esperar",
+   "aguardar"
+  ],
+  "note": "es/pt: esperar also means to hope · fr: attendre is a false friend (not \"attend\")",
+  "rank": 159
+ },
+ {
+  "id": "to_stop",
+  "cat": "verbs",
+  "en": "to stop",
+  "es": [
+   "parar",
+   "detenerse",
+   "dejar de"
+  ],
+  "it": [
+   "fermarsi",
+   "fermare",
+   "smettere"
+  ],
+  "fr": [
+   "arrêter",
+   "s'arrêter"
+  ],
+  "pt": [
+   "parar"
+  ],
+  "note": "stop doing something: dejar de / smettere di / arrêter de / parar de",
+  "rank": 160
+ },
+ {
+  "id": "stop",
+  "cat": "nouns",
+  "en": "the (bus) stop",
+  "es": [
+   "la parada"
+  ],
+  "it": [
+   "la fermata"
+  ],
+  "fr": [
+   "l'arrêt"
+  ],
+  "pt": [
+   "o ponto",
+   "a parada"
+  ],
+  "note": "fr: l'arrêt is masculine · pt: ponto de ônibus is the everyday Brazilian term · pt-PT: a paragem",
+  "topics": [
+   "travel"
+  ],
+  "rank": 160
+ },
+ {
+  "id": "to_call",
+  "cat": "verbs",
+  "en": "to call",
+  "es": [
+   "llamar"
+  ],
+  "it": [
+   "chiamare"
+  ],
+  "fr": [
+   "appeler"
+  ],
+  "pt": [
+   "chamar",
+   "ligar"
+  ],
+  "note": "pt: chamar = call someone over / call by a name; ligar = call on the phone",
+  "rank": 161
+ },
+ {
+  "id": "thought",
+  "cat": "nouns",
+  "en": "the thought",
+  "es": [
+   "el pensamiento"
+  ],
+  "it": [
+   "il pensiero"
+  ],
+  "fr": [
+   "la pensée"
+  ],
+  "pt": [
+   "o pensamento"
+  ],
+  "note": "fr: la pensée is feminine",
+  "rank": 167
+ },
+ {
+  "id": "home",
+  "cat": "nouns",
+  "en": "the home",
+  "es": [
+   "el hogar",
+   "la casa"
+  ],
+  "it": [
+   "la casa"
+  ],
+  "fr": [
+   "le foyer",
+   "la maison",
+   "le chez-soi"
+  ],
+  "pt": [
+   "o lar",
+   "a casa"
+  ],
+  "note": "at home: en casa / a casa / à la maison / em casa",
+  "topics": [
+   "home"
+  ],
+  "rank": 168
+ },
+ {
+  "id": "to_put",
+  "cat": "verbs",
+  "en": "to put (place)",
+  "es": [
+   "poner",
+   "colocar"
+  ],
+  "it": [
+   "mettere"
+  ],
+  "fr": [
+   "mettre",
+   "poser"
+  ],
+  "pt": [
+   "colocar",
+   "pôr",
+   "botar"
+  ],
+  "rank": 170
+ },
+ {
+  "id": "great",
+  "cat": "adjectives",
+  "en": "great (very good)",
+  "es": [
+   "genial",
+   "estupendo"
+  ],
+  "it": [
+   "ottimo",
+   "fantastico"
+  ],
+  "fr": [
+   "génial",
+   "super",
+   "excellent"
+  ],
+  "pt": [
+   "ótimo",
+   "fantástico"
+  ],
+  "rank": 171
+ },
+ {
+  "id": "better",
+  "cat": "adjectives",
+  "en": "better",
+  "es": [
+   "mejor"
+  ],
+  "it": [
+   "migliore"
+  ],
+  "fr": [
+   "meilleur"
+  ],
+  "pt": [
+   "melhor"
+  ],
+  "note": "as an adverb (I feel better): mejor / meglio / mieux / melhor",
+  "rank": 174
+ },
+ {
+  "id": "to_keep",
+  "cat": "verbs",
+  "en": "to keep",
+  "es": [
+   "guardar",
+   "quedarse con"
+  ],
+  "it": [
+   "tenere"
+  ],
+  "fr": [
+   "garder"
+  ],
+  "pt": [
+   "guardar",
+   "ficar com",
+   "manter"
+  ],
+  "rank": 181
+ },
+ {
+  "id": "name",
+  "cat": "nouns",
+  "en": "the name",
+  "es": [
+   "el nombre"
+  ],
+  "it": [
+   "il nome"
+  ],
+  "fr": [
+   "le nom"
+  ],
+  "pt": [
+   "o nome"
+  ],
+  "note": "fr: first name = le prénom",
+  "rank": 189
+ },
+ {
+  "id": "place",
+  "cat": "nouns",
+  "en": "the place",
+  "es": [
+   "el lugar",
+   "el sitio"
+  ],
+  "it": [
+   "il posto",
+   "il luogo"
+  ],
+  "fr": [
+   "l'endroit",
+   "le lieu"
+  ],
+  "pt": [
+   "o lugar",
+   "o local"
+  ],
+  "note": "fr: l'endroit is masculine",
+  "rank": 190
+ },
+ {
+  "id": "to_feel",
+  "cat": "verbs",
+  "en": "to feel",
+  "es": [
+   "sentir",
+   "sentirse"
+  ],
+  "it": [
+   "sentire",
+   "sentirsi"
+  ],
+  "fr": [
+   "sentir",
+   "se sentir"
+  ],
+  "pt": [
+   "sentir",
+   "sentir-se"
+  ],
+  "note": "to feel (well, sad…) is reflexive: me siento / mi sento / je me sens / me sinto",
+  "rank": 192
+ },
+ {
+  "id": "nice",
+  "cat": "adjectives",
+  "en": "nice",
+  "es": [
+   "simpático",
+   "agradable",
+   "amable"
+  ],
+  "it": [
+   "simpatico",
+   "carino",
+   "gentile"
+  ],
+  "fr": [
+   "sympathique",
+   "sympa",
+   "gentil",
+   "agréable"
+  ],
+  "pt": [
+   "legal",
+   "simpático",
+   "agradável"
+  ],
+  "note": "pt: legal is the everyday Brazilian word for nice / cool",
+  "rank": 204
+ },
+ {
+  "id": "to_believe",
+  "cat": "verbs",
+  "en": "to believe",
+  "es": [
+   "creer"
+  ],
+  "it": [
+   "credere"
+  ],
+  "fr": [
+   "croire"
+  ],
+  "pt": [
+   "acreditar",
+   "crer"
+  ],
+  "rank": 205
+ },
+ {
+  "id": "girl",
+  "cat": "nouns",
+  "en": "the girl",
+  "es": [
+   "la chica",
+   "la niña",
+   "la muchacha"
+  ],
+  "it": [
+   "la ragazza",
+   "la bambina"
+  ],
+  "fr": [
+   "la fille",
+   "la jeune fille"
+  ],
+  "pt": [
+   "a menina",
+   "a garota",
+   "a moça"
+  ],
+  "note": "little girl: la niña / la bambina / la petite fille / a menina",
+  "rank": 206
+ },
+ {
+  "id": "fine",
+  "cat": "nouns",
+  "en": "the fine (penalty)",
+  "es": [
+   "la multa"
+  ],
+  "it": [
+   "la multa"
+  ],
+  "fr": [
+   "l'amende"
+  ],
+  "pt": [
+   "a multa"
+  ],
+  "note": "fr: l'amende is feminine"
+ },
+ {
+  "id": "kind",
+  "cat": "adjectives",
+  "en": "kind (nice)",
+  "es": [
+   "amable"
+  ],
+  "it": [
+   "gentile"
+  ],
+  "fr": [
+   "gentil"
+  ],
+  "pt": [
+   "gentil",
+   "amável"
+  ],
+  "note": "it/fr: gentile / gentil is a false friend (it means kind, not gentle)",
+  "rank": 211
+ },
+ {
+  "id": "kind_type",
+  "cat": "nouns",
+  "en": "the kind (type)",
+  "es": [
+   "el tipo",
+   "la clase"
+  ],
+  "it": [
+   "il tipo",
+   "il genere"
+  ],
+  "fr": [
+   "le genre",
+   "la sorte",
+   "le type"
+  ],
+  "pt": [
+   "o tipo"
+  ],
+  "rank": 211
+ },
+ {
+  "id": "course",
+  "cat": "nouns",
+  "en": "the course (class)",
+  "es": [
+   "el curso"
+  ],
+  "it": [
+   "il corso"
+  ],
+  "fr": [
+   "le cours"
+  ],
+  "pt": [
+   "o curso"
+  ],
+  "rank": 218
+ },
+ {
+  "id": "to_stay",
+  "cat": "verbs",
+  "en": "to stay",
+  "es": [
+   "quedarse",
+   "permanecer"
+  ],
+  "it": [
+   "restare",
+   "rimanere",
+   "stare"
+  ],
+  "fr": [
+   "rester"
+  ],
+  "pt": [
+   "ficar",
+   "permanecer"
+  ],
+  "note": "fr: rester is a false friend (not \"to rest\")",
+  "topics": [
+   "travel"
+  ],
+  "rank": 219
+ },
+ {
+  "id": "left",
+  "cat": "adjectives",
+  "en": "left (not right)",
+  "es": [
+   "izquierdo"
+  ],
+  "it": [
+   "sinistro"
+  ],
+  "fr": [
+   "gauche"
+  ],
+  "pt": [
+   "esquerdo"
+  ],
+  "note": "on the left: a la izquierda / a sinistra / à gauche / à esquerda",
+  "rank": 220
+ },
+ {
+  "id": "dad",
+  "cat": "nouns",
+  "en": "the dad",
+  "es": [
+   "el papá"
+  ],
+  "it": [
+   "il papà"
+  ],
+  "fr": [
+   "le papa"
+  ],
+  "pt": [
+   "o pai",
+   "o papai"
+  ],
+  "note": "it: babbo is Tuscan/central Italy · pt: papai is what children say",
+  "topics": [
+   "family"
+  ],
+  "rank": 221
+ },
+ {
+  "id": "wrong",
+  "cat": "adjectives",
+  "en": "wrong (incorrect)",
+  "es": [
+   "equivocado",
+   "incorrecto"
+  ],
+  "it": [
+   "sbagliato"
+  ],
+  "fr": [
+   "faux",
+   "mauvais",
+   "incorrect"
+  ],
+  "pt": [
+   "errado",
+   "incorreto"
+  ],
+  "note": "to be wrong (person): equivocarse / sbagliarsi / avoir tort / estar errado",
+  "rank": 227
+ },
+ {
+  "id": "world",
+  "cat": "nouns",
+  "en": "the world",
+  "es": [
+   "el mundo"
+  ],
+  "it": [
+   "il mondo"
+  ],
+  "fr": [
+   "le monde"
+  ],
+  "pt": [
+   "o mundo"
+  ],
+  "rank": 228
+ },
+ {
+  "id": "to_listen",
+  "cat": "verbs",
+  "en": "to listen (to)",
+  "es": [
+   "escuchar"
+  ],
+  "it": [
+   "ascoltare"
+  ],
+  "fr": [
+   "écouter"
+  ],
+  "pt": [
+   "escutar",
+   "ouvir"
+  ],
+  "rank": 233
+ },
+ {
+  "id": "to_hear",
+  "cat": "verbs",
+  "en": "to hear",
+  "es": [
+   "oír",
+   "escuchar"
+  ],
+  "it": [
+   "sentire"
+  ],
+  "fr": [
+   "entendre"
+  ],
+  "pt": [
+   "ouvir"
+  ],
+  "note": "fr: entendre means to hear, not to understand (comprendre) · es: entender = to understand",
+  "rank": 236
+ },
+ {
+  "id": "to_remember",
+  "cat": "verbs",
+  "en": "to remember",
+  "es": [
+   "recordar",
+   "acordarse"
+  ],
+  "it": [
+   "ricordare",
+   "ricordarsi"
+  ],
+  "fr": [
+   "se souvenir",
+   "se rappeler"
+  ],
+  "pt": [
+   "lembrar",
+   "lembrar-se",
+   "recordar"
+  ],
+  "note": "es: acordarse de algo · fr: se souvenir de quelque chose · pt: lembrar is everyday Brazilian; lembrar-se is more formal",
+  "rank": 237
+ },
+ {
+  "id": "to_ask",
+  "cat": "verbs",
+  "en": "to ask (a question)",
+  "es": [
+   "preguntar"
+  ],
+  "it": [
+   "chiedere",
+   "domandare"
+  ],
+  "fr": [
+   "demander"
+  ],
+  "pt": [
+   "perguntar"
+  ],
+  "note": "ask for (request): pedir / chiedere / demander / pedir",
+  "rank": 238
+ },
+ {
+  "id": "to_ask_for",
+  "cat": "verbs",
+  "en": "to ask (for something)",
+  "es": [
+   "pedir"
+  ],
+  "it": [
+   "chiedere"
+  ],
+  "fr": [
+   "demander"
+  ],
+  "pt": [
+   "pedir"
+  ],
+  "note": "es/pt: pedir (request) vs preguntar / perguntar (question)",
+  "rank": 238
+ },
+ {
+  "id": "own",
+  "cat": "adjectives",
+  "en": "own (my own …)",
+  "es": [
+   "propio"
+  ],
+  "it": [
+   "proprio"
+  ],
+  "fr": [
+   "propre"
+  ],
+  "pt": [
+   "próprio"
+  ],
+  "note": "fr: propre before the noun = own (ma propre voiture), after it = clean",
+  "rank": 239
+ },
+ {
+  "id": "same",
+  "cat": "adjectives",
+  "en": "same",
+  "es": [
+   "mismo"
+  ],
+  "it": [
+   "stesso",
+   "medesimo"
+  ],
+  "fr": [
+   "même"
+  ],
+  "pt": [
+   "mesmo"
+  ],
+  "note": "used with the article: el mismo / lo stesso / le même / o mesmo",
+  "rank": 240
+ },
+ {
+  "id": "to_show",
+  "cat": "verbs",
+  "en": "to show",
+  "es": [
+   "mostrar",
+   "enseñar"
+  ],
+  "it": [
+   "mostrare",
+   "fare vedere"
+  ],
+  "fr": [
+   "montrer"
+  ],
+  "pt": [
+   "mostrar"
+  ],
+  "rank": 241
+ },
+ {
+  "id": "to_kill",
+  "cat": "verbs",
+  "en": "to kill",
+  "es": [
+   "matar"
+  ],
+  "it": [
+   "uccidere",
+   "ammazzare"
+  ],
+  "fr": [
+   "tuer"
+  ],
+  "pt": [
+   "matar"
+  ],
+  "rank": 243
+ },
+ {
+  "id": "next",
+  "cat": "adjectives",
+  "en": "next",
+  "es": [
+   "próximo",
+   "siguiente"
+  ],
+  "it": [
+   "prossimo",
+   "successivo",
+   "seguente"
+  ],
+  "fr": [
+   "prochain",
+   "suivant"
+  ],
+  "pt": [
+   "próximo",
+   "seguinte"
+  ],
+  "note": "next week: la próxima semana / la prossima settimana / la semaine prochaine / a próxima semana",
+  "rank": 246
+ },
+ {
+  "id": "to_take_care_of",
+  "cat": "verbs",
+  "en": "to take care of",
+  "es": [
+   "cuidar"
+  ],
+  "it": [
+   "prendersi cura di",
+   "badare a"
+  ],
+  "fr": [
+   "s'occuper de",
+   "prendre soin de"
+  ],
+  "pt": [
+   "cuidar",
+   "cuidar de"
+  ],
+  "rank": 248
+ },
+ {
+  "id": "to_try",
+  "cat": "verbs",
+  "en": "to try (attempt)",
+  "es": [
+   "intentar",
+   "tratar de"
+  ],
+  "it": [
+   "provare",
+   "cercare di",
+   "tentare"
+  ],
+  "fr": [
+   "essayer"
+  ],
+  "pt": [
+   "tentar"
+  ],
+  "note": "try on / taste: probar / provare / essayer / provar",
+  "rank": 252
+ },
+ {
+  "id": "dead",
+  "cat": "adjectives",
+  "en": "dead",
+  "es": [
+   "muerto"
+  ],
+  "it": [
+   "morto"
+  ],
+  "fr": [
+   "mort"
+  ],
+  "pt": [
+   "morto"
+  ],
+  "rank": 256
+ },
+ {
+  "id": "mind",
+  "cat": "nouns",
+  "en": "the mind",
+  "es": [
+   "la mente"
+  ],
+  "it": [
+   "la mente"
+  ],
+  "fr": [
+   "l'esprit"
+  ],
+  "pt": [
+   "a mente"
+  ],
+  "note": "fr: l'esprit is masculine",
+  "rank": 258
+ },
+ {
+  "id": "best",
+  "cat": "adjectives",
+  "en": "the best",
+  "es": [
+   "el mejor"
+  ],
+  "it": [
+   "il migliore"
+  ],
+  "fr": [
+   "le meilleur"
+  ],
+  "pt": [
+   "o melhor"
+  ],
+  "note": "es/it/pt: same word as \"better\", with the article",
+  "rank": 261
+ },
+ {
+  "id": "boy",
+  "cat": "nouns",
+  "en": "the boy",
+  "es": [
+   "el niño",
+   "el chico"
+  ],
+  "it": [
+   "il ragazzo",
+   "il bambino"
+  ],
+  "fr": [
+   "le garçon"
+  ],
+  "pt": [
+   "o menino",
+   "o garoto"
+  ],
+  "note": "es: chico / it: ragazzo for a teenager or young man · pt-PT: o rapaz",
+  "rank": 266
+ },
+ {
+  "id": "real",
+  "cat": "adjectives",
+  "en": "real",
+  "es": [
+   "real",
+   "verdadero"
+  ],
+  "it": [
+   "vero",
+   "reale"
+  ],
+  "fr": [
+   "vrai",
+   "réel"
+  ],
+  "pt": [
+   "real",
+   "verdadeiro"
+  ],
+  "note": "es/pt: real also means royal",
+  "rank": 272
+ },
+ {
+  "id": "room",
+  "cat": "nouns",
+  "en": "the room",
+  "es": [
+   "la habitación",
+   "el cuarto"
+  ],
+  "it": [
+   "la stanza"
+  ],
+  "fr": [
+   "la pièce",
+   "la salle"
+  ],
+  "pt": [
+   "o cômodo",
+   "a sala"
+  ],
+  "note": "es: habitación / cuarto often mean bedroom · it: camera = bedroom · fr: la chambre = bedroom · pt: o quarto = bedroom; pt-PT: a divisão",
+  "topics": [
+   "home"
+  ],
+  "rank": 275
+ },
+ {
+  "id": "to_move",
+  "cat": "verbs",
+  "en": "to move (change position)",
+  "es": [
+   "mover",
+   "moverse"
+  ],
+  "it": [
+   "muovere",
+   "spostare",
+   "muoversi"
+  ],
+  "fr": [
+   "bouger",
+   "déplacer"
+  ],
+  "pt": [
+   "mover",
+   "mexer",
+   "mover-se"
+  ],
+  "rank": 278
+ },
+ {
+  "id": "to_move_house",
+  "cat": "verbs",
+  "en": "to move (house)",
+  "es": [
+   "mudarse"
+  ],
+  "it": [
+   "traslocare",
+   "trasferirsi"
+  ],
+  "fr": [
+   "déménager"
+  ],
+  "pt": [
+   "mudar-se",
+   "mudar"
+  ],
+  "topics": [
+   "home"
+  ],
+  "rank": 278
+ },
+ {
+  "id": "to_miss",
+  "cat": "verbs",
+  "en": "to miss (someone)",
+  "es": [
+   "extrañar",
+   "echar de menos"
+  ],
+  "it": [
+   "mancare"
+  ],
+  "fr": [
+   "manquer"
+  ],
+  "pt": [
+   "sentir falta de",
+   "ter saudade de"
+  ],
+  "note": "it/fr: the person missed is the subject: mi manchi / tu me manques (I miss you) · es: echar de menos is Spain, extrañar Latin America",
+  "rank": 282
+ },
+ {
+  "id": "to_miss_bus",
+  "cat": "verbs",
+  "en": "to miss (the bus, a train)",
+  "es": [
+   "perder"
+  ],
+  "it": [
+   "perdere"
+  ],
+  "fr": [
+   "rater",
+   "manquer"
+  ],
+  "pt": [
+   "perder"
+  ],
+  "topics": [
+   "travel"
+  ],
+  "rank": 282
+ },
+ {
+  "id": "ready",
+  "cat": "adjectives",
+  "en": "ready",
+  "es": [
+   "listo",
+   "preparado"
+  ],
+  "it": [
+   "pronto",
+   "preparato"
+  ],
+  "fr": [
+   "prêt"
+  ],
+  "pt": [
+   "pronto",
+   "preparado"
+  ],
+  "note": "es: estar listo (ready) vs ser listo (clever) · it: pronto also answers the phone",
+  "rank": 289
+ },
+ {
+  "id": "idea",
+  "cat": "nouns",
+  "en": "the idea",
+  "es": [
+   "la idea"
+  ],
+  "it": [
+   "l'idea"
+  ],
+  "fr": [
+   "l'idée"
+  ],
+  "pt": [
+   "a ideia"
+  ],
+  "rank": 293
+ },
+ {
+  "id": "to_hold",
+  "cat": "verbs",
+  "en": "to hold",
+  "es": [
+   "sostener",
+   "sujetar",
+   "agarrar"
+  ],
+  "it": [
+   "tenere"
+  ],
+  "fr": [
+   "tenir"
+  ],
+  "pt": [
+   "segurar"
+  ],
+  "rank": 295
+ },
+ {
+  "id": "pretty",
+  "cat": "adjectives",
+  "en": "pretty",
+  "es": [
+   "bonito",
+   "lindo",
+   "guapo"
+  ],
+  "it": [
+   "carino",
+   "grazioso",
+   "bello"
+  ],
+  "fr": [
+   "joli"
+  ],
+  "pt": [
+   "bonito",
+   "lindo"
+  ],
+  "note": "es: guapo is for people (esp. Spain); lindo is common in Latin America",
+  "rank": 302
+ },
+ {
+  "id": "whole",
+  "cat": "adjectives",
+  "en": "whole",
+  "es": [
+   "entero"
+  ],
+  "it": [
+   "intero"
+  ],
+  "fr": [
+   "entier"
+  ],
+  "pt": [
+   "inteiro"
+  ],
+  "note": "the whole day: todo el día / tutto il giorno / toute la journée / o dia todo",
+  "rank": 308
+ },
+ {
+  "id": "to_start",
+  "cat": "verbs",
+  "en": "to start (begin)",
+  "es": [
+   "empezar",
+   "comenzar"
+  ],
+  "it": [
+   "cominciare",
+   "iniziare"
+  ],
+  "fr": [
+   "commencer"
+  ],
+  "pt": [
+   "começar"
+  ],
+  "rank": 309
+ },
+ {
+  "id": "to_use",
+  "cat": "verbs",
+  "en": "to use",
+  "es": [
+   "usar",
+   "utilizar"
+  ],
+  "it": [
+   "usare",
+   "utilizzare"
+  ],
+  "fr": [
+   "utiliser",
+   "se servir de"
+  ],
+  "pt": [
+   "usar",
+   "utilizar"
+  ],
+  "rank": 310
+ },
+ {
+  "id": "to_guess",
+  "cat": "verbs",
+  "en": "to guess",
+  "es": [
+   "adivinar"
+  ],
+  "it": [
+   "indovinare"
+  ],
+  "fr": [
+   "deviner"
+  ],
+  "pt": [
+   "adivinhar"
+  ],
+  "rank": 315
+ },
+ {
+  "id": "to_matter",
+  "cat": "verbs",
+  "en": "to matter (be important)",
+  "es": [
+   "importar"
+  ],
+  "it": [
+   "importare",
+   "contare"
+  ],
+  "fr": [
+   "compter",
+   "importer"
+  ],
+  "pt": [
+   "importar"
+  ],
+  "note": "it doesn't matter: no importa / non importa / ça ne fait rien, peu importe / não importa",
+  "rank": 317
+ },
+ {
+  "id": "to_meet",
+  "cat": "verbs",
+  "en": "to meet (someone)",
+  "es": [
+   "encontrarse",
+   "conocer"
+  ],
+  "it": [
+   "incontrare",
+   "conoscere"
+  ],
+  "fr": [
+   "rencontrer",
+   "retrouver"
+  ],
+  "pt": [
+   "encontrar",
+   "conhecer"
+  ],
+  "note": "meet for the first time: conocer / conoscere / faire la connaissance de / conhecer · es: quedar = meet up (Spain) · fr: se retrouver = meet up",
+  "rank": 318
+ },
+ {
+  "id": "to_bring",
+  "cat": "verbs",
+  "en": "to bring",
+  "es": [
+   "traer"
+  ],
+  "it": [
+   "portare"
+  ],
+  "fr": [
+   "apporter",
+   "amener"
+  ],
+  "pt": [
+   "trazer"
+  ],
+  "note": "fr: apporter for things, amener for people",
+  "rank": 319
+ },
+ {
+  "id": "to_run",
+  "cat": "verbs",
+  "en": "to run",
+  "es": [
+   "correr"
+  ],
+  "it": [
+   "correre"
+  ],
+  "fr": [
+   "courir"
+  ],
+  "pt": [
+   "correr"
+  ],
+  "rank": 322
+ },
+ {
+  "id": "hard",
+  "cat": "adjectives",
+  "en": "hard (not soft)",
+  "es": [
+   "duro"
+  ],
+  "it": [
+   "duro"
+  ],
+  "fr": [
+   "dur"
+  ],
+  "pt": [
+   "duro"
+  ],
+  "note": "hard (difficult): difícil / difficile / difficile / difícil",
+  "rank": 324
+ },
+ {
+  "id": "alone",
+  "cat": "adjectives",
+  "en": "alone",
+  "es": [
+   "solo"
+  ],
+  "it": [
+   "solo",
+   "da solo"
+  ],
+  "fr": [
+   "seul"
+  ],
+  "pt": [
+   "sozinho",
+   "só"
+  ],
+  "rank": 326
+ },
+ {
+  "id": "school",
+  "cat": "nouns",
+  "en": "the school",
+  "es": [
+   "la escuela",
+   "el colegio"
+  ],
+  "it": [
+   "la scuola"
+  ],
+  "fr": [
+   "l'école"
+  ],
+  "pt": [
+   "a escola",
+   "o colégio"
+  ],
+  "note": "fr: l'école is feminine",
+  "rank": 328
+ },
+ {
+  "id": "end",
+  "cat": "nouns",
+  "en": "the end",
+  "es": [
+   "el fin",
+   "el final"
+  ],
+  "it": [
+   "la fine"
+  ],
+  "fr": [
+   "la fin"
+  ],
+  "pt": [
+   "o fim",
+   "o final"
+  ],
+  "note": "it: la fine is feminine (il fine = the aim) · fr: la fin is feminine",
+  "rank": 331
+ },
+ {
+  "id": "to_play",
+  "cat": "verbs",
+  "en": "to play (a game, a sport)",
+  "es": [
+   "jugar"
+  ],
+  "it": [
+   "giocare"
+  ],
+  "fr": [
+   "jouer"
+  ],
+  "pt": [
+   "jogar",
+   "brincar"
+  ],
+  "note": "pt: jogar for games and sports, brincar for children playing · play an instrument: tocar / suonare / jouer de / tocar",
+  "rank": 334
+ },
+ {
+  "id": "to_play_instrument",
+  "cat": "verbs",
+  "en": "to play (an instrument)",
+  "es": [
+   "tocar"
+  ],
+  "it": [
+   "suonare"
+  ],
+  "fr": [
+   "jouer"
+  ],
+  "pt": [
+   "tocar"
+  ],
+  "note": "fr: jouer du piano, jouer de la guitare",
+  "rank": 334
+ },
+ {
+  "id": "problem",
+  "cat": "nouns",
+  "en": "the problem",
+  "es": [
+   "el problema"
+  ],
+  "it": [
+   "il problema"
+  ],
+  "fr": [
+   "le problème"
+  ],
+  "pt": [
+   "o problema"
+  ],
+  "note": "es/it/pt: problema is masculine despite the -a",
+  "rank": 338
+ },
+ {
+  "id": "to_hope",
+  "cat": "verbs",
+  "en": "to hope",
+  "es": [
+   "esperar"
+  ],
+  "it": [
+   "sperare"
+  ],
+  "fr": [
+   "espérer"
+  ],
+  "pt": [
+   "esperar"
+  ],
+  "note": "es/pt: esperar also means to wait",
+  "rank": 346
+ },
+ {
+  "id": "face",
+  "cat": "nouns",
+  "en": "the face",
+  "es": [
+   "la cara",
+   "el rostro"
+  ],
+  "it": [
+   "la faccia",
+   "il viso",
+   "il volto"
+  ],
+  "fr": [
+   "le visage",
+   "la figure"
+  ],
+  "pt": [
+   "o rosto",
+   "a cara"
+  ],
+  "note": "fr: le visage is masculine",
+  "topics": [
+   "body"
+  ],
+  "rank": 347
+ },
+ {
+  "id": "lost",
+  "cat": "adjectives",
+  "en": "lost",
+  "es": [
+   "perdido"
+  ],
+  "it": [
+   "perso",
+   "smarrito"
+  ],
+  "fr": [
+   "perdu"
+  ],
+  "pt": [
+   "perdido"
+  ],
+  "topics": [
+   "travel"
+  ],
+  "rank": 349
+ },
+ {
+  "id": "police",
+  "cat": "nouns",
+  "en": "the police",
+  "es": [
+   "la policía"
+  ],
+  "it": [
+   "la polizia"
+  ],
+  "fr": [
+   "la police"
+  ],
+  "pt": [
+   "a polícia"
+  ],
+  "note": "es: la policía = the police, el policía = an officer",
+  "rank": 350
+ },
+ {
+  "id": "excuse",
+  "cat": "nouns",
+  "en": "the excuse",
+  "es": [
+   "la excusa"
+  ],
+  "it": [
+   "la scusa"
+  ],
+  "fr": [
+   "l'excuse",
+   "le prétexte"
+  ],
+  "pt": [
+   "a desculpa"
+  ],
+  "note": "fr: l'excuse is feminine",
+  "rank": 351
+ },
+ {
+  "id": "to_turn",
+  "cat": "verbs",
+  "en": "to turn (change direction)",
+  "es": [
+   "girar",
+   "doblar"
+  ],
+  "it": [
+   "girare",
+   "svoltare"
+  ],
+  "fr": [
+   "tourner"
+  ],
+  "pt": [
+   "virar"
+  ],
+  "note": "turn left: gira a la izquierda / gira a sinistra / tournez à gauche / vire à esquerda",
+  "topics": [
+   "travel"
+  ],
+  "rank": 352
+ },
+ {
+  "id": "turn",
+  "cat": "nouns",
+  "en": "the turn (it's my turn)",
+  "es": [
+   "el turno"
+  ],
+  "it": [
+   "il turno"
+  ],
+  "fr": [
+   "le tour"
+  ],
+  "pt": [
+   "a vez"
+  ],
+  "note": "my turn: mi turno / il mio turno / mon tour / a minha vez · fr: le tour (turn) vs la tour (tower)",
+  "rank": 352
+ },
+ {
+  "id": "case",
+  "cat": "nouns",
+  "en": "the case (situation)",
+  "es": [
+   "el caso"
+  ],
+  "it": [
+   "il caso"
+  ],
+  "fr": [
+   "le cas"
+  ],
+  "pt": [
+   "o caso"
+  ],
+  "note": "in that case: en ese caso / in quel caso / dans ce cas / nesse caso",
+  "rank": 354
+ },
+ {
+  "id": "true",
+  "cat": "adjectives",
+  "en": "true",
+  "es": [
+   "verdadero",
+   "cierto"
+  ],
+  "it": [
+   "vero"
+  ],
+  "fr": [
+   "vrai"
+  ],
+  "pt": [
+   "verdadeiro"
+  ],
+  "note": "it's true: es verdad / è vero / c'est vrai / é verdade",
+  "rank": 357
+ },
+ {
+  "id": "to_die",
+  "cat": "verbs",
+  "en": "to die",
+  "es": [
+   "morir"
+  ],
+  "it": [
+   "morire"
+  ],
+  "fr": [
+   "mourir"
+  ],
+  "pt": [
+   "morrer"
+  ],
+  "rank": 358
+ },
+ {
+  "id": "to_worry",
+  "cat": "verbs",
+  "en": "to worry",
+  "es": [
+   "preocuparse"
+  ],
+  "it": [
+   "preoccuparsi"
+  ],
+  "fr": [
+   "s'inquiéter",
+   "se faire du souci"
+  ],
+  "pt": [
+   "preocupar-se"
+  ],
+  "note": "don't worry: no te preocupes / non preoccuparti / ne t'inquiète pas / não se preocupe",
+  "rank": 362
+ },
+ {
+  "id": "watch",
+  "cat": "nouns",
+  "en": "the watch",
+  "es": [
+   "el reloj"
+  ],
+  "it": [
+   "l'orologio"
+  ],
+  "fr": [
+   "la montre"
+  ],
+  "pt": [
+   "o relógio"
+  ],
+  "note": "es/it/pt: same word as clock · fr: la montre (watch) vs l'horloge (clock)",
+  "rank": 365
+ },
+ {
+  "id": "to_watch",
+  "cat": "verbs",
+  "en": "to watch",
+  "es": [
+   "mirar",
+   "ver"
+  ],
+  "it": [
+   "guardare"
+  ],
+  "fr": [
+   "regarder"
+  ],
+  "pt": [
+   "assistir",
+   "ver"
+  ],
+  "note": "watch TV: ver la tele / guardare la TV / regarder la télé / assistir TV",
+  "rank": 365
+ },
+ {
+  "id": "music",
+  "cat": "nouns",
+  "en": "the music",
+  "es": [
+   "la música"
+  ],
+  "it": [
+   "la musica"
+  ],
+  "fr": [
+   "la musique"
+  ],
+  "pt": [
+   "a música"
+  ],
+  "rank": 366
+ },
+ {
+  "id": "to_sit",
+  "cat": "verbs",
+  "en": "to sit (down)",
+  "es": [
+   "sentarse"
+  ],
+  "it": [
+   "sedersi"
+  ],
+  "fr": [
+   "s'asseoir"
+  ],
+  "pt": [
+   "sentar-se",
+   "sentar"
+  ],
+  "note": "pt: sentar is common in Brazil (senta aí)",
+  "rank": 372
+ },
+ {
+  "id": "second",
+  "cat": "adjectives",
+  "en": "second",
+  "es": [
+   "segundo"
+  ],
+  "it": [
+   "secondo"
+  ],
+  "fr": [
+   "deuxième",
+   "second"
+  ],
+  "pt": [
+   "segundo"
+  ],
+  "rank": 376
+ },
+ {
+  "id": "second_noun",
+  "cat": "nouns",
+  "en": "the second (time)",
+  "es": [
+   "el segundo"
+  ],
+  "it": [
+   "il secondo"
+  ],
+  "fr": [
+   "la seconde"
+  ],
+  "pt": [
+   "o segundo"
+  ],
+  "note": "fr: la seconde is feminine",
+  "rank": 376
+ },
+ {
+  "id": "person",
+  "cat": "nouns",
+  "en": "the person",
+  "es": [
+   "la persona"
+  ],
+  "it": [
+   "la persona"
+  ],
+  "fr": [
+   "la personne"
+  ],
+  "pt": [
+   "a pessoa"
+  ],
+  "note": "always feminine, even for a man",
+  "rank": 379
+ },
+ {
+  "id": "part",
+  "cat": "nouns",
+  "en": "the part",
+  "es": [
+   "la parte"
+  ],
+  "it": [
+   "la parte"
+  ],
+  "fr": [
+   "la partie"
+  ],
+  "pt": [
+   "a parte"
+  ],
+  "rank": 380
+ },
+ {
+  "id": "late",
+  "cat": "adjectives",
+  "en": "late (not on time)",
+  "es": [
+   "tarde",
+   "atrasado"
+  ],
+  "it": [
+   "in ritardo",
+   "tardi"
+  ],
+  "fr": [
+   "en retard"
+  ],
+  "pt": [
+   "atrasado"
+  ],
+  "note": "to be late: llegar tarde / essere in ritardo / être en retard / estar atrasado · it is late (time of day): es tarde / è tardi / il est tard / é tarde",
+  "rank": 382
+ },
+ {
+  "id": "stuff",
+  "cat": "nouns",
+  "en": "the stuff (things)",
+  "es": [
+   "las cosas"
+  ],
+  "it": [
+   "la roba",
+   "le cose"
+  ],
+  "fr": [
+   "les affaires",
+   "les trucs",
+   "les choses"
+  ],
+  "pt": [
+   "as coisas"
+  ],
+  "rank": 383
+ },
+ {
+  "id": "death",
+  "cat": "nouns",
+  "en": "the death",
+  "es": [
+   "la muerte"
+  ],
+  "it": [
+   "la morte"
+  ],
+  "fr": [
+   "la mort"
+  ],
+  "pt": [
+   "a morte"
+  ],
+  "rank": 386
+ },
+ {
+  "id": "minute",
+  "cat": "nouns",
+  "en": "the minute",
+  "es": [
+   "el minuto"
+  ],
+  "it": [
+   "il minuto"
+  ],
+  "fr": [
+   "la minute"
+  ],
+  "pt": [
+   "o minuto"
+  ],
+  "note": "fr: la minute is feminine",
+  "rank": 387
+ },
+ {
+  "id": "to_pay",
+  "cat": "verbs",
+  "en": "to pay",
+  "es": [
+   "pagar"
+  ],
+  "it": [
+   "pagare"
+  ],
+  "fr": [
+   "payer"
+  ],
+  "pt": [
+   "pagar"
+  ],
+  "rank": 388
+ },
+ {
+  "id": "crazy",
+  "cat": "adjectives",
+  "en": "crazy",
+  "es": [
+   "loco"
+  ],
+  "it": [
+   "pazzo",
+   "matto"
+  ],
+  "fr": [
+   "fou"
+  ],
+  "pt": [
+   "louco",
+   "maluco",
+   "doido"
+  ],
+  "rank": 389
+ },
+ {
+  "id": "to_forget",
+  "cat": "verbs",
+  "en": "to forget",
+  "es": [
+   "olvidar",
+   "olvidarse"
+  ],
+  "it": [
+   "dimenticare",
+   "scordare"
+  ],
+  "fr": [
+   "oublier"
+  ],
+  "pt": [
+   "esquecer",
+   "esquecer-se"
+  ],
+  "rank": 390
+ },
+ {
+  "id": "to_change",
+  "cat": "verbs",
+  "en": "to change",
+  "es": [
+   "cambiar"
+  ],
+  "it": [
+   "cambiare"
+  ],
+  "fr": [
+   "changer"
+  ],
+  "pt": [
+   "mudar",
+   "trocar"
+  ],
+  "note": "pt: trocar = to swap/exchange one thing for another",
+  "rank": 393
+ },
+ {
+  "id": "change",
+  "cat": "nouns",
+  "en": "the change",
+  "es": [
+   "el cambio"
+  ],
+  "it": [
+   "il cambiamento",
+   "il cambio"
+  ],
+  "fr": [
+   "le changement"
+  ],
+  "pt": [
+   "a mudança"
+  ],
+  "note": "money given back after paying: es el cambio / la vuelta, it il resto, fr la monnaie, pt o troco",
+  "rank": 393
+ },
+ {
+  "id": "to_happen",
+  "cat": "verbs",
+  "en": "to happen",
+  "es": [
+   "pasar",
+   "suceder",
+   "ocurrir"
+  ],
+  "it": [
+   "succedere",
+   "accadere"
+  ],
+  "fr": [
+   "arriver",
+   "se passer"
+  ],
+  "pt": [
+   "acontecer"
+  ],
+  "rank": 395
+ },
+ {
+  "id": "far",
+  "cat": "adjectives",
+  "en": "far (distant)",
+  "es": [
+   "lejano"
+  ],
+  "it": [
+   "lontano"
+  ],
+  "fr": [
+   "lointain",
+   "éloigné"
+  ],
+  "pt": [
+   "distante"
+  ],
+  "note": "as an adverb (it's far): es lejos, it lontano, fr loin, pt longe",
+  "rank": 399
+ },
+ {
+  "id": "to_hit",
+  "cat": "verbs",
+  "en": "to hit",
+  "es": [
+   "golpear",
+   "pegar"
+  ],
+  "it": [
+   "colpire",
+   "picchiare"
+  ],
+  "fr": [
+   "frapper"
+  ],
+  "pt": [
+   "bater",
+   "golpear"
+  ],
+  "rank": 406
+ },
+ {
+  "id": "to_check",
+  "cat": "verbs",
+  "en": "to check",
+  "es": [
+   "revisar",
+   "comprobar",
+   "verificar"
+  ],
+  "it": [
+   "controllare",
+   "verificare"
+  ],
+  "fr": [
+   "vérifier",
+   "contrôler"
+  ],
+  "pt": [
+   "verificar",
+   "checar",
+   "conferir"
+  ],
+  "rank": 410
+ },
+ {
+  "id": "deal",
+  "cat": "nouns",
+  "en": "the deal (agreement)",
+  "es": [
+   "el trato",
+   "el acuerdo"
+  ],
+  "it": [
+   "l'accordo",
+   "l'affare"
+  ],
+  "fr": [
+   "l'accord",
+   "le marché"
+  ],
+  "pt": [
+   "o acordo",
+   "o negócio"
+  ],
+  "rank": 413
+ },
+ {
+  "id": "different",
+  "cat": "adjectives",
+  "en": "different",
+  "es": [
+   "diferente",
+   "distinto"
+  ],
+  "it": [
+   "diverso",
+   "differente"
+  ],
+  "fr": [
+   "différent"
+  ],
+  "pt": [
+   "diferente"
+  ],
+  "rank": 414
+ },
+ {
+  "id": "point",
+  "cat": "nouns",
+  "en": "the point (dot, place)",
+  "es": [
+   "el punto"
+  ],
+  "it": [
+   "il punto"
+  ],
+  "fr": [
+   "le point"
+  ],
+  "pt": [
+   "o ponto"
+  ],
+  "rank": 416
+ },
+ {
+  "id": "body",
+  "cat": "nouns",
+  "en": "the body",
+  "es": [
+   "el cuerpo"
+  ],
+  "it": [
+   "il corpo"
+  ],
+  "fr": [
+   "le corps"
+  ],
+  "pt": [
+   "o corpo"
+  ],
+  "topics": [
+   "body"
+  ],
+  "rank": 423
+ },
+ {
+  "id": "to_be_afraid",
+  "cat": "verbs",
+  "en": "to be afraid",
+  "es": [
+   "tener miedo"
+  ],
+  "it": [
+   "avere paura"
+  ],
+  "fr": [
+   "avoir peur"
+  ],
+  "pt": [
+   "ter medo"
+  ],
+  "rank": 424
+ },
+ {
+  "id": "chance",
+  "cat": "nouns",
+  "en": "the chance (opportunity)",
+  "es": [
+   "la oportunidad"
+  ],
+  "it": [
+   "l'occasione",
+   "la possibilità",
+   "l'opportunità"
+  ],
+  "fr": [
+   "l'occasion",
+   "la chance"
+  ],
+  "pt": [
+   "a chance",
+   "a oportunidade"
+  ],
+  "note": "fr: la chance usually means luck",
+  "rank": 426
+ },
+ {
+  "id": "dear",
+  "cat": "adjectives",
+  "en": "dear (beloved)",
+  "es": [
+   "querido"
+  ],
+  "it": [
+   "caro"
+  ],
+  "fr": [
+   "cher"
+  ],
+  "pt": [
+   "querido"
+  ],
+  "rank": 427
+ },
+ {
+  "id": "party",
+  "cat": "nouns",
+  "en": "the party (celebration)",
+  "es": [
+   "la fiesta"
+  ],
+  "it": [
+   "la festa"
+  ],
+  "fr": [
+   "la fête"
+  ],
+  "pt": [
+   "a festa"
+  ],
+  "rank": 433
+ },
+ {
+  "id": "fun",
+  "cat": "adjectives",
+  "en": "fun",
+  "es": [
+   "divertido"
+  ],
+  "it": [
+   "divertente"
+  ],
+  "fr": [
+   "amusant",
+   "sympa"
+  ],
+  "pt": [
+   "divertido",
+   "legal"
+  ],
+  "note": "pt: legal is everyday Brazilian",
+  "rank": 434
+ },
+ {
+  "id": "word",
+  "cat": "nouns",
+  "en": "the word",
+  "es": [
+   "la palabra"
+  ],
+  "it": [
+   "la parola"
+  ],
+  "fr": [
+   "le mot"
+  ],
+  "pt": [
+   "a palavra"
+  ],
+  "note": "fr: le mot is masculine",
+  "rank": 436
+ },
+ {
+  "id": "important",
+  "cat": "adjectives",
+  "en": "important",
+  "es": [
+   "importante"
+  ],
+  "it": [
+   "importante"
+  ],
+  "fr": [
+   "important"
+  ],
+  "pt": [
+   "importante"
+  ],
+  "rank": 438
+ },
+ {
+  "id": "story",
+  "cat": "nouns",
+  "en": "the story",
+  "es": [
+   "la historia",
+   "el cuento"
+  ],
+  "it": [
+   "la storia",
+   "il racconto"
+  ],
+  "fr": [
+   "l'histoire"
+  ],
+  "pt": [
+   "a história"
+  ],
+  "rank": 441
+ },
+ {
+  "id": "number",
+  "cat": "nouns",
+  "en": "the number",
+  "es": [
+   "el número"
+  ],
+  "it": [
+   "il numero"
+  ],
+  "fr": [
+   "le numéro",
+   "le nombre"
+  ],
+  "pt": [
+   "o número"
+  ],
+  "note": "fr: le numéro = phone/house number, le nombre = quantity",
+  "rank": 442
+ },
+ {
+  "id": "to_hurt",
+  "cat": "verbs",
+  "en": "to hurt (injure)",
+  "es": [
+   "hacer daño",
+   "lastimar",
+   "herir"
+  ],
+  "it": [
+   "fare male",
+   "ferire"
+  ],
+  "fr": [
+   "faire mal",
+   "blesser"
+  ],
+  "pt": [
+   "machucar",
+   "ferir"
+  ],
+  "note": "a body part that hurts: es doler, it fare male, fr faire mal, pt doer",
+  "rank": 446
+ },
+ {
+  "id": "to_wish",
+  "cat": "verbs",
+  "en": "to wish",
+  "es": [
+   "desear"
+  ],
+  "it": [
+   "desiderare",
+   "augurare"
+  ],
+  "fr": [
+   "souhaiter"
+  ],
+  "pt": [
+   "desejar"
+  ],
+  "note": "it: augurare = to wish someone something",
+  "rank": 447
+ },
+ {
+  "id": "moment",
+  "cat": "nouns",
+  "en": "the moment",
+  "es": [
+   "el momento"
+  ],
+  "it": [
+   "il momento",
+   "l'attimo"
+  ],
+  "fr": [
+   "le moment",
+   "l'instant"
+  ],
+  "pt": [
+   "o momento"
+  ],
+  "rank": 448
+ },
+ {
+  "id": "to_fight",
+  "cat": "verbs",
+  "en": "to fight",
+  "es": [
+   "pelear",
+   "luchar"
+  ],
+  "it": [
+   "combattere",
+   "lottare"
+  ],
+  "fr": [
+   "se battre"
+  ],
+  "pt": [
+   "brigar",
+   "lutar"
+  ],
+  "note": "pt: brigar is everyday for a fight or quarrel",
+  "rank": 449
+ },
+ {
+  "id": "to_rest",
+  "cat": "verbs",
+  "en": "to rest",
+  "es": [
+   "descansar"
+  ],
+  "it": [
+   "riposarsi",
+   "riposare"
+  ],
+  "fr": [
+   "se reposer"
+  ],
+  "pt": [
+   "descansar"
+  ],
+  "rank": 453
+ },
+ {
+  "id": "rest",
+  "cat": "nouns",
+  "en": "the rest (remainder)",
+  "es": [
+   "el resto"
+  ],
+  "it": [
+   "il resto"
+  ],
+  "fr": [
+   "le reste"
+  ],
+  "pt": [
+   "o resto"
+  ],
+  "rank": 453
+ },
+ {
+  "id": "fire",
+  "cat": "nouns",
+  "en": "the fire",
+  "es": [
+   "el fuego"
+  ],
+  "it": [
+   "il fuoco"
+  ],
+  "fr": [
+   "le feu"
+  ],
+  "pt": [
+   "o fogo"
+  ],
+  "note": "a fire that destroys a building: es el incendio, it l'incendio, fr l'incendie, pt o incêndio",
+  "rank": 455
+ },
+ {
+  "id": "game",
+  "cat": "nouns",
+  "en": "the game",
+  "es": [
+   "el juego"
+  ],
+  "it": [
+   "il gioco"
+  ],
+  "fr": [
+   "le jeu"
+  ],
+  "pt": [
+   "o jogo"
+  ],
+  "note": "a match: es el partido, it la partita, fr le match / la partie, pt o jogo",
+  "rank": 456
+ },
+ {
+  "id": "side",
+  "cat": "nouns",
+  "en": "the side",
+  "es": [
+   "el lado"
+  ],
+  "it": [
+   "il lato"
+  ],
+  "fr": [
+   "le côté"
+  ],
+  "pt": [
+   "o lado"
+  ],
+  "rank": 460
+ },
+ {
+  "id": "to_stand",
+  "cat": "verbs",
+  "en": "to stand (be on one's feet)",
+  "es": [
+   "estar de pie"
+  ],
+  "it": [
+   "stare in piedi"
+  ],
+  "fr": [
+   "être debout"
+  ],
+  "pt": [
+   "estar em pé",
+   "ficar em pé"
+  ],
+  "note": "es: estar parado in Latin America · pt-PT: estar de pé",
+  "rank": 461
+ },
+ {
+  "id": "to_cut",
+  "cat": "verbs",
+  "en": "to cut",
+  "es": [
+   "cortar"
+  ],
+  "it": [
+   "tagliare"
+  ],
+  "fr": [
+   "couper"
+  ],
+  "pt": [
+   "cortar"
+  ],
+  "rank": 464
+ },
+ {
+  "id": "truth",
+  "cat": "nouns",
+  "en": "the truth",
+  "es": [
+   "la verdad"
+  ],
+  "it": [
+   "la verità"
+  ],
+  "fr": [
+   "la vérité"
+  ],
+  "pt": [
+   "a verdade"
+  ],
+  "rank": 476
+ },
+ {
+  "id": "blood",
+  "cat": "nouns",
+  "en": "the blood",
+  "es": [
+   "la sangre"
+  ],
+  "it": [
+   "il sangue"
+  ],
+  "fr": [
+   "le sang"
+  ],
+  "pt": [
+   "o sangue"
+  ],
+  "note": "es: la sangre is feminine",
+  "topics": [
+   "body"
+  ],
+  "rank": 477
+ },
+ {
+  "id": "able",
+  "cat": "adjectives",
+  "en": "able",
+  "es": [
+   "capaz"
+  ],
+  "it": [
+   "capace",
+   "in grado"
+  ],
+  "fr": [
+   "capable"
+  ],
+  "pt": [
+   "capaz"
+  ],
+  "rank": 478
+ },
+ {
+  "id": "lady",
+  "cat": "nouns",
+  "en": "the lady",
+  "es": [
+   "la señora",
+   "la dama"
+  ],
+  "it": [
+   "la signora"
+  ],
+  "fr": [
+   "la dame"
+  ],
+  "pt": [
+   "a senhora"
+  ],
+  "rank": 479
+ },
+ {
+  "id": "shot",
+  "cat": "nouns",
+  "en": "the shot (gunshot)",
+  "es": [
+   "el disparo",
+   "el tiro"
+  ],
+  "it": [
+   "lo sparo",
+   "il colpo"
+  ],
+  "fr": [
+   "le coup de feu",
+   "le tir"
+  ],
+  "pt": [
+   "o tiro",
+   "o disparo"
+  ],
+  "rank": 483
+ },
+ {
+  "id": "reason",
+  "cat": "nouns",
+  "en": "the reason",
+  "es": [
+   "la razón",
+   "el motivo"
+  ],
+  "it": [
+   "la ragione",
+   "il motivo"
+  ],
+  "fr": [
+   "la raison"
+  ],
+  "pt": [
+   "o motivo",
+   "a razão"
+  ],
+  "rank": 484
+ },
+ {
+  "id": "trouble",
+  "cat": "nouns",
+  "en": "the trouble",
+  "es": [
+   "el problema",
+   "el lío"
+  ],
+  "it": [
+   "il guaio",
+   "il problema"
+  ],
+  "fr": [
+   "les ennuis",
+   "le problème"
+  ],
+  "pt": [
+   "o problema",
+   "a encrenca"
+  ],
+  "note": "es/it/pt: el/il/o problema is masculine · fr: les ennuis is plural",
+  "rank": 485
+ },
+ {
+  "id": "to_break",
+  "cat": "verbs",
+  "en": "to break",
+  "es": [
+   "romper"
+  ],
+  "it": [
+   "rompere"
+  ],
+  "fr": [
+   "casser",
+   "briser"
+  ],
+  "pt": [
+   "quebrar"
+  ],
+  "note": "pt-PT: partir",
+  "rank": 486
+ },
+ {
+  "id": "break",
+  "cat": "nouns",
+  "en": "the break (pause)",
+  "es": [
+   "el descanso",
+   "la pausa"
+  ],
+  "it": [
+   "la pausa"
+  ],
+  "fr": [
+   "la pause"
+  ],
+  "pt": [
+   "a pausa",
+   "o intervalo"
+  ],
+  "topics": [
+   "work"
+  ],
+  "rank": 486
+ },
+ {
+  "id": "war",
+  "cat": "nouns",
+  "en": "the war",
+  "es": [
+   "la guerra"
+  ],
+  "it": [
+   "la guerra"
+  ],
+  "fr": [
+   "la guerre"
+  ],
+  "pt": [
+   "a guerra"
+  ],
+  "rank": 487
+ },
+ {
+  "id": "to_walk",
+  "cat": "verbs",
+  "en": "to walk",
+  "es": [
+   "caminar",
+   "andar"
+  ],
+  "it": [
+   "camminare"
+  ],
+  "fr": [
+   "marcher"
+  ],
+  "pt": [
+   "andar",
+   "caminhar"
+  ],
+  "rank": 489
+ },
+ {
+  "id": "walk",
+  "cat": "nouns",
+  "en": "the walk",
+  "es": [
+   "el paseo",
+   "la caminata"
+  ],
+  "it": [
+   "la passeggiata"
+  ],
+  "fr": [
+   "la promenade",
+   "la balade"
+  ],
+  "pt": [
+   "o passeio",
+   "a caminhada"
+  ],
+  "rank": 489
+ },
+ {
+  "id": "town",
+  "cat": "nouns",
+  "en": "the town",
+  "es": [
+   "el pueblo"
+  ],
+  "it": [
+   "il paese",
+   "la cittadina"
+  ],
+  "fr": [
+   "la petite ville",
+   "la ville"
+  ],
+  "pt": [
+   "a cidade",
+   "a cidadezinha"
+  ],
+  "note": "a big city: es la ciudad, it la città, fr la ville, pt a cidade",
+  "topics": [
+   "travel"
+  ],
+  "rank": 490
+ },
+ {
+  "id": "to_trust",
+  "cat": "verbs",
+  "en": "to trust",
+  "es": [
+   "confiar"
+  ],
+  "it": [
+   "fidarsi"
+  ],
+  "fr": [
+   "faire confiance",
+   "se fier"
+  ],
+  "pt": [
+   "confiar"
+  ],
+  "note": "es/pt: confiar en/em · it: fidarsi di · fr: faire confiance à",
+  "rank": 491
+ },
+ {
+  "id": "question",
+  "cat": "nouns",
+  "en": "the question",
+  "es": [
+   "la pregunta"
+  ],
+  "it": [
+   "la domanda"
+  ],
+  "fr": [
+   "la question"
+  ],
+  "pt": [
+   "a pergunta"
+  ],
+  "note": "false friend: es la cuestión / it la questione = issue, matter",
+  "rank": 495
+ },
+ {
+  "id": "couple",
+  "cat": "nouns",
+  "en": "the couple",
+  "es": [
+   "la pareja"
+  ],
+  "it": [
+   "la coppia"
+  ],
+  "fr": [
+   "le couple"
+  ],
+  "pt": [
+   "o casal"
+  ],
+  "note": "fr: le couple and pt: o casal are masculine",
+  "rank": 501
+ },
+ {
+  "id": "half",
+  "cat": "nouns",
+  "en": "the half",
+  "es": [
+   "la mitad"
+  ],
+  "it": [
+   "la metà"
+  ],
+  "fr": [
+   "la moitié"
+  ],
+  "pt": [
+   "a metade"
+  ],
+  "rank": 502
+ },
+ {
+  "id": "cool",
+  "cat": "adjectives",
+  "en": "cool (slightly cold)",
+  "es": [
+   "fresco"
+  ],
+  "it": [
+   "fresco"
+  ],
+  "fr": [
+   "frais"
+  ],
+  "pt": [
+   "fresco"
+  ],
+  "note": "slang 'cool' (great): es genial / guay (Spain) / chévere, it figo, fr cool / chouette, pt legal / bacana",
+  "topics": [
+   "weather"
+  ],
+  "rank": 504
+ },
+ {
+  "id": "free",
+  "cat": "adjectives",
+  "en": "free (not captive)",
+  "es": [
+   "libre"
+  ],
+  "it": [
+   "libero"
+  ],
+  "fr": [
+   "libre"
+  ],
+  "pt": [
+   "livre"
+  ],
+  "rank": 505
+ },
+ {
+  "id": "free_cost",
+  "cat": "adjectives",
+  "en": "free (no cost)",
+  "es": [
+   "gratis",
+   "gratuito"
+  ],
+  "it": [
+   "gratuito",
+   "gratis"
+  ],
+  "fr": [
+   "gratuit"
+  ],
+  "pt": [
+   "grátis",
+   "gratuito",
+   "de graça"
+  ],
+  "rank": 505
+ },
+ {
+  "id": "power",
+  "cat": "nouns",
+  "en": "the power",
+  "es": [
+   "el poder"
+  ],
+  "it": [
+   "il potere"
+  ],
+  "fr": [
+   "le pouvoir"
+  ],
+  "pt": [
+   "o poder"
+  ],
+  "rank": 508
+ },
+ {
+  "id": "honey",
+  "cat": "nouns",
+  "en": "the honey",
+  "es": [
+   "la miel"
+  ],
+  "it": [
+   "il miele"
+  ],
+  "fr": [
+   "le miel"
+  ],
+  "pt": [
+   "o mel"
+  ],
+  "note": "es: la miel is feminine",
+  "topics": [
+   "food"
+  ],
+  "rank": 513
+ },
+ {
+  "id": "team",
+  "cat": "nouns",
+  "en": "the team",
+  "es": [
+   "el equipo"
+  ],
+  "it": [
+   "la squadra"
+  ],
+  "fr": [
+   "l'équipe"
+  ],
+  "pt": [
+   "o time",
+   "a equipe"
+  ],
+  "note": "fr: l'équipe is feminine · pt: o time for sports, a equipe at work · pt-PT: a equipa",
+  "rank": 516
+ },
+ {
+  "id": "answer",
+  "cat": "nouns",
+  "en": "the answer",
+  "es": [
+   "la respuesta"
+  ],
+  "it": [
+   "la risposta"
+  ],
+  "fr": [
+   "la réponse"
+  ],
+  "pt": [
+   "a resposta"
+  ],
+  "rank": 517
+ },
+ {
+  "id": "to_answer",
+  "cat": "verbs",
+  "en": "to answer",
+  "es": [
+   "responder",
+   "contestar"
+  ],
+  "it": [
+   "rispondere"
+  ],
+  "fr": [
+   "répondre"
+  ],
+  "pt": [
+   "responder"
+  ],
+  "rank": 517
+ },
+ {
+  "id": "gun",
+  "cat": "nouns",
+  "en": "the gun",
+  "es": [
+   "la pistola",
+   "el arma"
+  ],
+  "it": [
+   "la pistola",
+   "l'arma"
+  ],
+  "fr": [
+   "le pistolet",
+   "l'arme"
+  ],
+  "pt": [
+   "a arma",
+   "a pistola"
+  ],
+  "note": "es: el arma is feminine (las armas)",
+  "rank": 518
+ },
+ {
+  "id": "line",
+  "cat": "nouns",
+  "en": "the line",
+  "es": [
+   "la línea"
+  ],
+  "it": [
+   "la linea",
+   "la riga"
+  ],
+  "fr": [
+   "la ligne"
+  ],
+  "pt": [
+   "a linha"
+  ],
+  "rank": 520
+ },
+ {
+  "id": "to_send",
+  "cat": "verbs",
+  "en": "to send",
+  "es": [
+   "enviar",
+   "mandar"
+  ],
+  "it": [
+   "mandare",
+   "inviare"
+  ],
+  "fr": [
+   "envoyer"
+  ],
+  "pt": [
+   "enviar",
+   "mandar"
+  ],
+  "rank": 521
+ },
+ {
+  "id": "news",
+  "cat": "nouns",
+  "en": "the news",
+  "es": [
+   "las noticias",
+   "la noticia"
+  ],
+  "it": [
+   "le notizie",
+   "la notizia"
+  ],
+  "fr": [
+   "les nouvelles",
+   "les informations",
+   "les infos"
+  ],
+  "pt": [
+   "as notícias",
+   "a notícia"
+  ],
+  "note": "plural in all four · TV news: es el noticiero / el telediario (Spain), it il telegiornale, fr le journal télévisé, pt o jornal",
+  "rank": 522
+ },
+ {
+  "id": "stupid",
+  "cat": "adjectives",
+  "en": "stupid",
+  "es": [
+   "estúpido",
+   "tonto"
+  ],
+  "it": [
+   "stupido",
+   "scemo"
+  ],
+  "fr": [
+   "stupide",
+   "bête"
+  ],
+  "pt": [
+   "estúpido",
+   "burro"
+  ],
+  "rank": 523
+ },
+ {
+  "id": "to_hurry",
+  "cat": "verbs",
+  "en": "to hurry",
+  "es": [
+   "darse prisa",
+   "apurarse",
+   "apresurarse"
+  ],
+  "it": [
+   "sbrigarsi",
+   "affrettarsi"
+  ],
+  "fr": [
+   "se dépêcher",
+   "se presser"
+  ],
+  "pt": [
+   "apressar-se"
+  ],
+  "note": "es: darse prisa in Spain, apurarse in Latin America · pt: in Brazil usually se apressar (eu me apresso)",
+  "rank": 525
+ },
+ {
+  "id": "full",
+  "cat": "adjectives",
+  "en": "full",
+  "es": [
+   "lleno"
+  ],
+  "it": [
+   "pieno"
+  ],
+  "fr": [
+   "plein"
+  ],
+  "pt": [
+   "cheio"
+  ],
+  "note": "\"I'm full\" (after eating): es estoy lleno · it sono pieno · fr j'ai bien mangé (je suis plein sounds odd) · pt estou satisfeito",
+  "rank": 526
+ },
+ {
+  "id": "to_save_rescue",
+  "cat": "verbs",
+  "en": "to save (rescue)",
+  "es": [
+   "salvar",
+   "rescatar"
+  ],
+  "it": [
+   "salvare"
+  ],
+  "fr": [
+   "sauver"
+  ],
+  "pt": [
+   "salvar"
+  ],
+  "rank": 528
+ },
+ {
+  "id": "to_save_money",
+  "cat": "verbs",
+  "en": "to save (money)",
+  "es": [
+   "ahorrar"
+  ],
+  "it": [
+   "risparmiare"
+  ],
+  "fr": [
+   "économiser",
+   "épargner"
+  ],
+  "pt": [
+   "economizar",
+   "poupar"
+  ],
+  "topics": [
+   "work"
+  ],
+  "rank": 528
+ },
+ {
+  "id": "to_become",
+  "cat": "verbs",
+  "en": "to become",
+  "es": [
+   "volverse",
+   "hacerse",
+   "convertirse en",
+   "ponerse"
+  ],
+  "it": [
+   "diventare"
+  ],
+  "fr": [
+   "devenir"
+  ],
+  "pt": [
+   "tornar-se",
+   "ficar",
+   "virar"
+  ],
+  "note": "es: ponerse for moods (ponerse triste), hacerse for chosen changes (hacerse médico), convertirse en for transformations · pt: ficar for moods (ficar triste)",
+  "rank": 530
+ },
+ {
+  "id": "to_hate",
+  "cat": "verbs",
+  "en": "to hate",
+  "es": [
+   "odiar"
+  ],
+  "it": [
+   "odiare"
+  ],
+  "fr": [
+   "détester",
+   "haïr"
+  ],
+  "pt": [
+   "odiar"
+  ],
+  "note": "fr: haïr is stronger and more formal",
+  "rank": 532
+ },
+ {
+  "id": "light",
+  "cat": "nouns",
+  "en": "the light",
+  "es": [
+   "la luz"
+  ],
+  "it": [
+   "la luce"
+  ],
+  "fr": [
+   "la lumière"
+  ],
+  "pt": [
+   "a luz"
+  ],
+  "rank": 535
+ },
+ {
+  "id": "light_adj",
+  "cat": "adjectives",
+  "en": "light (not heavy)",
+  "es": [
+   "ligero",
+   "liviano"
+  ],
+  "it": [
+   "leggero"
+  ],
+  "fr": [
+   "léger"
+  ],
+  "pt": [
+   "leve"
+  ],
+  "note": "es: liviano is common in Latin America · light color: claro / chiaro / clair / claro",
+  "rank": 535
+ },
+ {
+  "id": "country",
+  "cat": "nouns",
+  "en": "the country (nation)",
+  "es": [
+   "el país"
+  ],
+  "it": [
+   "il paese"
+  ],
+  "fr": [
+   "le pays"
+  ],
+  "pt": [
+   "o país"
+  ],
+  "note": "it: il paese also means village · the countryside: el campo / la campagna / la campagne / o campo",
+  "topics": [
+   "travel"
+  ],
+  "rank": 539
+ },
+ {
+  "id": "clear",
+  "cat": "adjectives",
+  "en": "clear",
+  "es": [
+   "claro"
+  ],
+  "it": [
+   "chiaro"
+  ],
+  "fr": [
+   "clair"
+  ],
+  "pt": [
+   "claro"
+  ],
+  "note": "clear sky: despejado / sereno / dégagé / limpo",
+  "rank": 540
+ },
+ {
+  "id": "order",
+  "cat": "nouns",
+  "en": "the order (tidiness / sequence)",
+  "es": [
+   "el orden"
+  ],
+  "it": [
+   "l'ordine"
+  ],
+  "fr": [
+   "l'ordre"
+  ],
+  "pt": [
+   "a ordem"
+  ],
+  "note": "es: el orden = arrangement, la orden = command · pt: a ordem is feminine",
+  "rank": 541
+ },
+ {
+  "id": "to_order",
+  "cat": "verbs",
+  "en": "to order (food, in a restaurant)",
+  "es": [
+   "pedir"
+  ],
+  "it": [
+   "ordinare"
+  ],
+  "fr": [
+   "commander"
+  ],
+  "pt": [
+   "pedir"
+  ],
+  "topics": [
+   "food"
+  ],
+  "rank": 541
+ },
+ {
+  "id": "fact",
+  "cat": "nouns",
+  "en": "the fact",
+  "es": [
+   "el hecho"
+  ],
+  "it": [
+   "il fatto"
+  ],
+  "fr": [
+   "le fait"
+  ],
+  "pt": [
+   "o fato"
+  ],
+  "note": "pt-PT: o facto",
+  "rank": 543
+ },
+ {
+  "id": "captain",
+  "cat": "nouns",
+  "en": "the captain",
+  "es": [
+   "el capitán"
+  ],
+  "it": [
+   "il capitano"
+  ],
+  "fr": [
+   "le capitaine"
+  ],
+  "pt": [
+   "o capitão"
+  ],
+  "rank": 545
+ },
+ {
+  "id": "funny",
+  "cat": "adjectives",
+  "en": "funny (amusing)",
+  "es": [
+   "gracioso",
+   "chistoso",
+   "divertido"
+  ],
+  "it": [
+   "divertente",
+   "buffo"
+  ],
+  "fr": [
+   "drôle",
+   "marrant",
+   "amusant"
+  ],
+  "pt": [
+   "engraçado"
+  ],
+  "note": "es: chistoso is common in Latin America; divertido also means fun · fr: marrant is informal",
+  "rank": 548
+ },
+ {
+  "id": "alive",
+  "cat": "adjectives",
+  "en": "alive",
+  "es": [
+   "vivo"
+  ],
+  "it": [
+   "vivo"
+  ],
+  "fr": [
+   "vivant",
+   "en vie"
+  ],
+  "pt": [
+   "vivo"
+  ],
+  "rank": 551
+ },
+ {
+  "id": "to_pick",
+  "cat": "verbs",
+  "en": "to pick (choose)",
+  "es": [
+   "escoger",
+   "elegir"
+  ],
+  "it": [
+   "scegliere"
+  ],
+  "fr": [
+   "choisir"
+  ],
+  "pt": [
+   "escolher"
+  ],
+  "rank": 552
+ },
+ {
+  "id": "feeling",
+  "cat": "nouns",
+  "en": "the feeling (emotion)",
+  "es": [
+   "el sentimiento",
+   "la emoción"
+  ],
+  "it": [
+   "il sentimento",
+   "l'emozione"
+  ],
+  "fr": [
+   "le sentiment",
+   "l'émotion"
+  ],
+  "pt": [
+   "o sentimento",
+   "a emoção"
+  ],
+  "note": "physical feeling (sensation): la sensación / la sensazione / la sensation / a sensação",
+  "rank": 553
+ },
+ {
+  "id": "cause",
+  "cat": "nouns",
+  "en": "the cause",
+  "es": [
+   "la causa"
+  ],
+  "it": [
+   "la causa"
+  ],
+  "fr": [
+   "la cause"
+  ],
+  "pt": [
+   "a causa"
+  ],
+  "rank": 555
+ },
+ {
+  "id": "to_lose",
+  "cat": "verbs",
+  "en": "to lose",
+  "es": [
+   "perder"
+  ],
+  "it": [
+   "perdere"
+  ],
+  "fr": [
+   "perdre"
+  ],
+  "pt": [
+   "perder"
+  ],
+  "rank": 557
+ },
+ {
+  "id": "king",
+  "cat": "nouns",
+  "en": "the king",
+  "es": [
+   "el rey"
+  ],
+  "it": [
+   "il re"
+  ],
+  "fr": [
+   "le roi"
+  ],
+  "pt": [
+   "o rei"
+  ],
+  "rank": 558
+ },
+ {
+  "id": "plan",
+  "cat": "nouns",
+  "en": "the plan",
+  "es": [
+   "el plan"
+  ],
+  "it": [
+   "il piano",
+   "il programma",
+   "il progetto"
+  ],
+  "fr": [
+   "le plan",
+   "le projet"
+  ],
+  "pt": [
+   "o plano"
+  ],
+  "note": "it: il programma is masculine · fr: les projets = (one's) plans",
+  "rank": 559
+ },
+ {
+  "id": "to_promise",
+  "cat": "verbs",
+  "en": "to promise",
+  "es": [
+   "prometer"
+  ],
+  "it": [
+   "promettere"
+  ],
+  "fr": [
+   "promettre"
+  ],
+  "pt": [
+   "prometer"
+  ],
+  "rank": 568
+ },
+ {
+  "id": "safe",
+  "cat": "adjectives",
+  "en": "safe",
+  "es": [
+   "seguro"
+  ],
+  "it": [
+   "sicuro"
+  ],
+  "fr": [
+   "sûr",
+   "en sécurité"
+  ],
+  "pt": [
+   "seguro"
+  ],
+  "note": "fr: a safe place = un endroit sûr; to be safe (person) = être en sécurité",
+  "rank": 570
+ },
+ {
+  "id": "perfect",
+  "cat": "adjectives",
+  "en": "perfect",
+  "es": [
+   "perfecto"
+  ],
+  "it": [
+   "perfetto"
+  ],
+  "fr": [
+   "parfait"
+  ],
+  "pt": [
+   "perfeito"
+  ],
+  "rank": 578
+ },
+ {
+  "id": "special",
+  "cat": "adjectives",
+  "en": "special",
+  "es": [
+   "especial"
+  ],
+  "it": [
+   "speciale"
+  ],
+  "fr": [
+   "spécial",
+   "particulier"
+  ],
+  "pt": [
+   "especial"
+  ],
+  "rank": 581
+ },
+ {
+  "id": "serious",
+  "cat": "adjectives",
+  "en": "serious",
+  "es": [
+   "serio"
+  ],
+  "it": [
+   "serio",
+   "grave"
+  ],
+  "fr": [
+   "sérieux",
+   "grave"
+  ],
+  "pt": [
+   "sério",
+   "grave"
+  ],
+  "note": "it/fr/pt: grave for a serious problem or illness",
+  "rank": 588
+ },
+ {
+  "id": "company",
+  "cat": "nouns",
+  "en": "the company (business)",
+  "es": [
+   "la empresa",
+   "la compañía"
+  ],
+  "it": [
+   "l'azienda",
+   "la ditta",
+   "la società"
+  ],
+  "fr": [
+   "l'entreprise",
+   "la société",
+   "la compagnie"
+  ],
+  "pt": [
+   "a empresa",
+   "a companhia"
+  ],
+  "topics": [
+   "work"
+  ],
+  "rank": 590
+ },
+ {
+  "id": "scared",
+  "cat": "adjectives",
+  "en": "scared",
+  "es": [
+   "asustado"
+  ],
+  "it": [
+   "spaventato",
+   "impaurito"
+  ],
+  "fr": [
+   "effrayé",
+   "apeuré"
+  ],
+  "pt": [
+   "assustado"
+  ],
+  "note": "\"I'm scared\" is usually: tengo miedo / ho paura / j'ai peur / estou com medo",
+  "rank": 592
+ },
+ {
+  "id": "poor",
+  "cat": "adjectives",
+  "en": "poor",
+  "es": [
+   "pobre"
+  ],
+  "it": [
+   "povero"
+  ],
+  "fr": [
+   "pauvre"
+  ],
+  "pt": [
+   "pobre"
+  ],
+  "rank": 594
+ },
+ {
+  "id": "past",
+  "cat": "nouns",
+  "en": "the past",
+  "es": [
+   "el pasado"
+  ],
+  "it": [
+   "il passato"
+  ],
+  "fr": [
+   "le passé"
+  ],
+  "pt": [
+   "o passado"
+  ],
+  "rank": 596
+ },
+ {
+  "id": "possible",
+  "cat": "adjectives",
+  "en": "possible",
+  "es": [
+   "posible"
+  ],
+  "it": [
+   "possibile"
+  ],
+  "fr": [
+   "possible"
+  ],
+  "pt": [
+   "possível"
+  ],
+  "rank": 598
+ },
+ {
+  "id": "to_shoot",
+  "cat": "verbs",
+  "en": "to shoot (a gun)",
+  "es": [
+   "disparar"
+  ],
+  "it": [
+   "sparare"
+  ],
+  "fr": [
+   "tirer"
+  ],
+  "pt": [
+   "atirar",
+   "disparar"
+  ],
+  "rank": 599
+ },
+ {
+  "id": "to_touch",
+  "cat": "verbs",
+  "en": "to touch",
+  "es": [
+   "tocar"
+  ],
+  "it": [
+   "toccare"
+  ],
+  "fr": [
+   "toucher"
+  ],
+  "pt": [
+   "tocar"
+  ],
+  "rank": 600
+ },
+ {
+  "id": "sound",
+  "cat": "nouns",
+  "en": "the sound",
+  "es": [
+   "el sonido"
+  ],
+  "it": [
+   "il suono"
+  ],
+  "fr": [
+   "le son"
+  ],
+  "pt": [
+   "o som"
+  ],
+  "rank": 601
+ },
+ {
+  "id": "to_win",
+  "cat": "verbs",
+  "en": "to win",
+  "es": [
+   "ganar"
+  ],
+  "it": [
+   "vincere"
+  ],
+  "fr": [
+   "gagner"
+  ],
+  "pt": [
+   "ganhar",
+   "vencer"
+  ],
+  "note": "es/fr/pt: ganar / gagner / ganhar also mean to earn · it: to earn = guadagnare",
+  "rank": 607
+ },
+ {
+  "id": "to_control",
+  "cat": "verbs",
+  "en": "to control",
+  "es": [
+   "controlar"
+  ],
+  "it": [
+   "controllare"
+  ],
+  "fr": [
+   "contrôler",
+   "maîtriser"
+  ],
+  "pt": [
+   "controlar"
+  ],
+  "note": "it/fr: controllare / contrôler also mean to check",
+  "rank": 609
+ },
+ {
+  "id": "human",
+  "cat": "adjectives",
+  "en": "human",
+  "es": [
+   "humano"
+  ],
+  "it": [
+   "umano"
+  ],
+  "fr": [
+   "humain"
+  ],
+  "pt": [
+   "humano"
+  ],
+  "note": "a human being: el ser humano / l'essere umano / l'être humain / o ser humano",
+  "rank": 611
+ },
+ {
+  "id": "to_drive",
+  "cat": "verbs",
+  "en": "to drive (a car)",
+  "es": [
+   "conducir",
+   "manejar"
+  ],
+  "it": [
+   "guidare"
+  ],
+  "fr": [
+   "conduire"
+  ],
+  "pt": [
+   "dirigir"
+  ],
+  "note": "es: conducir in Spain, manejar in Latin America · pt-PT: conduzir",
+  "topics": [
+   "travel"
+  ],
+  "rank": 612
+ },
+ {
+  "id": "luck",
+  "cat": "nouns",
+  "en": "the luck",
+  "es": [
+   "la suerte"
+  ],
+  "it": [
+   "la fortuna"
+  ],
+  "fr": [
+   "la chance"
+  ],
+  "pt": [
+   "a sorte"
+  ],
+  "note": "it: la sorte = fate · fr: la chance = luck (opportunity = l'occasion)",
+  "rank": 616
+ },
+ {
+  "id": "murder",
+  "cat": "nouns",
+  "en": "the murder",
+  "es": [
+   "el asesinato"
+  ],
+  "it": [
+   "l'omicidio",
+   "l'assassinio"
+  ],
+  "fr": [
+   "le meurtre",
+   "l'assassinat"
+  ],
+  "pt": [
+   "o assassinato",
+   "o homicídio"
+  ],
+  "rank": 617
+ },
+ {
+  "id": "air",
+  "cat": "nouns",
+  "en": "the air",
+  "es": [
+   "el aire"
+  ],
+  "it": [
+   "l'aria"
+  ],
+  "fr": [
+   "l'air"
+  ],
+  "pt": [
+   "o ar"
+  ],
+  "note": "it: l'aria is feminine",
+  "topics": [
+   "weather"
+  ],
+  "rank": 619
+ },
+ {
+  "id": "to_seem",
+  "cat": "verbs",
+  "en": "to seem",
+  "es": [
+   "parecer"
+  ],
+  "it": [
+   "sembrare"
+  ],
+  "fr": [
+   "sembler",
+   "avoir l'air",
+   "paraître"
+  ],
+  "pt": [
+   "parecer"
+  ],
+  "rank": 626
+ },
+ {
+  "id": "to_hang",
+  "cat": "verbs",
+  "en": "to hang (a picture, clothes)",
+  "es": [
+   "colgar"
+  ],
+  "it": [
+   "appendere"
+  ],
+  "fr": [
+   "accrocher",
+   "suspendre"
+  ],
+  "pt": [
+   "pendurar"
+  ],
+  "rank": 631
+ },
+ {
+  "id": "to_dance",
+  "cat": "verbs",
+  "en": "to dance",
+  "es": [
+   "bailar"
+  ],
+  "it": [
+   "ballare"
+  ],
+  "fr": [
+   "danser"
+  ],
+  "pt": [
+   "dançar"
+  ],
+  "rank": 632
+ },
+ {
+  "id": "to_catch",
+  "cat": "verbs",
+  "en": "to catch",
+  "es": [
+   "atrapar",
+   "agarrar",
+   "coger"
+  ],
+  "it": [
+   "prendere",
+   "afferrare",
+   "acchiappare"
+  ],
+  "fr": [
+   "attraper"
+  ],
+  "pt": [
+   "pegar"
+  ],
+  "note": "es: coger is everyday in Spain but vulgar in much of Latin America · pt-PT: apanhar",
+  "rank": 636
+ },
+ {
+  "id": "to_follow",
+  "cat": "verbs",
+  "en": "to follow",
+  "es": [
+   "seguir"
+  ],
+  "it": [
+   "seguire"
+  ],
+  "fr": [
+   "suivre"
+  ],
+  "pt": [
+   "seguir"
+  ],
+  "rank": 637
+ },
+ {
+  "id": "sense",
+  "cat": "nouns",
+  "en": "the sense (sight, hearing …)",
+  "es": [
+   "el sentido"
+  ],
+  "it": [
+   "il senso"
+  ],
+  "fr": [
+   "le sens"
+  ],
+  "pt": [
+   "o sentido"
+  ],
+  "note": "common sense: el sentido común / il buon senso / le bon sens / o bom senso",
+  "rank": 638
+ },
+ {
+  "id": "sex",
+  "cat": "nouns",
+  "en": "the sex",
+  "es": [
+   "el sexo"
+  ],
+  "it": [
+   "il sesso"
+  ],
+  "fr": [
+   "le sexe"
+  ],
+  "pt": [
+   "o sexo"
+  ],
+  "rank": 639
+ },
+ {
+  "id": "to_lie",
+  "cat": "verbs",
+  "en": "to lie (tell a lie)",
+  "es": [
+   "mentir"
+  ],
+  "it": [
+   "mentire"
+  ],
+  "fr": [
+   "mentir"
+  ],
+  "pt": [
+   "mentir"
+  ],
+  "note": "a lie: la mentira / la bugia / le mensonge / a mentira",
+  "rank": 640
+ },
+ {
+  "id": "to_lie_down",
+  "cat": "verbs",
+  "en": "to lie down",
+  "es": [
+   "acostarse",
+   "tumbarse",
+   "echarse"
+  ],
+  "it": [
+   "sdraiarsi",
+   "stendersi"
+  ],
+  "fr": [
+   "s'allonger",
+   "se coucher"
+  ],
+  "pt": [
+   "deitar-se"
+  ],
+  "note": "es: tumbarse is mainly Spain · pt: in Brazil usually se deitar (eu me deito)",
+  "rank": 640
+ },
+ {
+  "id": "evening",
+  "cat": "nouns",
+  "en": "the evening",
+  "es": [
+   "la tarde",
+   "la noche"
+  ],
+  "it": [
+   "la sera"
+  ],
+  "fr": [
+   "le soir",
+   "la soirée"
+  ],
+  "pt": [
+   "a noite",
+   "o fim de tarde"
+  ],
+  "note": "es/pt: no separate word; la tarde / o fim de tarde before dark, la noche / a noite after · fr: la soirée = the evening as a span of time or a party",
+  "rank": 641
+ },
+ {
+  "id": "dream",
+  "cat": "nouns",
+  "en": "the dream",
+  "es": [
+   "el sueño"
+  ],
+  "it": [
+   "il sogno"
+  ],
+  "fr": [
+   "le rêve"
+  ],
+  "pt": [
+   "o sonho"
+  ],
+  "note": "es: el sueño also means sleep / sleepiness",
+  "rank": 644
+ },
+ {
+  "id": "voice",
+  "cat": "nouns",
+  "en": "the voice",
+  "es": [
+   "la voz"
+  ],
+  "it": [
+   "la voce"
+  ],
+  "fr": [
+   "la voix"
+  ],
+  "pt": [
+   "a voz"
+  ],
+  "rank": 647
+ }
+]

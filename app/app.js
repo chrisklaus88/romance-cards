@@ -128,7 +128,7 @@ const DEFAULT_SETTINGS = {
   speakAnswer: false,
   practice: { lang: 'it', mode: 'mc', len: 20 },
   guideLang: 'it',
-  set: { topic: 'all', type: 'all' },
+  set: { topic: 'all', type: 'all', level: 'all' },
   notif: { on: false, everyHours: 2, startHour: 8, endHour: 21, replace: true },
   pendingSync: false
 };
@@ -159,21 +159,26 @@ function record(id, lang, ok) {
 let WORDS = [];
 let BY_ID = {};
 const pool = () => WORDS.filter(w => settings.cats.includes(w.cat));
-/* The practice set chosen in Practice / Review: a topic and/or a word type.
-   With neither chosen, the category checkboxes in Settings apply. */
-function matchesSet(w, topic, type) {
+/* The practice set chosen in Practice / Review: a topic, a word type and/or a frequency level.
+   With no topic or type chosen, the category checkboxes in Settings apply.
+   `rank` is the English word's position in a frequency list; words without one
+   (phrases, numbers, …) are basics and belong to every level. */
+const LEVELS = [500, 1000, 2000, 5000];
+function matchesSet(w, topic, type, level = 'all') {
   const typeOk = type !== 'all' ? w.cat === type : (topic !== 'all' || settings.cats.includes(w.cat));
-  return typeOk && (topic === 'all' || (w.topics || []).includes(topic));
+  const levelOk = level === 'all' || w.rank == null || w.rank <= Number(level);
+  return typeOk && levelOk && (topic === 'all' || (w.topics || []).includes(topic));
 }
-const setPool = () => WORDS.filter(w => matchesSet(w, settings.set.topic, settings.set.type));
+const setPool = () => WORDS.filter(w => matchesSet(w, settings.set.topic, settings.set.type, settings.set.level));
 function setLabel() {
   const s = settings.set, parts = [];
   if (s.topic !== 'all') parts.push(TOPIC_NAME[s.topic]);
   if (s.type !== 'all') parts.push(CAT_NAME[s.type]);
+  if (s.level !== 'all') parts.push('Top ' + Number(s.level).toLocaleString('en-US'));
   return parts.join(' · ');
 }
-/** Fills the topic + word-type <select>s (with word counts) and wires them to settings.set. */
-function renderSetPickers(topicSel, typeSel, onChange) {
+/** Fills the topic, word-type and level <select>s (with word counts) and wires them to settings.set. */
+function renderSetPickers(topicSel, typeSel, levelSel, onChange) {
   const s = settings.set;
   const fill = (sel, items, current, count) => {
     sel.textContent = '';
@@ -187,11 +192,14 @@ function renderSetPickers(topicSel, typeSel, onChange) {
     sel.value = current;
   };
   fill(topicSel, [['all', 'All topics']].concat(TOPICS.map(t => [t, TOPIC_NAME[t]])), s.topic,
-       t => WORDS.filter(w => matchesSet(w, t, s.type)).length);
+       t => WORDS.filter(w => matchesSet(w, t, s.type, s.level)).length);
   fill(typeSel, [['all', 'All types']].concat(CATS.map(c => [c, CAT_NAME[c]])), s.type,
-       c => WORDS.filter(w => matchesSet(w, s.topic, c)).length);
+       c => WORDS.filter(w => matchesSet(w, s.topic, c, s.level)).length);
+  fill(levelSel, [['all', 'All words']].concat(LEVELS.map(n => [String(n), 'Most common ' + n.toLocaleString('en-US')])), String(s.level),
+       v => WORDS.filter(w => matchesSet(w, s.topic, s.type, v)).length);
   topicSel.onchange = () => { s.topic = topicSel.value; saveSettings(); onChange(); };
   typeSel.onchange = () => { s.type = typeSel.value; saveSettings(); onChange(); };
+  levelSel.onchange = () => { s.level = levelSel.value; saveSettings(); onChange(); };
 }
 
 /* ---------------- speech ---------------- */
@@ -269,7 +277,7 @@ function renderHome() {
 /* ---------------- review ---------------- */
 const rv = { deck: [], i: 0, revealed: false };
 function startReview(id) {
-  renderSetPickers($('rv-topic'), $('rv-type'), () => startReview(null));
+  renderSetPickers($('rv-topic'), $('rv-type'), $('rv-level'), () => startReview(null));
   let deck = shuffle(setPool());
   if (id && BY_ID[id]) {
     deck = [BY_ID[id]].concat(deck.filter(w => w.id !== id));
@@ -338,9 +346,9 @@ function renderSetup() {
   segButtons($('ps-lang'), settings.langs.map(l => [l, FLAG[l] + ' ' + l.toUpperCase()]), pr.lang, v => { pr.lang = v; saveSettings(); renderSetup(); });
   segButtons($('ps-mode'), [['mc', 'Multiple choice'], ['type', 'Typing']], pr.mode, v => { pr.mode = v; saveSettings(); renderSetup(); });
   segButtons($('ps-len'), [[10, '10'], [20, '20'], [50, '50']], pr.len, v => { pr.len = v; saveSettings(); renderSetup(); });
-  renderSetPickers($('ps-topic'), $('ps-type'), renderSetup);
+  renderSetPickers($('ps-topic'), $('ps-type'), $('ps-level'), renderSetup);
   const n = setPool().length;
-  $('ps-count').textContent = n ? n + ' words in this set' : 'No words in this set — pick another topic or word type.';
+  $('ps-count').textContent = n ? n + ' words in this set' : 'No words in this set — pick another topic, word type or level.';
   $('ps-start').disabled = !n;
   // colour the language buttons
   [...$('ps-lang').children].forEach((b, i) => { if (b.classList.contains('on')) { b.style.background = `var(--${settings.langs[i]})`; b.style.borderColor = `var(--${settings.langs[i]})`; } });

@@ -14,7 +14,7 @@ app/        the PWA (static files, deployed to GitHub Pages)
 worker/     Cloudflare Worker (subscriptions in KV, hourly cron, Web Push)
 tests/      app grading tests          (node --test tests/)
 worker/test Worker logic + crypto tests (cd worker && npm test)
-tools/      icon generator, local static server
+tools/      icon generator, local static server, vocab/ word pipeline
 ```
 
 ## Run locally
@@ -44,8 +44,30 @@ Edit `app/words.json`. Each entry:
 - Nouns include the definite article; typing mode accepts the noun with or without it, and flags a wrong article.
 - `note` segments are separated by ` · `. A segment starting with a language prefix (`it:`, `es/pt:`, `pt-PT:`) is only shown when that language is in use.
 - Portuguese is Brazilian; note big European differences with `pt-PT:`.
+- `rank` (optional) is the English word's position in a frequency list. Practice and Review can be limited to the most common 500 / 1,000 / 2,000 / 5,000 words; entries without a rank (phrases, numbers, …) count as basics and are always included.
 
 Then redeploy **both** the app and the Worker (the Worker bundles the same file).
+
+## Grow the vocabulary in batches
+
+`tools/vocab/` builds new entries from two open sources:
+
+- an English **word-frequency list** from OpenSubtitles 2018 ([hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords)) – decides *which* words come next
+- **English Wiktionary** translation tables ([en.wiktionary.org](https://en.wiktionary.org)) – supplies translations and genders to draft from and check against
+
+```bash
+node tools/vocab/vocab.mjs candidates --count 260   # next most common nouns/verbs/adjectives not yet in the app
+#   -> tools/vocab/batches/NNN.candidates.json (downloads are cached in tools/vocab/cache/)
+# Draft NNN.json from the candidates following tools/vocab/STYLE.md (Claude does this, then a separate reviewer checks it)
+node tools/vocab/vocab.mjs check tools/vocab/batches/NNN.json   # format errors + disagreements with Wiktionary
+node tools/vocab/vocab.mjs merge tools/vocab/batches/NNN.json   # appends to app/words.json (refuses if check has errors)
+```
+
+Then redeploy the app and the Worker. Rejected words go in `tools/vocab/skipped.txt` so they aren't offered again.
+
+### Licence and credits
+
+Word data derived from Wiktionary and the FrequencyWords list is shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `app/words.json` is therefore available under the same licence. Thanks to the Wiktionary contributors and Hermit Dave.
 
 ## Redeploy
 
