@@ -243,6 +243,8 @@ function speak(text, lang, report = () => {}) {
       currentUtterance = u;
       synth.speak(u);
     };
+    // Safari's Audio Session API: "playback" audio isn't muted by the silent switch ("ambient" is)
+    try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') navigator.audioSession.type = 'playback'; } catch (e) {}
     // iOS Safari can silently drop an utterance queued right after cancel(), so only cancel when needed
     if (synth.speaking || synth.pending) synth.cancel();
     if (synth.paused) synth.resume();
