@@ -185,6 +185,7 @@ async function cmdCandidates(args) {
   const count = Number(opt(args, '--count', 260));
   const words = readJSON(WORDS_FILE);
   const have = existingKeys(words);
+  const haveRank = new Set(words.map((w) => w.rank).filter(Boolean)); // covered under another English form, e.g. wake -> "to wake up"
   const out = opt(args, '--out', path.join(HERE, 'batches', String(nextBatchNo()).padStart(3, '0') + '.candidates.json'));
   const skipFile = path.join(HERE, 'skipped.txt'); // words a reviewer rejected; never offered again
   const skipped = new Set(fs.existsSync(skipFile) ? fs.readFileSync(skipFile, 'utf8').split(/\s+/).filter(Boolean) : []);
@@ -192,7 +193,7 @@ async function cmdCandidates(args) {
   const found = [];
   for (let i = 0; i < freq.length && found.length < count; i++) {
     const w = freq[i];
-    if (!/^[a-z]{2,}$/.test(w) || have.has(w) || skipped.has(w)) continue;
+    if (!/^[a-z]{2,}$/.test(w) || have.has(w) || skipped.has(w) || haveRank.has(i + 1)) continue;
     const info = await lookup(w);
     if (info) {
       found.push({ word: w, rank: i + 1, pos: info });
