@@ -206,25 +206,62 @@ function renderSetPickers(topicSel, typeSel, levelSel, onChange) {
 let voices = [];
 function refreshVoices() { try { voices = speechSynthesis.getVoices(); } catch (e) { voices = []; } }
 if ('speechSynthesis' in window) { refreshVoices(); speechSynthesis.onvoiceschanged = refreshVoices; }
-function speak(text, lang) {
+// Apple's novelty voices (listed first on iPhones) often stay silent when not downloaded; prefer the standard ones.
+const NOVELTY_VOICE = /^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Albert|Fred|Junior|Kathy|Ralph)\b/i;
+const PREFERRED_VOICE = { es: /^(Mónica|Monica|Paulina|Jorge|Juan|Marisol)\b/, it: /^(Alice|Federica|Luca|Paola)\b/, fr: /^(Thomas|Amélie|Amelie|Audrey|Aurélie|Marie)\b/, pt: /^(Luciana|Felipe|Fernanda)\b/ };
+/** Best installed voice for a language, or null to let the system choose by u.lang. */
+function pickVoice(lang) {
+  const code = TTS_CODE[lang];
+  const ok = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith(lang) && !NOVELTY_VOICE.test(v.name));
+  const exact = ok.filter(v => v.lang.replace('_', '-') === code);
+  return exact.find(v => PREFERRED_VOICE[lang].test(v.name)) || exact.find(v => v.localService) || exact[0] ||
+         ok.find(v => PREFERRED_VOICE[lang].test(v.name)) || ok[0] || null;
+}
+let currentUtterance = null; // keep a reference: WebKit can garbage-collect a queued utterance and drop it silently
+/**
+ * Speaks `text` in `lang`. `report(msg)` (optional) receives progress for the speech test in Settings.
+ * If iOS doesn't start speaking within 1.5 s (a stuck engine, or a chosen voice that isn't installed),
+ * it resets the engine and tries once more with the system's default voice for the language.
+ */
+function speak(text, lang, report = () => {}) {
   try {
-    if (!('speechSynthesis' in window)) return;
+    if (!('speechSynthesis' in window)) { report('This browser has no speech support.'); return; }
     const synth = window.speechSynthesis;
     if (!voices.length) refreshVoices(); // iOS often fills the list late
     const code = TTS_CODE[lang];
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = code;
-    const v = voices.find(v => v.lang && v.lang.replace('_', '-') === code) ||
-              voices.find(v => v.lang && v.lang.toLowerCase().startsWith(lang));
-    if (v) u.voice = v;
-    u.rate = 0.95;
-    u.volume = 1;
+    const v = pickVoice(lang);
+    let started = false;
+    const say = (voice) => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = code;
+      if (voice) u.voice = voice;
+      u.rate = 0.95;
+      u.volume = 1;
+      u.onstart = () => { started = true; report('Speaking with ' + (voice ? voice.name : 'the default ' + LANG_NAME[lang] + ' voice') + '…'); };
+      u.onend = () => report('Finished. If you heard nothing, check silent mode and the volume.');
+      u.onerror = (e) => { if (e.error !== 'interrupted' && e.error !== 'canceled') report('Speech error: ' + e.error); };
+      currentUtterance = u;
+      synth.speak(u);
+    };
     // iOS Safari can silently drop an utterance queued right after cancel(), so only cancel when needed
     if (synth.speaking || synth.pending) synth.cancel();
     if (synth.paused) synth.resume();
-    synth.speak(u);
-  } catch (e) { /* fail silently */ }
+    report(v ? 'Asking the device to speak (voice: ' + v.name + ')…' : 'No ' + LANG_NAME[lang] + ' voice listed; asking for the default…');
+    say(v);
+    setTimeout(() => {
+      if (started) return;
+      report('No response — resetting speech and trying the default voice…');
+      synth.cancel();
+      say(null);
+      setTimeout(() => { if (!started) report('Still no response: the device did not start speaking.'); }, 2500);
+    }, 1500);
+  } catch (e) { report('Speech failed: ' + e.message); }
 }
+// Returning from the background can leave iOS's speech engine stuck "speaking"; reset it.
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState !== 'visible' || !('speechSynthesis' in window)) return;
+  try { if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel(); refreshVoices(); } catch (e) {}
+});
 function speakBtn(text, lang) {
   const b = el('button', 'speak', '🔊');
   b.type = 'button';
@@ -643,6 +680,21 @@ function renderSettings() {
   $('st-reset-confirm').classList.add('hidden');
 }
 $('st-speak').addEventListener('change', (e) => { settings.speakAnswer = e.target.checked; saveSettings(); });
+// Speech test: one button per language, with a readout of what the device did.
+for (const l of LANGS) {
+  const b = el('button', 'btn', FLAG[l] + ' ' + l.toUpperCase());
+  b.type = 'button';
+  b.addEventListener('click', () => {
+    if (!voices.length) refreshVoices();
+    const n = voices.filter(v => v.lang && v.lang.toLowerCase().startsWith(l)).length;
+    const log = [n + ' ' + LANG_NAME[l] + ' voice' + (n === 1 ? '' : 's') + ' found on this device (' + voices.length + ' in total).'];
+    const out = $('st-tts-status');
+    const show = () => { out.textContent = log.join('\n'); };
+    show();
+    speak({ es: 'Hola, ¿qué tal?', it: 'Ciao, come stai?', fr: 'Bonjour, ça va ?', pt: 'Oi, tudo bem?' }[l], l, (m) => { log.push(m); show(); });
+  });
+  $('st-tts').append(b);
+}
 $('st-reset').addEventListener('click', () => { $('st-reset-row').classList.add('hidden'); $('st-reset-confirm').classList.remove('hidden'); });
 $('st-reset-no').addEventListener('click', () => { $('st-reset-row').classList.remove('hidden'); $('st-reset-confirm').classList.add('hidden'); });
 $('st-reset-yes').addEventListener('click', () => {

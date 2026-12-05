@@ -227,3 +227,5 @@ button { cursor: pointer; touch-action: manipulation; }
 .btn-row { display: flex; gap: 8px; padding: 12px 0; flex-wrap: wrap; align-items: center; }
 .status { font-size: 14px; color: var(--muted); }
 .hidden { display: none !important; }
+
+.tts-status { white-space: pre-line; padding: 0 0 12px; font-size: 14px; color: var(--muted); }
