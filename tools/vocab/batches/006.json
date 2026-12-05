@@ -1,0 +1,4127 @@
+[
+ {
+  "id": "to_provide",
+  "cat": "verbs",
+  "en": "to provide (supply)",
+  "es": [
+   "proporcionar",
+   "proveer"
+  ],
+  "it": [
+   "fornire"
+  ],
+  "fr": [
+   "fournir"
+  ],
+  "pt": [
+   "fornecer",
+   "prover"
+  ],
+  "rank": 2581
+ },
+ {
+  "id": "to_earn",
+  "cat": "verbs",
+  "en": "to earn (money)",
+  "es": [
+   "ganar"
+  ],
+  "it": [
+   "guadagnare"
+  ],
+  "fr": [
+   "gagner"
+  ],
+  "pt": [
+   "ganhar"
+  ],
+  "note": "es/fr/pt: the same verb as to win",
+  "topics": [
+   "work"
+  ],
+  "rank": 2585
+ },
+ {
+  "id": "trash",
+  "cat": "nouns",
+  "en": "the trash (garbage)",
+  "es": [
+   "la basura"
+  ],
+  "it": [
+   "la spazzatura",
+   "l'immondizia"
+  ],
+  "fr": [
+   "les ordures",
+   "les déchets"
+  ],
+  "pt": [
+   "o lixo"
+  ],
+  "note": "fr: les ordures is plural · trash can: el bote de basura (es: el cubo in Spain) / il bidone della spazzatura / la poubelle / a lixeira",
+  "topics": [
+   "home"
+  ],
+  "rank": 2586
+ },
+ {
+  "id": "valley",
+  "cat": "nouns",
+  "en": "the valley",
+  "es": [
+   "el valle"
+  ],
+  "it": [
+   "la valle"
+  ],
+  "fr": [
+   "la vallée"
+  ],
+  "pt": [
+   "o vale"
+  ],
+  "note": "it/fr: la valle / la vallée are feminine",
+  "rank": 2587
+ },
+ {
+  "id": "fashion",
+  "cat": "nouns",
+  "en": "the fashion",
+  "es": [
+   "la moda"
+  ],
+  "it": [
+   "la moda"
+  ],
+  "fr": [
+   "la mode"
+  ],
+  "pt": [
+   "a moda"
+  ],
+  "topics": [
+   "clothing"
+  ],
+  "rank": 2588
+ },
+ {
+  "id": "episode",
+  "cat": "nouns",
+  "en": "the episode",
+  "es": [
+   "el episodio",
+   "el capítulo"
+  ],
+  "it": [
+   "l'episodio"
+  ],
+  "fr": [
+   "l'épisode"
+  ],
+  "pt": [
+   "o episódio"
+  ],
+  "note": "fr: l'épisode is masculine",
+  "rank": 2590
+ },
+ {
+  "id": "prize",
+  "cat": "nouns",
+  "en": "the prize",
+  "es": [
+   "el premio"
+  ],
+  "it": [
+   "il premio"
+  ],
+  "fr": [
+   "le prix"
+  ],
+  "pt": [
+   "o prêmio"
+  ],
+  "note": "fr: le prix also means price · pt-PT: o prémio",
+  "rank": 2591
+ },
+ {
+  "id": "debt",
+  "cat": "nouns",
+  "en": "the debt",
+  "es": [
+   "la deuda"
+  ],
+  "it": [
+   "il debito"
+  ],
+  "fr": [
+   "la dette"
+  ],
+  "pt": [
+   "a dívida"
+  ],
+  "note": "it: il debito is masculine",
+  "rank": 2595
+ },
+ {
+  "id": "wire",
+  "cat": "nouns",
+  "en": "the wire (metal)",
+  "es": [
+   "el alambre"
+  ],
+  "it": [
+   "il fil di ferro",
+   "il filo"
+  ],
+  "fr": [
+   "le fil de fer",
+   "le fil"
+  ],
+  "pt": [
+   "o arame"
+  ],
+  "note": "electric wire: el cable / il filo / le fil / o fio",
+  "rank": 2598
+ },
+ {
+  "id": "circle",
+  "cat": "nouns",
+  "en": "the circle",
+  "es": [
+   "el círculo"
+  ],
+  "it": [
+   "il cerchio"
+  ],
+  "fr": [
+   "le cercle"
+  ],
+  "pt": [
+   "o círculo"
+  ],
+  "rank": 2600
+ },
+ {
+  "id": "to_approach",
+  "cat": "verbs",
+  "en": "to approach (come near)",
+  "es": [
+   "acercarse",
+   "aproximarse"
+  ],
+  "it": [
+   "avvicinarsi"
+  ],
+  "fr": [
+   "s'approcher"
+  ],
+  "pt": [
+   "aproximar-se"
+  ],
+  "note": "es: acercarse a · it: avvicinarsi a · fr: s'approcher de · pt: aproximar-se de",
+  "rank": 2601
+ },
+ {
+  "id": "tail",
+  "cat": "nouns",
+  "en": "the tail",
+  "es": [
+   "la cola",
+   "el rabo"
+  ],
+  "it": [
+   "la coda"
+  ],
+  "fr": [
+   "la queue"
+  ],
+  "pt": [
+   "o rabo",
+   "a cauda"
+  ],
+  "note": "pt: a cauda is more formal",
+  "topics": [
+   "animals"
+  ],
+  "rank": 2607
+ },
+ {
+  "id": "education",
+  "cat": "nouns",
+  "en": "the education",
+  "es": [
+   "la educación"
+  ],
+  "it": [
+   "l'istruzione",
+   "l'educazione"
+  ],
+  "fr": [
+   "l'éducation"
+  ],
+  "pt": [
+   "a educação"
+  ],
+  "note": "it: l'educazione often means good manners",
+  "rank": 2609
+ },
+ {
+  "id": "library",
+  "cat": "nouns",
+  "en": "the library",
+  "es": [
+   "la biblioteca"
+  ],
+  "it": [
+   "la biblioteca"
+  ],
+  "fr": [
+   "la bibliothèque"
+  ],
+  "pt": [
+   "a biblioteca"
+  ],
+  "note": "es/it/fr: la librería / la libreria / la librairie is a bookshop",
+  "rank": 2611
+ },
+ {
+  "id": "tank",
+  "cat": "nouns",
+  "en": "the tank (container)",
+  "es": [
+   "el tanque",
+   "el depósito"
+  ],
+  "it": [
+   "il serbatoio"
+  ],
+  "fr": [
+   "le réservoir"
+  ],
+  "pt": [
+   "o tanque"
+  ],
+  "note": "military tank: el tanque / il carro armato / le char / o tanque",
+  "rank": 2616
+ },
+ {
+  "id": "authority",
+  "cat": "nouns",
+  "en": "the authority",
+  "es": [
+   "la autoridad"
+  ],
+  "it": [
+   "l'autorità"
+  ],
+  "fr": [
+   "l'autorité"
+  ],
+  "pt": [
+   "a autoridade"
+  ],
+  "note": "it/fr: l'autorità / l'autorité are feminine",
+  "rank": 2618
+ },
+ {
+  "id": "current",
+  "cat": "adjectives",
+  "en": "current (present)",
+  "es": [
+   "actual"
+  ],
+  "it": [
+   "attuale"
+  ],
+  "fr": [
+   "actuel"
+  ],
+  "pt": [
+   "atual"
+  ],
+  "note": "es/it/fr/pt: false friend, it means current, not actual",
+  "rank": 2619
+ },
+ {
+  "id": "failure",
+  "cat": "nouns",
+  "en": "the failure",
+  "es": [
+   "el fracaso"
+  ],
+  "it": [
+   "il fallimento",
+   "l'insuccesso"
+  ],
+  "fr": [
+   "l'échec"
+  ],
+  "pt": [
+   "o fracasso"
+  ],
+  "note": "fr: l'échec is masculine",
+  "rank": 2620
+ },
+ {
+  "id": "nightmare",
+  "cat": "nouns",
+  "en": "the nightmare",
+  "es": [
+   "la pesadilla"
+  ],
+  "it": [
+   "l'incubo"
+  ],
+  "fr": [
+   "le cauchemar"
+  ],
+  "pt": [
+   "o pesadelo"
+  ],
+  "note": "it: l'incubo is masculine",
+  "rank": 2621
+ },
+ {
+  "id": "glory",
+  "cat": "nouns",
+  "en": "the glory",
+  "es": [
+   "la gloria"
+  ],
+  "it": [
+   "la gloria"
+  ],
+  "fr": [
+   "la gloire"
+  ],
+  "pt": [
+   "a glória"
+  ],
+  "rank": 2623
+ },
+ {
+  "id": "agency",
+  "cat": "nouns",
+  "en": "the agency",
+  "es": [
+   "la agencia"
+  ],
+  "it": [
+   "l'agenzia"
+  ],
+  "fr": [
+   "l'agence"
+  ],
+  "pt": [
+   "a agência"
+  ],
+  "note": "it/fr: l'agenzia / l'agence are feminine",
+  "topics": [
+   "work"
+  ],
+  "rank": 2627
+ },
+ {
+  "id": "border",
+  "cat": "nouns",
+  "en": "the border (between countries)",
+  "es": [
+   "la frontera"
+  ],
+  "it": [
+   "il confine",
+   "la frontiera"
+  ],
+  "fr": [
+   "la frontière"
+  ],
+  "pt": [
+   "a fronteira"
+  ],
+  "topics": [
+   "travel"
+  ],
+  "rank": 2629
+ },
+ {
+  "id": "rope",
+  "cat": "nouns",
+  "en": "the rope",
+  "es": [
+   "la cuerda",
+   "la soga"
+  ],
+  "it": [
+   "la corda",
+   "la fune"
+  ],
+  "fr": [
+   "la corde"
+  ],
+  "pt": [
+   "a corda"
+  ],
+  "rank": 2630
+ },
+ {
+  "id": "duck",
+  "cat": "nouns",
+  "en": "the duck",
+  "es": [
+   "el pato"
+  ],
+  "it": [
+   "l'anatra"
+  ],
+  "fr": [
+   "le canard"
+  ],
+  "pt": [
+   "o pato"
+  ],
+  "note": "it: l'anatra is feminine",
+  "topics": [
+   "animals"
+  ],
+  "rank": 2631
+ },
+ {
+  "id": "reputation",
+  "cat": "nouns",
+  "en": "the reputation",
+  "es": [
+   "la reputación"
+  ],
+  "it": [
+   "la reputazione"
+  ],
+  "fr": [
+   "la réputation"
+  ],
+  "pt": [
+   "a reputação"
+  ],
+  "rank": 2632
+ },
+ {
+  "id": "confidence",
+  "cat": "nouns",
+  "en": "the confidence",
+  "es": [
+   "la confianza"
+  ],
+  "it": [
+   "la fiducia"
+  ],
+  "fr": [
+   "la confiance"
+  ],
+  "pt": [
+   "a confiança"
+  ],
+  "note": "self-confidence: la confianza en uno mismo / la fiducia in se stessi / la confiance en soi / a autoconfiança",
+  "rank": 2633
+ },
+ {
+  "id": "yard",
+  "cat": "nouns",
+  "en": "the yard (of a house)",
+  "es": [
+   "el patio"
+  ],
+  "it": [
+   "il cortile"
+  ],
+  "fr": [
+   "la cour"
+  ],
+  "pt": [
+   "o quintal"
+  ],
+  "note": "fr: la cour is feminine · es/it/fr/pt: a yard with grass is el jardín / il giardino / le jardin / o jardim",
+  "topics": [
+   "home"
+  ],
+  "rank": 2634
+ },
+ {
+  "id": "lack",
+  "cat": "nouns",
+  "en": "the lack",
+  "es": [
+   "la falta",
+   "la carencia"
+  ],
+  "it": [
+   "la mancanza"
+  ],
+  "fr": [
+   "le manque"
+  ],
+  "pt": [
+   "a falta"
+  ],
+  "note": "fr: le manque is masculine",
+  "rank": 2636
+ },
+ {
+  "id": "mental",
+  "cat": "adjectives",
+  "en": "mental",
+  "es": [
+   "mental"
+  ],
+  "it": [
+   "mentale"
+  ],
+  "fr": [
+   "mental"
+  ],
+  "pt": [
+   "mental"
+  ],
+  "rank": 2640
+ },
+ {
+  "id": "federal",
+  "cat": "adjectives",
+  "en": "federal",
+  "es": [
+   "federal"
+  ],
+  "it": [
+   "federale"
+  ],
+  "fr": [
+   "fédéral"
+  ],
+  "pt": [
+   "federal"
+  ],
+  "rank": 2646
+ },
+ {
+  "id": "sand",
+  "cat": "nouns",
+  "en": "the sand",
+  "es": [
+   "la arena"
+  ],
+  "it": [
+   "la sabbia"
+  ],
+  "fr": [
+   "le sable"
+  ],
+  "pt": [
+   "a areia"
+  ],
+  "note": "fr: le sable is masculine",
+  "rank": 2647
+ },
+ {
+  "id": "emotional",
+  "cat": "adjectives",
+  "en": "emotional",
+  "es": [
+   "emocional",
+   "emotivo"
+  ],
+  "it": [
+   "emotivo"
+  ],
+  "fr": [
+   "émotionnel",
+   "émotif"
+  ],
+  "pt": [
+   "emocional",
+   "emotivo"
+  ],
+  "rank": 2648
+ },
+ {
+  "id": "robbery",
+  "cat": "nouns",
+  "en": "the robbery",
+  "es": [
+   "el robo",
+   "el atraco"
+  ],
+  "it": [
+   "la rapina"
+  ],
+  "fr": [
+   "le vol",
+   "le braquage"
+  ],
+  "pt": [
+   "o roubo",
+   "o assalto"
+  ],
+  "note": "fr: le vol also means flight",
+  "rank": 2653
+ },
+ {
+  "id": "reward",
+  "cat": "nouns",
+  "en": "the reward",
+  "es": [
+   "la recompensa"
+  ],
+  "it": [
+   "la ricompensa"
+  ],
+  "fr": [
+   "la récompense"
+  ],
+  "pt": [
+   "a recompensa"
+  ],
+  "rank": 2656
+ },
+ {
+  "id": "theater",
+  "cat": "nouns",
+  "en": "the theater",
+  "es": [
+   "el teatro"
+  ],
+  "it": [
+   "il teatro"
+  ],
+  "fr": [
+   "le théâtre"
+  ],
+  "pt": [
+   "o teatro"
+  ],
+  "rank": 2657
+ },
+ {
+  "id": "to_commit",
+  "cat": "verbs",
+  "en": "to commit (a crime, a mistake)",
+  "es": [
+   "cometer"
+  ],
+  "it": [
+   "commettere"
+  ],
+  "fr": [
+   "commettre"
+  ],
+  "pt": [
+   "cometer"
+  ],
+  "rank": 2659
+ },
+ {
+  "id": "extraordinary",
+  "cat": "adjectives",
+  "en": "extraordinary",
+  "es": [
+   "extraordinario"
+  ],
+  "it": [
+   "straordinario"
+  ],
+  "fr": [
+   "extraordinaire"
+  ],
+  "pt": [
+   "extraordinário"
+  ],
+  "rank": 2662
+ },
+ {
+  "id": "opposite",
+  "cat": "adjectives",
+  "en": "opposite",
+  "es": [
+   "opuesto",
+   "contrario"
+  ],
+  "it": [
+   "opposto"
+  ],
+  "fr": [
+   "opposé"
+  ],
+  "pt": [
+   "oposto"
+  ],
+  "rank": 2664
+ },
+ {
+  "id": "to_chat",
+  "cat": "verbs",
+  "en": "to chat",
+  "es": [
+   "charlar",
+   "conversar"
+  ],
+  "it": [
+   "chiacchierare"
+  ],
+  "fr": [
+   "bavarder",
+   "discuter"
+  ],
+  "pt": [
+   "conversar",
+   "bater papo"
+  ],
+  "rank": 2668
+ },
+ {
+  "id": "bay",
+  "cat": "nouns",
+  "en": "the bay (of the sea)",
+  "es": [
+   "la bahía"
+  ],
+  "it": [
+   "la baia"
+  ],
+  "fr": [
+   "la baie"
+  ],
+  "pt": [
+   "a baía"
+  ],
+  "rank": 2671
+ },
+ {
+  "id": "to_slip",
+  "cat": "verbs",
+  "en": "to slip (lose your footing)",
+  "es": [
+   "resbalar",
+   "resbalarse"
+  ],
+  "it": [
+   "scivolare"
+  ],
+  "fr": [
+   "glisser"
+  ],
+  "pt": [
+   "escorregar"
+  ],
+  "rank": 2672
+ },
+ {
+  "id": "disappointed",
+  "cat": "adjectives",
+  "en": "disappointed",
+  "es": [
+   "decepcionado",
+   "desilusionado"
+  ],
+  "it": [
+   "deluso"
+  ],
+  "fr": [
+   "déçu"
+  ],
+  "pt": [
+   "decepcionado",
+   "desapontado"
+  ],
+  "rank": 2673
+ },
+ {
+  "id": "detail",
+  "cat": "nouns",
+  "en": "the detail",
+  "es": [
+   "el detalle"
+  ],
+  "it": [
+   "il dettaglio",
+   "il particolare"
+  ],
+  "fr": [
+   "le détail"
+  ],
+  "pt": [
+   "o detalhe"
+  ],
+  "rank": 2678
+ },
+ {
+  "id": "background",
+  "cat": "nouns",
+  "en": "the background (of a picture)",
+  "es": [
+   "el fondo"
+  ],
+  "it": [
+   "lo sfondo"
+  ],
+  "fr": [
+   "l'arrière-plan",
+   "le fond"
+  ],
+  "pt": [
+   "o fundo",
+   "o plano de fundo"
+  ],
+  "rank": 2682
+ },
+ {
+  "id": "panic",
+  "cat": "nouns",
+  "en": "the panic",
+  "es": [
+   "el pánico"
+  ],
+  "it": [
+   "il panico"
+  ],
+  "fr": [
+   "la panique"
+  ],
+  "pt": [
+   "o pânico"
+  ],
+  "note": "fr: la panique is feminine",
+  "rank": 2684
+ },
+ {
+  "id": "belt",
+  "cat": "nouns",
+  "en": "the belt",
+  "es": [
+   "el cinturón"
+  ],
+  "it": [
+   "la cintura"
+  ],
+  "fr": [
+   "la ceinture"
+  ],
+  "pt": [
+   "o cinto"
+  ],
+  "note": "it: la cintura also means waist",
+  "topics": [
+   "clothing"
+  ],
+  "rank": 2686
+ },
+ {
+  "id": "ability",
+  "cat": "nouns",
+  "en": "the ability",
+  "es": [
+   "la capacidad",
+   "la habilidad"
+  ],
+  "it": [
+   "la capacità",
+   "l'abilità"
+  ],
+  "fr": [
+   "la capacité"
+  ],
+  "pt": [
+   "a capacidade",
+   "a habilidade"
+  ],
+  "rank": 2692
+ },
+ {
+  "id": "tiger",
+  "cat": "nouns",
+  "en": "the tiger",
+  "es": [
+   "el tigre"
+  ],
+  "it": [
+   "la tigre"
+  ],
+  "fr": [
+   "le tigre"
+  ],
+  "pt": [
+   "o tigre"
+  ],
+  "note": "it: la tigre is feminine",
+  "topics": [
+   "animals"
+  ],
+  "rank": 2693
+ },
+ {
+  "id": "culture",
+  "cat": "nouns",
+  "en": "the culture",
+  "es": [
+   "la cultura"
+  ],
+  "it": [
+   "la cultura"
+  ],
+  "fr": [
+   "la culture"
+  ],
+  "pt": [
+   "a cultura"
+  ],
+  "rank": 2695
+ },
+ {
+  "id": "saint",
+  "cat": "nouns",
+  "en": "the saint",
+  "es": [
+   "el santo"
+  ],
+  "it": [
+   "il santo"
+  ],
+  "fr": [
+   "le saint"
+  ],
+  "pt": [
+   "o santo"
+  ],
+  "note": "es: San before most male names (San Pedro) · it: San (San Marco) · pt: São (São Paulo)",
+  "rank": 2696
+ },
+ {
+  "id": "task",
+  "cat": "nouns",
+  "en": "the task",
+  "es": [
+   "la tarea"
+  ],
+  "it": [
+   "il compito"
+  ],
+  "fr": [
+   "la tâche"
+  ],
+  "pt": [
+   "a tarefa"
+  ],
+  "note": "es/it: la tarea / il compito also mean homework",
+  "topics": [
+   "work"
+  ],
+  "rank": 2698
+ },
+ {
+  "id": "solid",
+  "cat": "adjectives",
+  "en": "solid",
+  "es": [
+   "sólido"
+  ],
+  "it": [
+   "solido"
+  ],
+  "fr": [
+   "solide"
+  ],
+  "pt": [
+   "sólido"
+  ],
+  "rank": 2699
+ },
+ {
+  "id": "doll",
+  "cat": "nouns",
+  "en": "the doll",
+  "es": [
+   "la muñeca"
+  ],
+  "it": [
+   "la bambola"
+  ],
+  "fr": [
+   "la poupée"
+  ],
+  "pt": [
+   "a boneca"
+  ],
+  "rank": 2700
+ },
+ {
+  "id": "to_intend",
+  "cat": "verbs",
+  "en": "to intend (to do)",
+  "es": [
+   "pretender",
+   "tener la intención de"
+  ],
+  "it": [
+   "avere intenzione di",
+   "intendere"
+  ],
+  "fr": [
+   "avoir l'intention de",
+   "compter"
+  ],
+  "pt": [
+   "pretender",
+   "ter a intenção de"
+  ],
+  "note": "es/pt: pretender means to intend, not to pretend",
+  "rank": 2701
+ },
+ {
+  "id": "district",
+  "cat": "nouns",
+  "en": "the district",
+  "es": [
+   "el distrito"
+  ],
+  "it": [
+   "il distretto"
+  ],
+  "fr": [
+   "le district"
+  ],
+  "pt": [
+   "o distrito"
+  ],
+  "note": "fr: a district of Paris, Lyon or Marseille is un arrondissement",
+  "rank": 2702
+ },
+ {
+  "id": "custody",
+  "cat": "nouns",
+  "en": "the custody (of a child)",
+  "es": [
+   "la custodia"
+  ],
+  "it": [
+   "l'affidamento"
+  ],
+  "fr": [
+   "la garde"
+  ],
+  "pt": [
+   "a guarda"
+  ],
+  "note": "it: l'affidamento is masculine",
+  "topics": [
+   "family"
+  ],
+  "rank": 2705
+ },
+ {
+  "id": "to_ignore",
+  "cat": "verbs",
+  "en": "to ignore",
+  "es": [
+   "ignorar"
+  ],
+  "it": [
+   "ignorare"
+  ],
+  "fr": [
+   "ignorer"
+  ],
+  "pt": [
+   "ignorar"
+  ],
+  "note": "es/it/fr/pt: also mean not to know",
+  "rank": 2706
+ },
+ {
+  "id": "useful",
+  "cat": "adjectives",
+  "en": "useful",
+  "es": [
+   "útil"
+  ],
+  "it": [
+   "utile"
+  ],
+  "fr": [
+   "utile"
+  ],
+  "pt": [
+   "útil"
+  ],
+  "rank": 2708
+ },
+ {
+  "id": "attempt",
+  "cat": "nouns",
+  "en": "the attempt",
+  "es": [
+   "el intento",
+   "la tentativa"
+  ],
+  "it": [
+   "il tentativo"
+  ],
+  "fr": [
+   "la tentative",
+   "l'essai"
+  ],
+  "pt": [
+   "a tentativa"
+  ],
+  "note": "fr: l'essai is masculine",
+  "rank": 2709
+ },
+ {
+  "id": "abandoned",
+  "cat": "adjectives",
+  "en": "abandoned",
+  "es": [
+   "abandonado"
+  ],
+  "it": [
+   "abbandonato"
+  ],
+  "fr": [
+   "abandonné"
+  ],
+  "pt": [
+   "abandonado"
+  ],
+  "rank": 2710
+ },
+ {
+  "id": "guarantee",
+  "cat": "nouns",
+  "en": "the guarantee",
+  "es": [
+   "la garantía"
+  ],
+  "it": [
+   "la garanzia"
+  ],
+  "fr": [
+   "la garantie"
+  ],
+  "pt": [
+   "a garantia"
+  ],
+  "rank": 2713
+ },
+ {
+  "id": "to_gather",
+  "cat": "verbs",
+  "en": "to gather (bring together)",
+  "es": [
+   "reunir",
+   "juntar"
+  ],
+  "it": [
+   "radunare",
+   "riunire"
+  ],
+  "fr": [
+   "rassembler",
+   "réunir"
+  ],
+  "pt": [
+   "reunir",
+   "juntar"
+  ],
+  "rank": 2715
+ },
+ {
+  "id": "violent",
+  "cat": "adjectives",
+  "en": "violent",
+  "es": [
+   "violento"
+  ],
+  "it": [
+   "violento"
+  ],
+  "fr": [
+   "violent"
+  ],
+  "pt": [
+   "violento"
+  ],
+  "rank": 2718
+ },
+ {
+  "id": "maid",
+  "cat": "nouns",
+  "en": "the maid (cleaner)",
+  "es": [
+   "la empleada doméstica",
+   "la empleada"
+  ],
+  "it": [
+   "la domestica",
+   "la cameriera"
+  ],
+  "fr": [
+   "la femme de ménage",
+   "la domestique"
+  ],
+  "pt": [
+   "a empregada",
+   "a empregada doméstica"
+  ],
+  "note": "it: la cameriera is also a waitress or a hotel maid",
+  "topics": [
+   "home",
+   "work"
+  ],
+  "rank": 2719
+ },
+ {
+  "id": "embarrassing",
+  "cat": "adjectives",
+  "en": "embarrassing",
+  "es": [
+   "vergonzoso",
+   "embarazoso"
+  ],
+  "it": [
+   "imbarazzante"
+  ],
+  "fr": [
+   "gênant",
+   "embarrassant"
+  ],
+  "pt": [
+   "constrangedor",
+   "embaraçoso"
+  ],
+  "note": "es: embarazada means pregnant, not embarrassed",
+  "rank": 2720
+ },
+ {
+  "id": "childhood",
+  "cat": "nouns",
+  "en": "the childhood",
+  "es": [
+   "la infancia",
+   "la niñez"
+  ],
+  "it": [
+   "l'infanzia"
+  ],
+  "fr": [
+   "l'enfance"
+  ],
+  "pt": [
+   "a infância"
+  ],
+  "note": "it/fr: l'infanzia / l'enfance are feminine",
+  "topics": [
+   "family"
+  ],
+  "rank": 2721
+ },
+ {
+  "id": "bow_weapon",
+  "cat": "nouns",
+  "en": "the bow (for arrows)",
+  "es": [
+   "el arco"
+  ],
+  "it": [
+   "l'arco"
+  ],
+  "fr": [
+   "l'arc"
+  ],
+  "pt": [
+   "o arco"
+  ],
+  "note": "violin bow: fr l'archet, it l'archetto or l'arco",
+  "rank": 2723
+ },
+ {
+  "id": "to_bow",
+  "cat": "verbs",
+  "en": "to bow (bend forward)",
+  "es": [
+   "inclinarse",
+   "hacer una reverencia"
+  ],
+  "it": [
+   "inchinarsi"
+  ],
+  "fr": [
+   "s'incliner"
+  ],
+  "pt": [
+   "inclinar-se",
+   "curvar-se",
+   "fazer uma reverência"
+  ],
+  "rank": 2723
+ },
+ {
+  "id": "chick",
+  "cat": "nouns",
+  "en": "the chick (baby chicken)",
+  "es": [
+   "el pollito"
+  ],
+  "it": [
+   "il pulcino"
+  ],
+  "fr": [
+   "le poussin"
+  ],
+  "pt": [
+   "o pintinho"
+  ],
+  "note": "pt-PT: o pintainho",
+  "topics": [
+   "animals"
+  ],
+  "rank": 2724
+ },
+ {
+  "id": "disaster",
+  "cat": "nouns",
+  "en": "the disaster",
+  "es": [
+   "el desastre"
+  ],
+  "it": [
+   "il disastro"
+  ],
+  "fr": [
+   "la catastrophe",
+   "le désastre"
+  ],
+  "pt": [
+   "o desastre"
+  ],
+  "note": "fr: la catastrophe is feminine",
+  "rank": 2726
+ },
+ {
+  "id": "revolution",
+  "cat": "nouns",
+  "en": "the revolution",
+  "es": [
+   "la revolución"
+  ],
+  "it": [
+   "la rivoluzione"
+  ],
+  "fr": [
+   "la révolution"
+  ],
+  "pt": [
+   "a revolução"
+  ],
+  "rank": 2727
+ },
+ {
+  "id": "online",
+  "cat": "adjectives",
+  "en": "online",
+  "es": [
+   "en línea",
+   "online"
+  ],
+  "it": [
+   "online",
+   "in rete"
+  ],
+  "fr": [
+   "en ligne"
+  ],
+  "pt": [
+   "online",
+   "on-line"
+  ],
+  "rank": 2728
+ },
+ {
+  "id": "demon",
+  "cat": "nouns",
+  "en": "the demon",
+  "es": [
+   "el demonio"
+  ],
+  "it": [
+   "il demone",
+   "il demonio"
+  ],
+  "fr": [
+   "le démon"
+  ],
+  "pt": [
+   "o demônio"
+  ],
+  "note": "pt-PT: o demónio",
+  "rank": 2730
+ },
+ {
+  "id": "coincidence",
+  "cat": "nouns",
+  "en": "the coincidence",
+  "es": [
+   "la coincidencia",
+   "la casualidad"
+  ],
+  "it": [
+   "la coincidenza"
+  ],
+  "fr": [
+   "la coïncidence"
+  ],
+  "pt": [
+   "a coincidência"
+  ],
+  "rank": 2732
+ },
+ {
+  "id": "to_perform",
+  "cat": "verbs",
+  "en": "to perform (on stage)",
+  "es": [
+   "actuar"
+  ],
+  "it": [
+   "esibirsi"
+  ],
+  "fr": [
+   "se produire",
+   "jouer"
+  ],
+  "pt": [
+   "apresentar-se"
+  ],
+  "rank": 2733
+ },
+ {
+  "id": "crown",
+  "cat": "nouns",
+  "en": "the crown",
+  "es": [
+   "la corona"
+  ],
+  "it": [
+   "la corona"
+  ],
+  "fr": [
+   "la couronne"
+  ],
+  "pt": [
+   "a coroa"
+  ],
+  "rank": 2737
+ },
+ {
+  "id": "identity",
+  "cat": "nouns",
+  "en": "the identity",
+  "es": [
+   "la identidad"
+  ],
+  "it": [
+   "l'identità"
+  ],
+  "fr": [
+   "l'identité"
+  ],
+  "pt": [
+   "a identidade"
+  ],
+  "note": "it/fr: l'identità / l'identité are feminine",
+  "rank": 2738
+ },
+ {
+  "id": "impressive",
+  "cat": "adjectives",
+  "en": "impressive",
+  "es": [
+   "impresionante"
+  ],
+  "it": [
+   "impressionante",
+   "notevole"
+  ],
+  "fr": [
+   "impressionnant"
+  ],
+  "pt": [
+   "impressionante"
+  ],
+  "rank": 2740
+ },
+ {
+  "id": "potential",
+  "cat": "nouns",
+  "en": "the potential",
+  "es": [
+   "el potencial"
+  ],
+  "it": [
+   "il potenziale"
+  ],
+  "fr": [
+   "le potentiel"
+  ],
+  "pt": [
+   "o potencial"
+  ],
+  "rank": 2743
+ },
+ {
+  "id": "guitar",
+  "cat": "nouns",
+  "en": "the guitar",
+  "es": [
+   "la guitarra"
+  ],
+  "it": [
+   "la chitarra"
+  ],
+  "fr": [
+   "la guitare"
+  ],
+  "pt": [
+   "o violão",
+   "a guitarra"
+  ],
+  "note": "pt: o violão is the acoustic guitar, a guitarra the electric guitar · pt-PT: a viola is the acoustic guitar",
+  "rank": 2744
+ },
+ {
+  "id": "committee",
+  "cat": "nouns",
+  "en": "the committee",
+  "es": [
+   "el comité"
+  ],
+  "it": [
+   "il comitato",
+   "la commissione"
+  ],
+  "fr": [
+   "le comité"
+  ],
+  "pt": [
+   "o comitê",
+   "a comissão"
+  ],
+  "note": "pt-PT: o comité",
+  "rank": 2745
+ },
+ {
+  "id": "dozen",
+  "cat": "nouns",
+  "en": "the dozen",
+  "es": [
+   "la docena"
+  ],
+  "it": [
+   "la dozzina"
+  ],
+  "fr": [
+   "la douzaine"
+  ],
+  "pt": [
+   "a dúzia"
+  ],
+  "rank": 2746
+ },
+ {
+  "id": "delivery",
+  "cat": "nouns",
+  "en": "the delivery",
+  "es": [
+   "la entrega"
+  ],
+  "it": [
+   "la consegna"
+  ],
+  "fr": [
+   "la livraison"
+  ],
+  "pt": [
+   "a entrega"
+  ],
+  "note": "es/pt: home delivery of food is often called el delivery / o delivery",
+  "rank": 2747
+ },
+ {
+  "id": "to_advance",
+  "cat": "verbs",
+  "en": "to advance (move forward)",
+  "es": [
+   "avanzar"
+  ],
+  "it": [
+   "avanzare"
+  ],
+  "fr": [
+   "avancer"
+  ],
+  "pt": [
+   "avançar"
+  ],
+  "rank": 2748
+ },
+ {
+  "id": "teaching",
+  "cat": "nouns",
+  "en": "the teaching (activity)",
+  "es": [
+   "la enseñanza"
+  ],
+  "it": [
+   "l'insegnamento"
+  ],
+  "fr": [
+   "l'enseignement"
+  ],
+  "pt": [
+   "o ensino"
+  ],
+  "note": "it/fr: l'insegnamento / l'enseignement are masculine · a teaching (lesson, doctrine): pt o ensinamento",
+  "topics": [
+   "work"
+  ],
+  "rank": 2751
+ },
+ {
+  "id": "hunter",
+  "cat": "nouns",
+  "en": "the hunter",
+  "es": [
+   "el cazador"
+  ],
+  "it": [
+   "il cacciatore"
+  ],
+  "fr": [
+   "le chasseur"
+  ],
+  "pt": [
+   "o caçador"
+  ],
+  "rank": 2752
+ },
+ {
+  "id": "swing",
+  "cat": "nouns",
+  "en": "the swing (playground)",
+  "es": [
+   "el columpio"
+  ],
+  "it": [
+   "l'altalena"
+  ],
+  "fr": [
+   "la balançoire"
+  ],
+  "pt": [
+   "o balanço"
+  ],
+  "note": "it: l'altalena is feminine · es: la hamaca in parts of Latin America · pt-PT: o baloiço",
+  "rank": 2755
+ },
+ {
+  "id": "capital_city",
+  "cat": "nouns",
+  "en": "the capital (city)",
+  "es": [
+   "la capital"
+  ],
+  "it": [
+   "la capitale"
+  ],
+  "fr": [
+   "la capitale"
+  ],
+  "pt": [
+   "a capital"
+  ],
+  "note": "es/fr/pt: el capital / le capital / o capital (masculine) means money invested",
+  "topics": [
+   "travel"
+  ],
+  "rank": 2756
+ },
+ {
+  "id": "dirt",
+  "cat": "nouns",
+  "en": "the dirt (grime)",
+  "es": [
+   "la suciedad",
+   "la mugre"
+  ],
+  "it": [
+   "la sporcizia",
+   "lo sporco"
+  ],
+  "fr": [
+   "la saleté"
+  ],
+  "pt": [
+   "a sujeira"
+  ],
+  "note": "pt-PT: a sujidade · soil: la tierra / la terra / la terre / a terra",
+  "rank": 2759
+ },
+ {
+  "id": "whistle",
+  "cat": "nouns",
+  "en": "the whistle (device)",
+  "es": [
+   "el silbato",
+   "el pito"
+  ],
+  "it": [
+   "il fischietto"
+  ],
+  "fr": [
+   "le sifflet"
+  ],
+  "pt": [
+   "o apito"
+  ],
+  "rank": 2760
+ },
+ {
+  "id": "to_whistle",
+  "cat": "verbs",
+  "en": "to whistle",
+  "es": [
+   "silbar"
+  ],
+  "it": [
+   "fischiare"
+  ],
+  "fr": [
+   "siffler"
+  ],
+  "pt": [
+   "assobiar"
+  ],
+  "rank": 2760
+ },
+ {
+  "id": "to_deny",
+  "cat": "verbs",
+  "en": "to deny",
+  "es": [
+   "negar"
+  ],
+  "it": [
+   "negare"
+  ],
+  "fr": [
+   "nier"
+  ],
+  "pt": [
+   "negar"
+  ],
+  "rank": 2764
+ },
+ {
+  "id": "urgent",
+  "cat": "adjectives",
+  "en": "urgent",
+  "es": [
+   "urgente"
+  ],
+  "it": [
+   "urgente"
+  ],
+  "fr": [
+   "urgent"
+  ],
+  "pt": [
+   "urgente"
+  ],
+  "rank": 2765
+ },
+ {
+  "id": "behavior",
+  "cat": "nouns",
+  "en": "the behavior",
+  "es": [
+   "el comportamiento",
+   "la conducta"
+  ],
+  "it": [
+   "il comportamento"
+  ],
+  "fr": [
+   "le comportement"
+  ],
+  "pt": [
+   "o comportamento"
+  ],
+  "rank": 2767
+ },
+ {
+  "id": "mixed",
+  "cat": "adjectives",
+  "en": "mixed",
+  "es": [
+   "mixto",
+   "mezclado"
+  ],
+  "it": [
+   "misto"
+  ],
+  "fr": [
+   "mixte",
+   "mélangé"
+  ],
+  "pt": [
+   "misto"
+  ],
+  "note": "mixed salad: ensalada mixta / insalata mista / salade composée / salada mista",
+  "rank": 2769
+ },
+ {
+  "id": "to_assure",
+  "cat": "verbs",
+  "en": "to assure",
+  "es": [
+   "asegurar"
+  ],
+  "it": [
+   "assicurare"
+  ],
+  "fr": [
+   "assurer"
+  ],
+  "pt": [
+   "garantir",
+   "assegurar"
+  ],
+  "rank": 2771
+ },
+ {
+  "id": "explanation",
+  "cat": "nouns",
+  "en": "the explanation",
+  "es": [
+   "la explicación"
+  ],
+  "it": [
+   "la spiegazione"
+  ],
+  "fr": [
+   "l'explication"
+  ],
+  "pt": [
+   "a explicação"
+  ],
+  "note": "fr: l'explication is feminine",
+  "rank": 2773
+ },
+ {
+  "id": "unique",
+  "cat": "adjectives",
+  "en": "unique",
+  "es": [
+   "único"
+  ],
+  "it": [
+   "unico"
+  ],
+  "fr": [
+   "unique"
+  ],
+  "pt": [
+   "único"
+  ],
+  "rank": 2775
+ },
+ {
+  "id": "production",
+  "cat": "nouns",
+  "en": "the production",
+  "es": [
+   "la producción"
+  ],
+  "it": [
+   "la produzione"
+  ],
+  "fr": [
+   "la production"
+  ],
+  "pt": [
+   "a produção"
+  ],
+  "topics": [
+   "work"
+  ],
+  "rank": 2779
+ },
+ {
+  "id": "cruel",
+  "cat": "adjectives",
+  "en": "cruel",
+  "es": [
+   "cruel"
+  ],
+  "it": [
+   "crudele"
+  ],
+  "fr": [
+   "cruel"
+  ],
+  "pt": [
+   "cruel"
+  ],
+  "rank": 2784
+ },
+ {
+  "id": "mask",
+  "cat": "nouns",
+  "en": "the mask",
+  "es": [
+   "la máscara"
+  ],
+  "it": [
+   "la maschera"
+  ],
+  "fr": [
+   "le masque"
+  ],
+  "pt": [
+   "a máscara"
+  ],
+  "note": "fr: le masque is masculine · face mask (medical): la mascarilla / la mascherina / le masque / a máscara",
+  "rank": 2785
+ },
+ {
+  "id": "to_behave",
+  "cat": "verbs",
+  "en": "to behave",
+  "es": [
+   "portarse",
+   "comportarse"
+  ],
+  "it": [
+   "comportarsi"
+  ],
+  "fr": [
+   "se comporter",
+   "se conduire"
+  ],
+  "pt": [
+   "comportar-se"
+  ],
+  "note": "to behave well: portarse bien / comportarsi bene / bien se tenir / comportar-se bem",
+  "rank": 2787
+ },
+ {
+  "id": "pathetic",
+  "cat": "adjectives",
+  "en": "pathetic",
+  "es": [
+   "patético",
+   "penoso"
+  ],
+  "it": [
+   "patetico",
+   "penoso"
+  ],
+  "fr": [
+   "pathétique",
+   "lamentable",
+   "minable"
+  ],
+  "pt": [
+   "patético"
+  ],
+  "note": "fr: minable is informal",
+  "rank": 2790
+ },
+ {
+  "id": "species",
+  "cat": "nouns",
+  "en": "the species",
+  "es": [
+   "la especie"
+  ],
+  "it": [
+   "la specie"
+  ],
+  "fr": [
+   "l'espèce"
+  ],
+  "pt": [
+   "a espécie"
+  ],
+  "note": "fr: l'espèce is feminine",
+  "topics": [
+   "animals"
+  ],
+  "rank": 2791
+ },
+ {
+  "id": "loan",
+  "cat": "nouns",
+  "en": "the loan",
+  "es": [
+   "el préstamo"
+  ],
+  "it": [
+   "il prestito"
+  ],
+  "fr": [
+   "le prêt",
+   "l'emprunt"
+  ],
+  "pt": [
+   "o empréstimo"
+  ],
+  "note": "fr: le prêt from the lender's side, l'emprunt (masculine) from the borrower's",
+  "rank": 2794
+ },
+ {
+  "id": "struggle",
+  "cat": "nouns",
+  "en": "the struggle",
+  "es": [
+   "la lucha"
+  ],
+  "it": [
+   "la lotta"
+  ],
+  "fr": [
+   "la lutte"
+  ],
+  "pt": [
+   "a luta"
+  ],
+  "rank": 2795
+ },
+ {
+  "id": "channel",
+  "cat": "nouns",
+  "en": "the channel (TV)",
+  "es": [
+   "el canal"
+  ],
+  "it": [
+   "il canale"
+  ],
+  "fr": [
+   "la chaîne"
+  ],
+  "pt": [
+   "o canal"
+  ],
+  "note": "fr: la chaîne is feminine",
+  "rank": 2800
+ },
+ {
+  "id": "swimming",
+  "cat": "nouns",
+  "en": "the swimming",
+  "es": [
+   "la natación"
+  ],
+  "it": [
+   "il nuoto"
+  ],
+  "fr": [
+   "la natation"
+  ],
+  "pt": [
+   "a natação"
+  ],
+  "rank": 2805
+ },
+ {
+  "id": "daily",
+  "cat": "adjectives",
+  "en": "daily",
+  "es": [
+   "diario",
+   "cotidiano"
+  ],
+  "it": [
+   "quotidiano",
+   "giornaliero"
+  ],
+  "fr": [
+   "quotidien",
+   "journalier"
+  ],
+  "pt": [
+   "diário",
+   "cotidiano"
+  ],
+  "rank": 2806
+ },
+ {
+  "id": "basement",
+  "cat": "nouns",
+  "en": "the basement",
+  "es": [
+   "el sótano"
+  ],
+  "it": [
+   "il seminterrato",
+   "lo scantinato"
+  ],
+  "fr": [
+   "le sous-sol"
+  ],
+  "pt": [
+   "o porão",
+   "o subsolo"
+  ],
+  "note": "pt-PT: a cave",
+  "topics": [
+   "home"
+  ],
+  "rank": 2807
+ },
+ {
+  "id": "quarter",
+  "cat": "nouns",
+  "en": "the quarter (one fourth)",
+  "es": [
+   "el cuarto"
+  ],
+  "it": [
+   "il quarto"
+  ],
+  "fr": [
+   "le quart"
+  ],
+  "pt": [
+   "o quarto"
+  ],
+  "note": "es/pt: el cuarto / o quarto also means room",
+  "rank": 2809
+ },
+ {
+  "id": "navy",
+  "cat": "nouns",
+  "en": "the navy (sea force)",
+  "es": [
+   "la marina",
+   "la armada"
+  ],
+  "it": [
+   "la marina",
+   "la marina militare"
+  ],
+  "fr": [
+   "la marine"
+  ],
+  "pt": [
+   "a marinha"
+  ],
+  "rank": 2812
+ },
+ {
+  "id": "article",
+  "cat": "nouns",
+  "en": "the article (in a newspaper)",
+  "es": [
+   "el artículo"
+  ],
+  "it": [
+   "l'articolo"
+  ],
+  "fr": [
+   "l'article"
+  ],
+  "pt": [
+   "o artigo"
+  ],
+  "rank": 2813
+ },
+ {
+  "id": "guide",
+  "cat": "nouns",
+  "en": "the guide (person)",
+  "es": [
+   "el guía",
+   "la guía"
+  ],
+  "it": [
+   "la guida"
+  ],
+  "fr": [
+   "le guide"
+  ],
+  "pt": [
+   "o guia",
+   "a guia"
+  ],
+  "note": "es/pt: la guía / a guia for a woman · it: la guida is feminine even for a man",
+  "topics": [
+   "travel"
+  ],
+  "rank": 2814
+ },
+ {
+  "id": "to_transfer",
+  "cat": "verbs",
+  "en": "to transfer",
+  "es": [
+   "transferir",
+   "trasladar"
+  ],
+  "it": [
+   "trasferire"
+  ],
+  "fr": [
+   "transférer"
+  ],
+  "pt": [
+   "transferir"
+  ],
+  "rank": 2816
+ },
+ {
+  "id": "quality",
+  "cat": "nouns",
+  "en": "the quality (how good something is)",
+  "es": [
+   "la calidad"
+  ],
+  "it": [
+   "la qualità"
+  ],
+  "fr": [
+   "la qualité"
+  ],
+  "pt": [
+   "a qualidade"
+  ],
+  "note": "es: la cualidad means a quality in the sense of a trait",
+  "rank": 2818
+ },
+ {
+  "id": "title",
+  "cat": "nouns",
+  "en": "the title (of a book or film)",
+  "es": [
+   "el título"
+  ],
+  "it": [
+   "il titolo"
+  ],
+  "fr": [
+   "le titre"
+  ],
+  "pt": [
+   "o título"
+  ],
+  "rank": 2827
+ },
+ {
+  "id": "shy",
+  "cat": "adjectives",
+  "en": "shy",
+  "es": [
+   "tímido"
+  ],
+  "it": [
+   "timido"
+  ],
+  "fr": [
+   "timide"
+  ],
+  "pt": [
+   "tímido"
+  ],
+  "rank": 2828
+ },
+ {
+  "id": "punishment",
+  "cat": "nouns",
+  "en": "the punishment",
+  "es": [
+   "el castigo"
+  ],
+  "it": [
+   "la punizione",
+   "il castigo"
+  ],
+  "fr": [
+   "la punition"
+  ],
+  "pt": [
+   "o castigo",
+   "a punição"
+  ],
+  "rank": 2829
+ },
+ {
+  "id": "closet",
+  "cat": "nouns",
+  "en": "the closet (for clothes)",
+  "es": [
+   "el armario",
+   "el clóset"
+  ],
+  "it": [
+   "l'armadio"
+  ],
+  "fr": [
+   "le placard"
+  ],
+  "pt": [
+   "o armário",
+   "o guarda-roupa"
+  ],
+  "note": "es: el clóset is common in Latin America",
+  "topics": [
+   "home"
+  ],
+  "rank": 2833
+ },
+ {
+  "id": "fever",
+  "cat": "nouns",
+  "en": "the fever",
+  "es": [
+   "la fiebre"
+  ],
+  "it": [
+   "la febbre"
+  ],
+  "fr": [
+   "la fièvre"
+  ],
+  "pt": [
+   "a febre"
+  ],
+  "rank": 2835
+ },
+ {
+  "id": "coward",
+  "cat": "nouns",
+  "en": "the coward",
+  "es": [
+   "el cobarde"
+  ],
+  "it": [
+   "il codardo",
+   "il vigliacco"
+  ],
+  "fr": [
+   "le lâche",
+   "le poltron"
+  ],
+  "pt": [
+   "o covarde"
+  ],
+  "rank": 2836
+ },
+ {
+  "id": "impressed",
+  "cat": "adjectives",
+  "en": "impressed",
+  "es": [
+   "impresionado"
+  ],
+  "it": [
+   "impressionato",
+   "colpito"
+  ],
+  "fr": [
+   "impressionné"
+  ],
+  "pt": [
+   "impressionado"
+  ],
+  "rank": 2838
+ },
+ {
+  "id": "siren",
+  "cat": "nouns",
+  "en": "the siren (alarm)",
+  "es": [
+   "la sirena"
+  ],
+  "it": [
+   "la sirena"
+  ],
+  "fr": [
+   "la sirène"
+  ],
+  "pt": [
+   "a sirene"
+  ],
+  "rank": 2840
+ },
+ {
+  "id": "bowl",
+  "cat": "nouns",
+  "en": "the bowl",
+  "es": [
+   "el tazón",
+   "el bol",
+   "el cuenco"
+  ],
+  "it": [
+   "la ciotola",
+   "la scodella"
+  ],
+  "fr": [
+   "le bol"
+  ],
+  "pt": [
+   "a tigela"
+  ],
+  "note": "it/pt: la ciotola / a tigela are feminine",
+  "topics": [
+   "home"
+  ],
+  "rank": 2843
+ },
+ {
+  "id": "sensitive",
+  "cat": "adjectives",
+  "en": "sensitive",
+  "es": [
+   "sensible"
+  ],
+  "it": [
+   "sensibile"
+  ],
+  "fr": [
+   "sensible"
+  ],
+  "pt": [
+   "sensível"
+  ],
+  "note": "es/fr: sensible means sensitive, not sensible",
+  "rank": 2846
+ },
+ {
+  "id": "dollar",
+  "cat": "nouns",
+  "en": "the dollar",
+  "es": [
+   "el dólar"
+  ],
+  "it": [
+   "il dollaro"
+  ],
+  "fr": [
+   "le dollar"
+  ],
+  "pt": [
+   "o dólar"
+  ],
+  "rank": 2850
+ },
+ {
+  "id": "tone",
+  "cat": "nouns",
+  "en": "the tone (of voice)",
+  "es": [
+   "el tono"
+  ],
+  "it": [
+   "il tono"
+  ],
+  "fr": [
+   "le ton"
+  ],
+  "pt": [
+   "o tom"
+  ],
+  "rank": 2851
+ },
+ {
+  "id": "to_confess",
+  "cat": "verbs",
+  "en": "to confess",
+  "es": [
+   "confesar"
+  ],
+  "it": [
+   "confessare"
+  ],
+  "fr": [
+   "avouer",
+   "confesser"
+  ],
+  "pt": [
+   "confessar"
+  ],
+  "rank": 2856
+ },
+ {
+  "id": "to_demand",
+  "cat": "verbs",
+  "en": "to demand",
+  "es": [
+   "exigir"
+  ],
+  "it": [
+   "esigere",
+   "pretendere"
+  ],
+  "fr": [
+   "exiger"
+  ],
+  "pt": [
+   "exigir"
+  ],
+  "note": "fr: demander means to ask, not to demand",
+  "rank": 2857
+ },
+ {
+  "id": "museum",
+  "cat": "nouns",
+  "en": "the museum",
+  "es": [
+   "el museo"
+  ],
+  "it": [
+   "il museo"
+  ],
+  "fr": [
+   "le musée"
+  ],
+  "pt": [
+   "o museu"
+  ],
+  "topics": [
+   "travel"
+  ],
+  "rank": 2858
+ },
+ {
+  "id": "unknown",
+  "cat": "adjectives",
+  "en": "unknown",
+  "es": [
+   "desconocido"
+  ],
+  "it": [
+   "sconosciuto"
+  ],
+  "fr": [
+   "inconnu"
+  ],
+  "pt": [
+   "desconhecido"
+  ],
+  "rank": 2859
+ },
+ {
+  "id": "drama",
+  "cat": "nouns",
+  "en": "the drama (serious play)",
+  "es": [
+   "el drama"
+  ],
+  "it": [
+   "il dramma"
+  ],
+  "fr": [
+   "le drame"
+  ],
+  "pt": [
+   "o drama"
+  ],
+  "note": "es/pt: el drama / o drama is masculine",
+  "rank": 2860
+ },
+ {
+  "id": "suspicious",
+  "cat": "adjectives",
+  "en": "suspicious (arousing suspicion)",
+  "es": [
+   "sospechoso"
+  ],
+  "it": [
+   "sospetto"
+  ],
+  "fr": [
+   "suspect"
+  ],
+  "pt": [
+   "suspeito"
+  ],
+  "rank": 2861
+ },
+ {
+  "id": "adult",
+  "cat": "nouns",
+  "en": "the adult",
+  "es": [
+   "el adulto"
+  ],
+  "it": [
+   "l'adulto"
+  ],
+  "fr": [
+   "l'adulte"
+  ],
+  "pt": [
+   "o adulto"
+  ],
+  "rank": 2862
+ },
+ {
+  "id": "sandwich",
+  "cat": "nouns",
+  "en": "the sandwich",
+  "es": [
+   "el sándwich",
+   "el emparedado"
+  ],
+  "it": [
+   "il panino",
+   "il tramezzino"
+  ],
+  "fr": [
+   "le sandwich"
+  ],
+  "pt": [
+   "o sanduíche"
+  ],
+  "note": "it: il tramezzino is made with sliced bread, il panino with a roll · pt-PT: a sandes",
+  "topics": [
+   "food"
+  ],
+  "rank": 2871
+ },
+ {
+  "id": "joint",
+  "cat": "nouns",
+  "en": "the joint (of the body)",
+  "es": [
+   "la articulación"
+  ],
+  "it": [
+   "l'articolazione"
+  ],
+  "fr": [
+   "l'articulation"
+  ],
+  "pt": [
+   "a articulação"
+  ],
+  "topics": [
+   "body"
+  ],
+  "rank": 2873
+ },
+ {
+  "id": "package",
+  "cat": "nouns",
+  "en": "the package (parcel)",
+  "es": [
+   "el paquete"
+  ],
+  "it": [
+   "il pacco"
+  ],
+  "fr": [
+   "le colis",
+   "le paquet"
+  ],
+  "pt": [
+   "o pacote",
+   "a encomenda"
+  ],
+  "rank": 2875
+ },
+ {
+  "id": "possibility",
+  "cat": "nouns",
+  "en": "the possibility",
+  "es": [
+   "la posibilidad"
+  ],
+  "it": [
+   "la possibilità"
+  ],
+  "fr": [
+   "la possibilité"
+  ],
+  "pt": [
+   "a possibilidade"
+  ],
+  "rank": 2879
+ },
+ {
+  "id": "baseball",
+  "cat": "nouns",
+  "en": "the baseball (sport)",
+  "es": [
+   "el béisbol"
+  ],
+  "it": [
+   "il baseball"
+  ],
+  "fr": [
+   "le baseball"
+  ],
+  "pt": [
+   "o beisebol"
+  ],
+  "note": "es: el beisbol (no accent) in Mexico",
+  "rank": 2884
+ },
+ {
+  "id": "to_express",
+  "cat": "verbs",
+  "en": "to express",
+  "es": [
+   "expresar"
+  ],
+  "it": [
+   "esprimere"
+  ],
+  "fr": [
+   "exprimer"
+  ],
+  "pt": [
+   "expressar",
+   "exprimir"
+  ],
+  "rank": 2885
+ },
+ {
+  "id": "to_shine",
+  "cat": "verbs",
+  "en": "to shine",
+  "es": [
+   "brillar"
+  ],
+  "it": [
+   "brillare",
+   "splendere"
+  ],
+  "fr": [
+   "briller"
+  ],
+  "pt": [
+   "brilhar"
+  ],
+  "rank": 2892
+ },
+ {
+  "id": "to_argue",
+  "cat": "verbs",
+  "en": "to argue (quarrel)",
+  "es": [
+   "discutir",
+   "pelearse"
+  ],
+  "it": [
+   "litigare",
+   "discutere"
+  ],
+  "fr": [
+   "se disputer"
+  ],
+  "pt": [
+   "discutir",
+   "brigar"
+  ],
+  "rank": 2897
+ },
+ {
+  "id": "collection",
+  "cat": "nouns",
+  "en": "the collection",
+  "es": [
+   "la colección"
+  ],
+  "it": [
+   "la collezione",
+   "la raccolta"
+  ],
+  "fr": [
+   "la collection"
+  ],
+  "pt": [
+   "a coleção"
+  ],
+  "rank": 2903
+ },
+ {
+  "id": "accent",
+  "cat": "nouns",
+  "en": "the accent (way of speaking)",
+  "es": [
+   "el acento"
+  ],
+  "it": [
+   "l'accento"
+  ],
+  "fr": [
+   "l'accent"
+  ],
+  "pt": [
+   "o sotaque"
+  ],
+  "note": "pt: o acento is the written accent mark",
+  "rank": 2906
+ },
+ {
+  "id": "embarrassed",
+  "cat": "adjectives",
+  "en": "embarrassed",
+  "es": [
+   "avergonzado"
+  ],
+  "it": [
+   "imbarazzato"
+  ],
+  "fr": [
+   "gêné",
+   "embarrassé"
+  ],
+  "pt": [
+   "envergonhado",
+   "constrangido"
+  ],
+  "note": "es: embarazada means pregnant",
+  "rank": 2909
+ },
+ {
+  "id": "charity",
+  "cat": "nouns",
+  "en": "the charity (giving to those in need)",
+  "es": [
+   "la caridad"
+  ],
+  "it": [
+   "la beneficenza",
+   "la carità"
+  ],
+  "fr": [
+   "la charité"
+  ],
+  "pt": [
+   "a caridade"
+  ],
+  "rank": 2914
+ },
+ {
+  "id": "flag",
+  "cat": "nouns",
+  "en": "the flag",
+  "es": [
+   "la bandera"
+  ],
+  "it": [
+   "la bandiera"
+  ],
+  "fr": [
+   "le drapeau"
+  ],
+  "pt": [
+   "a bandeira"
+  ],
+  "note": "fr: le drapeau is masculine",
+  "rank": 2919
+ },
+ {
+  "id": "balance",
+  "cat": "nouns",
+  "en": "the balance (equilibrium)",
+  "es": [
+   "el equilibrio"
+  ],
+  "it": [
+   "l'equilibrio"
+  ],
+  "fr": [
+   "l'équilibre"
+  ],
+  "pt": [
+   "o equilíbrio"
+  ],
+  "rank": 2922
+ },
+ {
+  "id": "nuclear",
+  "cat": "adjectives",
+  "en": "nuclear",
+  "es": [
+   "nuclear"
+  ],
+  "it": [
+   "nucleare"
+  ],
+  "fr": [
+   "nucléaire"
+  ],
+  "pt": [
+   "nuclear"
+  ],
+  "rank": 2924
+ },
+ {
+  "id": "wallet",
+  "cat": "nouns",
+  "en": "the wallet",
+  "es": [
+   "la cartera",
+   "la billetera"
+  ],
+  "it": [
+   "il portafoglio"
+  ],
+  "fr": [
+   "le portefeuille"
+  ],
+  "pt": [
+   "a carteira"
+  ],
+  "note": "es: la billetera is common in Latin America · it: il portafoglio is masculine",
+  "rank": 2925
+ },
+ {
+  "id": "impression",
+  "cat": "nouns",
+  "en": "the impression",
+  "es": [
+   "la impresión"
+  ],
+  "it": [
+   "l'impressione"
+  ],
+  "fr": [
+   "l'impression"
+  ],
+  "pt": [
+   "a impressão"
+  ],
+  "rank": 2929
+ },
+ {
+  "id": "reaction",
+  "cat": "nouns",
+  "en": "the reaction",
+  "es": [
+   "la reacción"
+  ],
+  "it": [
+   "la reazione"
+  ],
+  "fr": [
+   "la réaction"
+  ],
+  "pt": [
+   "a reação"
+  ],
+  "rank": 2934
+ },
+ {
+  "id": "network",
+  "cat": "nouns",
+  "en": "the network",
+  "es": [
+   "la red"
+  ],
+  "it": [
+   "la rete"
+  ],
+  "fr": [
+   "le réseau"
+  ],
+  "pt": [
+   "a rede"
+  ],
+  "note": "fr: le réseau is masculine",
+  "rank": 2935
+ },
+ {
+  "id": "version",
+  "cat": "nouns",
+  "en": "the version",
+  "es": [
+   "la versión"
+  ],
+  "it": [
+   "la versione"
+  ],
+  "fr": [
+   "la version"
+  ],
+  "pt": [
+   "a versão"
+  ],
+  "rank": 2937
+ },
+ {
+  "id": "concert",
+  "cat": "nouns",
+  "en": "the concert",
+  "es": [
+   "el concierto"
+  ],
+  "it": [
+   "il concerto"
+  ],
+  "fr": [
+   "le concert"
+  ],
+  "pt": [
+   "o show",
+   "o concerto"
+  ],
+  "note": "pt: o show for pop/rock concerts, o concerto mainly for classical music",
+  "rank": 2938
+ },
+ {
+  "id": "singer",
+  "cat": "nouns",
+  "en": "the singer",
+  "es": [
+   "el cantante"
+  ],
+  "it": [
+   "il cantante"
+  ],
+  "fr": [
+   "le chanteur"
+  ],
+  "pt": [
+   "o cantor"
+  ],
+  "note": "es/it: la cantante for a woman · fr: la chanteuse · pt: a cantora",
+  "topics": [
+   "work"
+  ],
+  "rank": 2940
+ },
+ {
+  "id": "diamond",
+  "cat": "nouns",
+  "en": "the diamond",
+  "es": [
+   "el diamante"
+  ],
+  "it": [
+   "il diamante"
+  ],
+  "fr": [
+   "le diamant"
+  ],
+  "pt": [
+   "o diamante"
+  ],
+  "rank": 2941
+ },
+ {
+  "id": "defeat",
+  "cat": "nouns",
+  "en": "the defeat",
+  "es": [
+   "la derrota"
+  ],
+  "it": [
+   "la sconfitta"
+  ],
+  "fr": [
+   "la défaite"
+  ],
+  "pt": [
+   "a derrota"
+  ],
+  "rank": 2942
+ },
+ {
+  "id": "lane",
+  "cat": "nouns",
+  "en": "the lane (of a road)",
+  "es": [
+   "el carril"
+  ],
+  "it": [
+   "la corsia"
+  ],
+  "fr": [
+   "la voie"
+  ],
+  "pt": [
+   "a faixa"
+  ],
+  "note": "it: la corsia is feminine · fr: la voie is feminine",
+  "topics": [
+   "travel"
+  ],
+  "rank": 2944
+ },
+ {
+  "id": "wounded",
+  "cat": "adjectives",
+  "en": "wounded",
+  "es": [
+   "herido"
+  ],
+  "it": [
+   "ferito"
+  ],
+  "fr": [
+   "blessé"
+  ],
+  "pt": [
+   "ferido"
+  ],
+  "rank": 2946
+ },
+ {
+  "id": "ceremony",
+  "cat": "nouns",
+  "en": "the ceremony",
+  "es": [
+   "la ceremonia"
+  ],
+  "it": [
+   "la cerimonia"
+  ],
+  "fr": [
+   "la cérémonie"
+  ],
+  "pt": [
+   "a cerimônia"
+  ],
+  "note": "pt-PT: a cerimónia",
+  "rank": 2951
+ },
+ {
+  "id": "league",
+  "cat": "nouns",
+  "en": "the league",
+  "es": [
+   "la liga"
+  ],
+  "it": [
+   "la lega"
+  ],
+  "fr": [
+   "la ligue"
+  ],
+  "pt": [
+   "a liga"
+  ],
+  "note": "it: a sports league is usually called il campionato",
+  "rank": 2952
+ },
+ {
+  "id": "plastic",
+  "cat": "nouns",
+  "en": "the plastic",
+  "es": [
+   "el plástico"
+  ],
+  "it": [
+   "la plastica"
+  ],
+  "fr": [
+   "le plastique"
+  ],
+  "pt": [
+   "o plástico"
+  ],
+  "note": "it: la plastica is feminine",
+  "rank": 2957
+ },
+ {
+  "id": "crisis",
+  "cat": "nouns",
+  "en": "the crisis",
+  "es": [
+   "la crisis"
+  ],
+  "it": [
+   "la crisi"
+  ],
+  "fr": [
+   "la crise"
+  ],
+  "pt": [
+   "a crise"
+  ],
+  "rank": 2958
+ },
+ {
+  "id": "fifth",
+  "cat": "adjectives",
+  "en": "fifth",
+  "es": [
+   "quinto"
+  ],
+  "it": [
+   "quinto"
+  ],
+  "fr": [
+   "cinquième"
+  ],
+  "pt": [
+   "quinto"
+  ],
+  "rank": 2959
+ },
+ {
+  "id": "term",
+  "cat": "nouns",
+  "en": "the term (word)",
+  "es": [
+   "el término"
+  ],
+  "it": [
+   "il termine"
+  ],
+  "fr": [
+   "le terme"
+  ],
+  "pt": [
+   "o termo"
+  ],
+  "rank": 2960
+ },
+ {
+  "id": "mysterious",
+  "cat": "adjectives",
+  "en": "mysterious",
+  "es": [
+   "misterioso"
+  ],
+  "it": [
+   "misterioso"
+  ],
+  "fr": [
+   "mystérieux"
+  ],
+  "pt": [
+   "misterioso"
+  ],
+  "rank": 2968
+ },
+ {
+  "id": "entrance",
+  "cat": "nouns",
+  "en": "the entrance",
+  "es": [
+   "la entrada"
+  ],
+  "it": [
+   "l'ingresso",
+   "l'entrata"
+  ],
+  "fr": [
+   "l'entrée"
+  ],
+  "pt": [
+   "a entrada"
+  ],
+  "note": "it: l'ingresso is masculine, l'entrata feminine · fr: l'entrée is feminine",
+  "topics": [
+   "home"
+  ],
+  "rank": 2969
+ },
+ {
+  "id": "tunnel",
+  "cat": "nouns",
+  "en": "the tunnel",
+  "es": [
+   "el túnel"
+  ],
+  "it": [
+   "il tunnel",
+   "la galleria"
+  ],
+  "fr": [
+   "le tunnel"
+  ],
+  "pt": [
+   "o túnel"
+  ],
+  "note": "it: la galleria is the usual word for road and rail tunnels",
+  "topics": [
+   "travel"
+  ],
+  "rank": 2971
+ },
+ {
+  "id": "sweat",
+  "cat": "nouns",
+  "en": "the sweat",
+  "es": [
+   "el sudor"
+  ],
+  "it": [
+   "il sudore"
+  ],
+  "fr": [
+   "la sueur",
+   "la transpiration"
+  ],
+  "pt": [
+   "o suor"
+  ],
+  "note": "fr: la sueur is feminine",
+  "topics": [
+   "body"
+  ],
+  "rank": 2975
+ },
+ {
+  "id": "to_sweat",
+  "cat": "verbs",
+  "en": "to sweat",
+  "es": [
+   "sudar",
+   "transpirar"
+  ],
+  "it": [
+   "sudare"
+  ],
+  "fr": [
+   "transpirer",
+   "suer"
+  ],
+  "pt": [
+   "suar",
+   "transpirar"
+  ],
+  "topics": [
+   "body"
+  ],
+  "rank": 2975
+ },
+ {
+  "id": "comfort",
+  "cat": "nouns",
+  "en": "the comfort (ease)",
+  "es": [
+   "la comodidad",
+   "el confort"
+  ],
+  "it": [
+   "la comodità",
+   "il comfort"
+  ],
+  "fr": [
+   "le confort"
+  ],
+  "pt": [
+   "o conforto"
+  ],
+  "note": "es/it/fr/pt: comfort as consolation = el consuelo / il conforto / le réconfort / o consolo",
+  "rank": 2989
+ },
+ {
+  "id": "mason",
+  "cat": "nouns",
+  "en": "the bricklayer",
+  "es": [
+   "el albañil"
+  ],
+  "it": [
+   "il muratore"
+  ],
+  "fr": [
+   "le maçon"
+  ],
+  "pt": [
+   "o pedreiro"
+  ],
+  "topics": [
+   "work"
+  ],
+  "rank": 2990
+ },
+ {
+  "id": "to_surrender",
+  "cat": "verbs",
+  "en": "to surrender",
+  "es": [
+   "rendirse"
+  ],
+  "it": [
+   "arrendersi"
+  ],
+  "fr": [
+   "se rendre",
+   "capituler"
+  ],
+  "pt": [
+   "render-se",
+   "entregar-se"
+  ],
+  "note": "fr: se rendre also means to go (somewhere)",
+  "rank": 2991
+ },
+ {
+  "id": "gym",
+  "cat": "nouns",
+  "en": "the gym",
+  "es": [
+   "el gimnasio"
+  ],
+  "it": [
+   "la palestra"
+  ],
+  "fr": [
+   "la salle de sport",
+   "la salle de gym"
+  ],
+  "pt": [
+   "a academia"
+  ],
+  "note": "it: la palestra is feminine · pt-PT: o ginásio",
+  "rank": 2992
+ },
+ {
+  "id": "to_crush",
+  "cat": "verbs",
+  "en": "to crush",
+  "es": [
+   "aplastar"
+  ],
+  "it": [
+   "schiacciare"
+  ],
+  "fr": [
+   "écraser"
+  ],
+  "pt": [
+   "esmagar"
+  ],
+  "rank": 2994
+ },
+ {
+  "id": "stress",
+  "cat": "nouns",
+  "en": "the stress (pressure)",
+  "es": [
+   "el estrés"
+  ],
+  "it": [
+   "lo stress"
+  ],
+  "fr": [
+   "le stress"
+  ],
+  "pt": [
+   "o estresse"
+  ],
+  "note": "it: lo (not il) before s + consonant · pt-PT: o stress",
+  "rank": 2999
+ },
+ {
+  "id": "cave",
+  "cat": "nouns",
+  "en": "the cave",
+  "es": [
+   "la cueva"
+  ],
+  "it": [
+   "la grotta",
+   "la caverna"
+  ],
+  "fr": [
+   "la grotte",
+   "la caverne"
+  ],
+  "pt": [
+   "a caverna",
+   "a gruta"
+  ],
+  "rank": 3000
+ },
+ {
+  "id": "wing",
+  "cat": "nouns",
+  "en": "the wing",
+  "es": [
+   "el ala"
+  ],
+  "it": [
+   "l'ala"
+  ],
+  "fr": [
+   "l'aile"
+  ],
+  "pt": [
+   "a asa"
+  ],
+  "note": "es: ala is feminine but takes el because it starts with stressed a- · it: l'ala is feminine (plural le ali) · fr: l'aile is feminine",
+  "topics": [
+   "animals"
+  ],
+  "rank": 3001
+ },
+ {
+  "id": "to_arrange",
+  "cat": "verbs",
+  "en": "to arrange (organize)",
+  "es": [
+   "organizar"
+  ],
+  "it": [
+   "organizzare"
+  ],
+  "fr": [
+   "organiser",
+   "arranger"
+  ],
+  "pt": [
+   "organizar",
+   "combinar"
+  ],
+  "note": "pt: combinar = to arrange (agree on) a time or plan",
+  "rank": 3003
+ },
+ {
+  "id": "noble",
+  "cat": "adjectives",
+  "en": "noble",
+  "es": [
+   "noble"
+  ],
+  "it": [
+   "nobile"
+  ],
+  "fr": [
+   "noble"
+  ],
+  "pt": [
+   "nobre"
+  ],
+  "rank": 3005
+ },
+ {
+  "id": "to_launch",
+  "cat": "verbs",
+  "en": "to launch (a rocket, a product)",
+  "es": [
+   "lanzar"
+  ],
+  "it": [
+   "lanciare"
+  ],
+  "fr": [
+   "lancer"
+  ],
+  "pt": [
+   "lançar"
+  ],
+  "rank": 3008
+ },
+ {
+  "id": "legend",
+  "cat": "nouns",
+  "en": "the legend",
+  "es": [
+   "la leyenda"
+  ],
+  "it": [
+   "la leggenda"
+  ],
+  "fr": [
+   "la légende"
+  ],
+  "pt": [
+   "a lenda"
+  ],
+  "rank": 3009
+ },
+ {
+  "id": "to_mix",
+  "cat": "verbs",
+  "en": "to mix",
+  "es": [
+   "mezclar"
+  ],
+  "it": [
+   "mescolare",
+   "mischiare"
+  ],
+  "fr": [
+   "mélanger"
+  ],
+  "pt": [
+   "misturar"
+  ],
+  "topics": [
+   "food"
+  ],
+  "rank": 3010
+ },
+ {
+  "id": "golf",
+  "cat": "nouns",
+  "en": "the golf",
+  "es": [
+   "el golf"
+  ],
+  "it": [
+   "il golf"
+  ],
+  "fr": [
+   "le golf"
+  ],
+  "pt": [
+   "o golfe"
+  ],
+  "rank": 3011
+ },
+ {
+  "id": "imagination",
+  "cat": "nouns",
+  "en": "the imagination",
+  "es": [
+   "la imaginación"
+  ],
+  "it": [
+   "l'immaginazione"
+  ],
+  "fr": [
+   "l'imagination"
+  ],
+  "pt": [
+   "a imaginação"
+  ],
+  "note": "it/fr: l'immaginazione / l'imagination are feminine",
+  "rank": 3012
+ },
+ {
+  "id": "fox",
+  "cat": "nouns",
+  "en": "the fox",
+  "es": [
+   "el zorro"
+  ],
+  "it": [
+   "la volpe"
+  ],
+  "fr": [
+   "le renard"
+  ],
+  "pt": [
+   "a raposa"
+  ],
+  "note": "it/pt: la volpe / a raposa are feminine",
+  "topics": [
+   "animals"
+  ],
+  "rank": 3013
+ },
+ {
+  "id": "tax",
+  "cat": "nouns",
+  "en": "the tax",
+  "es": [
+   "el impuesto"
+  ],
+  "it": [
+   "la tassa",
+   "l'imposta"
+  ],
+  "fr": [
+   "l'impôt",
+   "la taxe"
+  ],
+  "pt": [
+   "o imposto"
+  ],
+  "note": "fr: l'impôt is masculine",
+  "rank": 3016
+ },
+ {
+  "id": "to_insist",
+  "cat": "verbs",
+  "en": "to insist",
+  "es": [
+   "insistir"
+  ],
+  "it": [
+   "insistere"
+  ],
+  "fr": [
+   "insister"
+  ],
+  "pt": [
+   "insistir"
+  ],
+  "rank": 3020
+ },
+ {
+  "id": "classic",
+  "cat": "adjectives",
+  "en": "classic",
+  "es": [
+   "clásico"
+  ],
+  "it": [
+   "classico"
+  ],
+  "fr": [
+   "classique"
+  ],
+  "pt": [
+   "clássico"
+  ],
+  "rank": 3022
+ },
+ {
+  "id": "selfish",
+  "cat": "adjectives",
+  "en": "selfish",
+  "es": [
+   "egoísta"
+  ],
+  "it": [
+   "egoista"
+  ],
+  "fr": [
+   "égoïste"
+  ],
+  "pt": [
+   "egoísta"
+  ],
+  "rank": 3023
+ },
+ {
+  "id": "skull",
+  "cat": "nouns",
+  "en": "the skull",
+  "es": [
+   "el cráneo",
+   "la calavera"
+  ],
+  "it": [
+   "il cranio",
+   "il teschio"
+  ],
+  "fr": [
+   "le crâne"
+  ],
+  "pt": [
+   "o crânio",
+   "a caveira"
+  ],
+  "note": "es/it/pt: la calavera / il teschio / a caveira = the skull as bones or a symbol",
+  "topics": [
+   "body"
+  ],
+  "rank": 3024
+ },
+ {
+  "id": "bat",
+  "cat": "nouns",
+  "en": "the bat (animal)",
+  "es": [
+   "el murciélago"
+  ],
+  "it": [
+   "il pipistrello"
+  ],
+  "fr": [
+   "la chauve-souris"
+  ],
+  "pt": [
+   "o morcego"
+  ],
+  "note": "fr: la chauve-souris is feminine",
+  "topics": [
+   "animals"
+  ],
+  "rank": 3027
+ },
+ {
+  "id": "to_print",
+  "cat": "verbs",
+  "en": "to print",
+  "es": [
+   "imprimir"
+  ],
+  "it": [
+   "stampare"
+  ],
+  "fr": [
+   "imprimer"
+  ],
+  "pt": [
+   "imprimir"
+  ],
+  "topics": [
+   "work"
+  ],
+  "rank": 3029
+ },
+ {
+  "id": "champion",
+  "cat": "nouns",
+  "en": "the champion",
+  "es": [
+   "el campeón"
+  ],
+  "it": [
+   "il campione"
+  ],
+  "fr": [
+   "le champion"
+  ],
+  "pt": [
+   "o campeão"
+  ],
+  "note": "es: la campeona for a woman · it: la campionessa · fr: la championne · pt: a campeã",
+  "rank": 3030
+ },
+ {
+  "id": "therapy",
+  "cat": "nouns",
+  "en": "the therapy",
+  "es": [
+   "la terapia"
+  ],
+  "it": [
+   "la terapia"
+  ],
+  "fr": [
+   "la thérapie"
+  ],
+  "pt": [
+   "a terapia"
+  ],
+  "rank": 3032
+ },
+ {
+  "id": "sauce",
+  "cat": "nouns",
+  "en": "the sauce",
+  "es": [
+   "la salsa"
+  ],
+  "it": [
+   "la salsa",
+   "il sugo"
+  ],
+  "fr": [
+   "la sauce"
+  ],
+  "pt": [
+   "o molho"
+  ],
+  "note": "it: il sugo = pasta sauce · pt: o molho is masculine",
+  "topics": [
+   "food"
+  ],
+  "rank": 3038
+ },
+ {
+  "id": "experiment",
+  "cat": "nouns",
+  "en": "the experiment",
+  "es": [
+   "el experimento"
+  ],
+  "it": [
+   "l'esperimento"
+  ],
+  "fr": [
+   "l'expérience"
+  ],
+  "pt": [
+   "o experimento"
+  ],
+  "note": "fr: l'expérience (feminine) also means experience",
+  "rank": 3039
+ },
+ {
+  "id": "to_describe",
+  "cat": "verbs",
+  "en": "to describe",
+  "es": [
+   "describir"
+  ],
+  "it": [
+   "descrivere"
+  ],
+  "fr": [
+   "décrire"
+  ],
+  "pt": [
+   "descrever"
+  ],
+  "rank": 3041
+ },
+ {
+  "id": "grass",
+  "cat": "nouns",
+  "en": "the grass",
+  "es": [
+   "la hierba",
+   "el pasto",
+   "el césped"
+  ],
+  "it": [
+   "l'erba"
+  ],
+  "fr": [
+   "l'herbe"
+  ],
+  "pt": [
+   "a grama"
+  ],
+  "note": "es: la hierba is usual in Spain, el pasto in Latin America; el césped = lawn · it/fr: l'erba / l'herbe are feminine · pt-PT: a relva",
+  "topics": [
+   "home"
+  ],
+  "rank": 3043
+ },
+ {
+  "id": "to_cheat",
+  "cat": "verbs",
+  "en": "to cheat (break the rules)",
+  "es": [
+   "hacer trampa"
+  ],
+  "it": [
+   "imbrogliare",
+   "barare"
+  ],
+  "fr": [
+   "tricher"
+  ],
+  "pt": [
+   "trapacear",
+   "colar"
+  ],
+  "note": "pt: colar = to cheat on a test",
+  "rank": 3044
+ },
+ {
+  "id": "to_cheat_on",
+  "cat": "verbs",
+  "en": "to cheat on (a partner)",
+  "es": [
+   "engañar"
+  ],
+  "it": [
+   "tradire"
+  ],
+  "fr": [
+   "tromper"
+  ],
+  "pt": [
+   "trair"
+  ],
+  "rank": 3044
+ },
+ {
+  "id": "to_attend",
+  "cat": "verbs",
+  "en": "to attend (be present at)",
+  "es": [
+   "asistir",
+   "acudir"
+  ],
+  "it": [
+   "partecipare",
+   "frequentare"
+  ],
+  "fr": [
+   "assister"
+  ],
+  "pt": [
+   "participar",
+   "comparecer",
+   "frequentar"
+  ],
+  "note": "es: asistir a · it: partecipare a; frequentare = attend regularly (school, a course) · fr: assister à · pt: assistir a usually means to watch",
+  "rank": 3045
+ },
+ {
+  "id": "homework",
+  "cat": "nouns",
+  "en": "the homework",
+  "es": [
+   "la tarea",
+   "los deberes"
+  ],
+  "it": [
+   "i compiti"
+  ],
+  "fr": [
+   "les devoirs"
+  ],
+  "pt": [
+   "a lição de casa",
+   "o dever de casa"
+  ],
+  "note": "es: los deberes in Spain, la tarea in Latin America · pt-PT: os trabalhos de casa",
+  "rank": 3046
+ },
+ {
+  "id": "cap",
+  "cat": "nouns",
+  "en": "the cap (hat)",
+  "es": [
+   "la gorra"
+  ],
+  "it": [
+   "il berretto",
+   "il cappellino"
+  ],
+  "fr": [
+   "la casquette"
+  ],
+  "pt": [
+   "o boné"
+  ],
+  "note": "fr: la casquette is feminine",
+  "topics": [
+   "clothing"
+  ],
+  "rank": 3050
+ },
+ {
+  "id": "steel",
+  "cat": "nouns",
+  "en": "the steel",
+  "es": [
+   "el acero"
+  ],
+  "it": [
+   "l'acciaio"
+  ],
+  "fr": [
+   "l'acier"
+  ],
+  "pt": [
+   "o aço"
+  ],
+  "rank": 3055
+ },
+ {
+  "id": "generation",
+  "cat": "nouns",
+  "en": "the generation",
+  "es": [
+   "la generación"
+  ],
+  "it": [
+   "la generazione"
+  ],
+  "fr": [
+   "la génération"
+  ],
+  "pt": [
+   "a geração"
+  ],
+  "rank": 3059
+ }
+]
